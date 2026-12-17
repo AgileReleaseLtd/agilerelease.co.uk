@@ -31,5 +31,8 @@
   "game27": true,
   "game28": true,
   "game29": true,
+  "banners": {
+    "game40": false
+  },
   "provider": "admob"
 }
