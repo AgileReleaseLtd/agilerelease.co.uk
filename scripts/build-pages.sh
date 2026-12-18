@@ -58,7 +58,10 @@ printf 'window.siteGa4MeasurementId = "%s";\n' "$GA4_MEASUREMENT_ID" > "${OUT}/j
 mapfile -t PAGES < <(cd "$OUT" && find . -name '*.html' -type f | sed 's|^\./||' | sort)
 [[ "${#PAGES[@]}" -ge 1 ]] || die "no pages found"
 for p in "${PAGES[@]}"; do
-    CSP="$CSP" REFERRER="$REFERRER" perl -0777 -i -pe '
+    # A page with a click-to-play video (data-youtube, site/games/video.js) may also frame YouTube's no-cookie player.
+    page_csp="$CSP"
+    if grep -q 'data-youtube=' "${OUT}/${p}"; then page_csp="${CSP}; frame-src https://www.youtube-nocookie.com"; fi
+    CSP="$page_csp" REFERRER="$REFERRER" perl -0777 -i -pe '
         # A comment on a line of its own goes with its line; any other comment just goes.
         s{^[ \t]*<!--.*?-->[ \t]*\n}{}gms;
         s{<!--.*?-->}{}gs;

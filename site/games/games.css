@@ -1,0 +1,72 @@
+/* The games page and the game pages (written by scripts/build-games.py). Colours follow the site: sky and slate. */
+.g-main { padding-top: 5rem; color: #475569; }
+.g-wrap { max-width: 72rem; margin: 0 auto; padding-left: 1.25rem; padding-right: 1.25rem; }
+.g-main h1 { font-size: clamp(2.1rem, 6vw, 3.5rem); line-height: 1.1; font-weight: 800; letter-spacing: -0.02em; color: #0f172a; text-wrap: balance; }
+.g-main h2 { font-size: clamp(1.4rem, 3.4vw, 1.9rem); line-height: 1.25; font-weight: 700; color: #0f172a; margin-bottom: 1.25rem; text-wrap: balance; }
+.g-main h3, .g-tips dt { font-size: 1.1rem; font-weight: 700; color: #0f172a; margin-bottom: 0.25rem; }
+.g-lead { font-size: 1.15rem; line-height: 1.65; max-width: 38rem; margin-top: 1rem; }
+.g-section { padding-top: 4rem; }
+.g-main > :last-child { padding-bottom: 5rem; }
+.g-actions { margin-top: 1.75rem; }
+.g-button { display: inline-block; background: #0369a1; color: #fff; font-weight: 700; font-size: 1.05rem; padding: 0.95rem 1.6rem; border-radius: 0.9rem; transition: background-color 0.15s; }
+.g-button:hover { background: #075985; }
+.g-main a:focus-visible, .g-main summary:focus-visible, .g-shots:focus-visible { outline: 3px solid #0ea5e9; outline-offset: 3px; border-radius: 0.5rem; }
+.g-note { margin-top: 1rem; font-size: 0.95rem; color: #64748b; }
+.g-note a, .g-crumb a { color: #0369a1; font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+
+/* games page */
+.g-intro { padding-top: 3.5rem; padding-bottom: 2.75rem; }
+.g-group { padding-top: 3.25rem; }
+.g-grid { display: grid; gap: 0.9rem; grid-template-columns: repeat(auto-fill, minmax(min(100%, 19rem), 1fr)); }
+.g-card { display: flex; gap: 1rem; align-items: center; height: 100%; padding: 1rem; background: #fff; border: 1px solid #e2e8f0; border-radius: 1.1rem; transition: border-color 0.15s; }
+.g-card:hover { border-color: #0ea5e9; }
+.g-card img { width: 4.5rem; height: 4.5rem; border-radius: 1rem; flex: none; }
+.g-card-text, .g-feature-text { display: flex; flex-direction: column; }
+.g-card-name { font-weight: 700; color: #0f172a; font-size: 1.05rem; }
+.g-card-line { font-size: 0.93rem; line-height: 1.4; }
+.g-card-go { margin-top: 0.35rem; font-size: 0.88rem; font-weight: 700; color: #0369a1; }
+.g-feature { display: grid; background: #f0f9ff; border: 1px solid #bae6fd; border-radius: 1.5rem; overflow: hidden; }
+.g-feature img { width: 100%; height: 100%; object-fit: cover; }
+.g-feature-text { padding: 1.5rem; justify-content: center; align-items: flex-start; }
+.g-tag { background: #0369a1; color: #fff; font-size: 0.8rem; font-weight: 700; border-radius: 99px; padding: 0.15rem 0.7rem; margin-bottom: 0.6rem; }
+.g-feature-name { font-size: 1.8rem; font-weight: 800; color: #0f172a; }
+.g-feature-line { line-height: 1.55; margin-top: 0.25rem; }
+
+/* game page */
+.g-hero { padding-top: 2rem; display: grid; gap: 2rem; align-items: center; }
+.g-crumb { font-size: 0.95rem; margin-bottom: 1.25rem; }
+.g-title { display: flex; gap: 0.9rem; align-items: center; line-height: 1.35; margin-bottom: 1.1rem; }
+.g-title img { border-radius: 0.9rem; }
+.g-title strong { color: #0f172a; font-size: 1.15rem; }
+.g-facts { display: flex; flex-wrap: wrap; gap: 0.4rem 1.4rem; margin-top: 1.5rem; font-weight: 600; color: #334155; font-size: 0.95rem; }
+.g-hero-shot { width: 100%; max-width: 24rem; height: auto; border-radius: 1.75rem; border: 1px solid #cbd5e1; justify-self: center; }
+.g-video { position: relative; display: block; width: 100%; aspect-ratio: 16 / 9; border: 0; border-radius: 1.25rem; overflow: hidden; background: #0f172a; }
+.g-video img { width: 100%; height: 100%; object-fit: cover; }
+.g-play { position: absolute; inset: 0; margin: auto; width: 5rem; height: 5rem; border-radius: 50%; background: #fff; color: #0369a1; display: grid; place-items: center; font-size: 1.7rem; padding-left: 0.3rem; transition: transform 0.15s; }
+.g-video:hover .g-play { transform: scale(1.07); }
+.g-how { display: grid; gap: 1.5rem; list-style: none; counter-reset: step; }
+.g-how li { counter-increment: step; padding-left: 3.5rem; position: relative; }
+.g-how li::before { content: counter(step); position: absolute; left: 0; top: 0; width: 2.4rem; height: 2.4rem; border-radius: 50%; background: #e0f2fe; color: #075985; font-weight: 800; display: grid; place-items: center; }
+.g-shots { display: flex; gap: 1rem; overflow-x: auto; scroll-snap-type: x proximity; padding: 0 max(1.25rem, calc((100vw - 72rem) / 2 + 1.25rem)) 1rem; }
+.g-shots li { flex: none; width: min(64vw, 16.5rem); scroll-snap-align: center; }
+.g-shots img { width: 100%; height: auto; border-radius: 1.1rem; border: 1px solid #cbd5e1; }
+.g-shots figcaption { font-size: 0.92rem; margin-top: 0.6rem; line-height: 1.4; }
+.g-prose p { max-width: 42rem; line-height: 1.75; font-size: 1.05rem; margin-bottom: 1.1rem; }
+.g-tips { display: grid; gap: 1.5rem 3rem; }
+.g-tips dd { line-height: 1.6; }
+.g-faq details { border-top: 1px solid #e2e8f0; max-width: 46rem; }
+.g-faq details:last-of-type { border-bottom: 1px solid #e2e8f0; }
+.g-faq summary { cursor: pointer; padding: 1.05rem 0; font-weight: 700; color: #0f172a; }
+.g-faq details p { padding-bottom: 1.2rem; line-height: 1.65; max-width: 40rem; }
+
+@media (min-width: 48rem) {
+    .g-feature { grid-template-columns: 1.35fr 1fr; }
+    .g-feature-text { padding: 2rem 2.25rem; }
+    .g-hero { grid-template-columns: 1.25fr 1fr; gap: 3rem; padding-top: 3.5rem; }
+    .g-how { grid-template-columns: repeat(3, 1fr); }
+    .g-how li { padding-left: 0; padding-top: 3.4rem; }
+    .g-tips { grid-template-columns: 1fr 1fr; }
+}
+@media (prefers-reduced-motion: reduce) {
+    .g-card, .g-button, .g-play { transition: none; }
+}

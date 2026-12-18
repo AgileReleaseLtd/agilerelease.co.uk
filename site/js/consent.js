@@ -33,7 +33,7 @@
     var DENIED = 'denied';
     var ID_PATTERN = /^G-[A-Z0-9]{4,20}$/;
     var GTAG_ORIGIN = 'https://www.googletagmanager.com';
-    var POLICY_HREF = 'cookie-policy.html';
+    var POLICY_HREF = '/cookie-policy.html';
 
     var measurementId = null;
     var gaLoaded = false;
@@ -183,7 +183,7 @@
         if (!footers || footers.length === 0) return;
         var links = footers[0].getElementsByTagName('a');
         for (var i = 0; i < links.length; i++) {
-            if (links[i].getAttribute('href') !== POLICY_HREF) continue;
+            if (links[i].getAttribute('href').replace(/^\//, '') !== POLICY_HREF.slice(1)) continue;
             var item = links[i].parentNode;
             if (!item || !item.parentNode) return;
             var li = el('li', '');

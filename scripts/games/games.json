@@ -1,0 +1,89 @@
+{
+  "groups": [
+    {"title": "Relaxing puzzles", "games": [
+      ["tilewend", "Tilewend", "Slide the numbers into order. A calm classic."],
+      ["nudgewood", "Nudgewood", "Slide the crates and free the gold one."],
+      ["jigsaw", "Jigsaw Puzzles", "Space and galaxy pictures, 9 to 100 pieces."],
+      ["mahjong", "Mahjong Solitaire", "Match free tiles and clear the board."],
+      ["triplematch", "Trinket", "Tap tiles and match three of a kind."],
+      ["colorbynumber", "Color by Number", "Paint pixel art, one number at a time."]]},
+    {"title": "Logic and words", "games": [
+      ["roost", "Roost", "One owl in every row, column and colour."],
+      ["cosmospicross", "Cosmos Nonograms", "Read the clues, fill the grid, reveal a picture."],
+      ["killersudoku", "Killer Sudoku", "Sum cages, from Easy to Expert."],
+      ["wordconnect", "Word Connect", "Swipe the letters to fill the crossword."],
+      ["wordsearch", "Word Search", "Find the hidden words, with a puzzle every day."],
+      ["pipeconnect", "Pipe Connect", "Join the matching dots and fill the grid."],
+      ["taparrows", "Tap Away", "Slide every arrow off the board."]]},
+    {"title": "Gadgets and contraptions", "games": [
+      ["pixtopple", "Pixtopple", "Fix the domino chain, tap once, watch it topple."],
+      ["winduptoyshop", "Windup Toyshop", "Link the gears and wake the clockwork toys."],
+      ["rosewindow", "Rosewindow", "Turn mirrors to light a stained glass window."],
+      ["capsuletwist", "Capsule Twist", "Turn the rings and open the capsule."],
+      ["crumbshare", "Crumbshare", "Cut the cake so every guest gets a fair slice."]]},
+    {"title": "Sort, merge and stack", "games": [
+      ["busjam", "Bus Depot", "Drive the buses out and board every passenger."],
+      ["coinsort", "Coin Sort", "Stack the coins until every colour matches."],
+      ["watersort", "Water Sort", "Pour the colours until each tube matches."],
+      ["yarnloop", "Color Loader", "Tap numbered balls to load matching tiles."],
+      ["blockpuzzle", "Block Puzzle", "Fit the blocks on a 9x9 grid and clear lines."],
+      ["hexaway", "Hexodus", "Place hexagons and clear lines three ways."],
+      ["game2048", "2048 Cosmos", "Slide and merge the numbers."],
+      ["drop2048", "2048 Drop", "Drop and merge number blocks."],
+      ["cosmosmerge", "Cosmos Merge", "Drop planets and merge up to a galaxy."]]},
+    {"title": "Action and idle", "games": [
+      ["soccer", "Curve Soccer", "Bend the ball round the wall and beat the keeper."],
+      ["cleanbreak", "Clean Break", "Knock down the cans, keep the red items safe."],
+      ["starblast", "Star Blast", "Blast groups of the same colour for combos."],
+      ["idlegalaxy", "Starbit", "Build a space empire that earns while you are away."]]}
+  ],
+  "pages": [
+    {
+      "id": "hopverge",
+      "live": false,
+      "name": "Hopverge",
+      "store_title": "Hopverge: Road Crossing Game",
+      "kicker": "Road crossing game for Android",
+      "headline": ["Tap to hop.", "Get to the other side."],
+      "intro": "Help Nib the red squirrel across busy roads, rivers, railways and dark country lanes. One thumb, 300 levels, and a new crossing every day.",
+      "description": "Hopverge is a free road crossing game for Android. Tap to hop, dodge traffic, ride the logs and wait for the train. 300 levels, a daily crossing and Endless.",
+      "hub_line": "Tap to hop across roads, rivers and railways.",
+      "og_alt": "Nib the red squirrel hopping across a busy road",
+      "facts": ["Free", "Plays offline", "300 levels, then more", "No account needed"],
+      "youtube": "",
+      "video_title": "13 whole levels, no commentary",
+      "shots": [
+        ["trains", "Wait for the train, then go"],
+        ["river", "Ride the logs across the river"],
+        ["lorries", "Find the gap between the lorries"],
+        ["night", "At night, watch the headlights"],
+        ["two-way", "Two-way roads: look both ways"],
+        ["mix", "Later crossings mix it all together"]
+      ],
+      "how": [
+        ["Tap to hop", "Tap anywhere and Nib hops one lane forward."],
+        ["Swipe to step", "Swipe left, right or back to get round a hedge or wait for a better gap."],
+        ["Collect the acorns", "There are three on every level. Get them all for three stars."]
+      ],
+      "about_title": "A crossing game with room to think",
+      "about": [
+        "Most crossing games throw you at the traffic until you lose. Hopverge is built from proper levels. Each one has a start, a finish and three acorns, and you can retry at once as often as you like.",
+        "New kinds of lane arrive a few at a time, so there is always time to learn one before the next. You start with roads and hedges. Later come logs, trains, lily pads, moving belts, night roads, wind, drawbridges and ferries.",
+        "The Daily Dash is one crossing a day, the same for everyone. Endless opens after level 10 and keeps going for as long as you do."
+      ],
+      "tips": [
+        ["Stop on the grass", "Grass lanes have no traffic. Stop there and read the next two lanes before you move."],
+        ["Hop in behind a car", "The gap just behind a car is the longest you will get. Wait for it to pass your column, then go."],
+        ["On a log, think sideways", "Logs carry you along. Step back toward the middle before you reach the edge."],
+        ["Keep your three stars", "A Shield or a Second chance limits the level to two stars. Replay it without them to earn the third."]
+      ],
+      "faq": [
+        ["Is Hopverge free?", "Yes. It is free to play and supported by ads. One small purchase removes the banner ads, and coin packs are optional. No level is locked behind a payment."],
+        ["Can I play offline?", "Yes. The levels, the Daily Dash and Endless all work without an internet connection."],
+        ["What happens after level 300?", "The game carries on. New crossings continue from level 301 with no last level."],
+        ["Is there an iPhone version?", "Not at the moment. Hopverge is for Android phones and tablets."]
+      ],
+      "more": ["soccer", "cleanbreak", "pixtopple"]
+    }
+  ]
+}
