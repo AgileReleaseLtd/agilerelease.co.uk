@@ -543,6 +543,5 @@ S Collect the acorns: All three earn you three stars.
 T Stop on the grass: There is no traffic there, so read the next two lanes before you move.
 T Hop in behind a car: The gap just behind it is the longest you will get.
 T On a log, think sideways: It carries you along, so step back before you reach the edge.
-Q What happens after level 300? The game carries on. New crossings continue from level 301.
 Q Can I play one-handed? Yes. A thumb is all you need.
 M soccer cleanbreak pixtopple
