@@ -1,0 +1,548 @@
+# One block per game page. Facts come from the live Google Play text. Read by scripts/build-games.py.
+# = id | accent colour | kicker | store title
+# A title ending in "| hidden" stays off the site until that word is removed (the game is not on Google Play yet).
+# H headline (| = line break)   I intro   F feature: text   S step: text   T tip: text   Q question? answer   M more games
+
+= game2048 | #5b3fb8 | Number merging puzzle | 2048 Cosmos
+H Slide. Merge.|Reach the stars.
+I The classic 2048 puzzle, set in space. Merge matching tiles and climb from a speck of Stardust all the way to the Singularity.
+F Four board sizes: Play the classic 4x4, or try 3x3, 5x5 and 6x6. Each size keeps its own high score.
+F Eleven cosmic stages: Every tile has a name, from Stardust and Comet to Nebula and Galaxy. Unlock them all in your Collection.
+F Power-ups for tight spots: Swap two tiles, break one, or shuffle the whole board.
+F Free tile skins: Cosmos, Neon, Mono and Candy are all free to use.
+S Swipe any way: All the tiles slide together.
+S Match two the same: They merge and double in value.
+S Keep going: Reach 2048, then carry on for a bigger tile and a higher score.
+T Keep your biggest tile in a corner: Build towards it and try not to move it out.
+T Use two directions most of the time: It keeps the board tidy and your merges lined up.
+T Save your power-ups: A Break or a Swap is worth most when the board is nearly full.
+Q Does the game end at 2048? No. You can keep merging and chase a higher score for as long as you have a move.
+Q Is my game saved? Yes. Close the app mid-game and you come back to the same board.
+M drop2048 cosmosmerge blockpuzzle
+
+= wordsearch | #8a5a00 | Word find puzzle | Word Search
+H Find the hidden words.
+I A clean, calm word search with no clock rushing you. Start at level 1 and climb as far as you like, with a new puzzle to share every day.
+F A new daily puzzle: The same grid for everyone, every day.
+F Words from everywhere: Animals, space, food, sports, nature, music, jobs and more.
+F Pick up where you left off: Close the app mid-grid and your board is waiting.
+F Hints when you need one: Earn coins as you play and spend them on a word that will not show itself.
+S Look for a word from the list: It can run across, down or diagonally, forwards or backwards.
+S Drag along the letters: The word lights up on the board.
+S Find them all: The next level is a little bigger.
+T Start with the odd letters: Q, X, Z and J are the quickest to spot.
+T Read the rows backwards too: Reversed words are the ones most people miss.
+T Scan for pairs: Double letters such as EE or LL stand out from the crowd.
+Q Do I have to choose a theme? No. Every puzzle mixes words from a wide pool, so you just press play.
+Q Is there a time limit? No. Take as long as you like.
+M wordconnect cosmospicross killersudoku
+
+= drop2048 | #8a5a00 | Falling number merge | 2048 Drop
+H Drop one tile.|Start a chain.
+I A fresh take on 2048. Drop numbered tiles into a column, merge the matching ones, and watch a single good drop tumble across the board.
+F You control every tile: Choose the column, one tile at a time.
+F Chain reactions: One well-placed drop can set off merge after merge.
+F A goal on every level: Reach a score, build a bigger tile or land a number of merges.
+F No time limit: Leave at any moment and come back to the same board.
+S Pick a column: The tile drops to the lowest free space.
+S Match the numbers: Two equal tiles merge into the next one up.
+S Reach the goal: The goals grow as you climb.
+T Keep one column low: You need somewhere safe for a tile that does not fit.
+T Stack in order: Big tiles at the bottom and smaller ones above make the longest chains.
+T Look before you drop: Check what will be touching once everything has settled.
+Q How is it different from 2048? You do not slide the whole board. You drop one tile at a time, and gravity does the rest.
+Q What if the board fills up? You can watch a short ad to bring a full board back to life, or start the level again.
+M game2048 cosmosmerge blockpuzzle
+
+= idlegalaxy | #8a5a00 | Space idle game | Starbit: Space Idle Tycoon
+H Grow a galaxy|from a single spark.
+I Tap once, then let it run. Starbit is a calm space idle game that keeps earning while you are away.
+F It earns while you sleep: Up to 8 hours of offline Stardust is waiting when you return.
+F Eight generators: Climb from Meteor and Comet up to Pulsar, Quasar and Nebula.
+F Prestige for power: Reset your run to earn Singularity Cores that boost everything for good.
+F No pressure: No daily timers and nothing you must do today.
+S Tap to make Stardust: Just enough to buy your first generator.
+S Buy generators: They earn for you, even with the app closed.
+S Reset and grow faster: Each prestige makes the next run bigger.
+T Aim for the milestones: Owning 25, 50, 100 and 200 of a generator multiplies what it makes.
+T Do not fear the reset: Cores are permanent, so a well-timed prestige pays back quickly.
+T Check in, then leave: A few seconds to spend your Stardust is all it needs.
+Q Do I have to keep the app open? No. Your galaxy earns for up to 8 hours while the app is closed.
+Q Do I have to watch ads? No. Boosts for watching an ad are optional, and you never need them to play.
+M game2048 cosmosmerge coinsort
+
+= blockpuzzle | #8a5a00 | 9x9 block puzzle | Block Puzzle: 9x9 Sudoku Grid
+H Fit the blocks.|Clear the grid.
+I A calm block puzzle on a 9x9 board. Fill a row, a column or a 3x3 box and it clears. No clock and no falling pieces.
+F Three ways to clear: Rows, columns and 3x3 boxes all count.
+F A daily board: Everyone gets the same one. Come back to beat your best.
+F One-tap undo: Take back a drop that did not go to plan.
+F Combos: Clear several lines in one move for far more points.
+S Drag a piece onto the board: You always have three to choose from.
+S Fill a line or a box: It clears and makes room.
+S Keep the board open: The run ends only when none of your pieces fit.
+T Leave room for a big square: A 3x3 gap saves more runs than anything else.
+T Think in boxes, not only lines: A piece that finishes a row and a box together is worth waiting for.
+T Place the awkward piece first: Then fit the easy ones round it.
+Q Is it like sudoku? It uses the same 9x9 grid with 3x3 boxes, but there are no numbers. You fit shapes.
+Q Can I leave in the middle of a run? Yes. Your unfinished run is kept for you.
+M hexaway game2048 drop2048
+
+= hexaway | #0f766e | Hexagon block puzzle | Hexodus: Hexa Block Puzzle
+H Six sides.|Three ways out.
+I If you like block puzzles, try one on a hexagon board. Lines clear in three directions, so there is always another way out.
+F Three directions: More combos, and more ways to save a crowded board.
+F Help when it gets tight: Spend coins on Hints, Rerolls and Bombs.
+F Levels without end: Each one asks a little more of you, with emblems to earn.
+F No timer: Plan every piece at your own speed.
+S Drag a hex piece onto the board: It snaps into place.
+S Complete a full line: Any of the three directions counts.
+S Keep space free: The board is your life bar.
+T Work from the edges: Short lines near the edge are the easiest to finish.
+T Look for crossings: One piece can finish two lines at once.
+T Keep the middle open: It is where the long pieces need to go.
+Q Is it harder than a square block puzzle? It is different. There is more to see, but also more ways to clear.
+Q Is there a time limit? No. Think for as long as you like.
+M blockpuzzle pipeconnect starblast
+
+= cosmosmerge | #6d28d9 | Planet merge game | Cosmos Merge: Planet Drop
+H Drop planets.|Build a galaxy.
+I Drop two of the same and they merge into something bigger. Start with stardust and work your way up to a galaxy, without letting the arena overflow.
+F Real physics: Planets roll, bump and settle, so every game is different.
+F Eleven bodies to discover: From stardust and comets to a galaxy and a singularity.
+F A goal on every level: Reach a size, hit a score or build a chain.
+F One thumb is enough: Easy to play on the bus or the sofa.
+S Choose where to drop: Slide across, then let go.
+S Match two the same: They merge into the next size up.
+S Stay below the line: The run ends when the arena overflows.
+T Keep the big ones to one side: Small ones then roll towards their match.
+T Do not bury small pieces: A tiny planet under a big one is hard to reach again.
+T Set up chains: Line up sizes in order and one merge can trigger the next.
+Q Is it like the fruit merging games? Yes, the idea is the same, with planets and stars in place of fruit.
+Q Are there levels? Yes. Each has its own goal, with a harder one every seventh level.
+M drop2048 game2048 starblast
+
+= cosmospicross | #0e7490 | Nonogram logic puzzle | Cosmos Nonograms: Logic Art
+H Read the clues.|Reveal the picture.
+I Number clues tell you which cells to fill. Follow the logic and a glowing picture appears. You never have to guess.
+F Pure logic: Every puzzle can be solved by thinking alone.
+F From 5x5 to 10x10: Quick grids to learn on, bigger ones to get lost in.
+F A new puzzle every day: With a streak to keep going.
+F A Collection of emblems: Rockets, planets, comets and more to uncover.
+S Read the numbers: Each one is a run of filled cells in that row or column.
+S Fill what must be true: Mark the cells that have to stay empty.
+S Watch the picture appear: One solved line helps the next.
+T Start with the biggest numbers: They leave the fewest choices.
+T Count from both ends: Where the two counts overlap, the cell is always filled.
+T Mark the empty cells: They tell you as much as the full ones.
+Q I have never played a nonogram. Is it hard? It starts with small 5x5 grids, and the rules take about a minute to learn.
+Q What if I make a mistake? There is a live mistake counter, a few free fixes in every puzzle, and hints.
+M killersudoku roost pipeconnect
+
+= wordconnect | #0f766e | Word and crossword game | Word Connect: Anagram Puzzle
+H Swipe the letters.|Fill the crossword.
+I A wheel of letters and a small crossword to fill. Swipe to make words and watch them drop into place.
+F Endless levels: New ones keep coming, and they start gently.
+F Bonus words: Find extra words that are not in the grid and earn coins.
+F No timer: Just you and the letters.
+F Help when you are stuck: Shuffle the wheel or use a hint.
+S Swipe across the letters: Link them in any order.
+S Make a word: If it is in the crossword, it drops into place.
+S Fill the grid: Then look for bonus words to earn all three stars.
+T Shuffle often: A new order makes hidden words jump out.
+T Start with the short words: They give you letters for the long ones.
+T Try plurals and endings: An S, ED or ER often makes a new word.
+Q Is it good for spelling practice? Yes. It is a relaxed way to play with words and spelling.
+Q How do I get three stars? Find the bonus words as well as the ones in the grid.
+M wordsearch killersudoku cosmospicross
+
+= killersudoku | #4338ca | Sudoku with sums | Killer Sudoku: Daily Puzzles
+H Sudoku,|with a twist.
+I Every dashed cage has to add up to its number. It is sudoku with a little arithmetic, and logic always gets you there.
+F Four levels of challenge: Easy, Medium, Hard and Expert.
+F One answer, always: Every board can be solved by logic alone.
+F A new daily board: The same for everyone.
+F Tools that teach: Smart hints, pencil notes, a mistake check and undo.
+S Fill the grid as in sudoku: 1 to 9 once in every row, column and box.
+S Make the cages add up: The small number is the total.
+S No repeats in a cage: That is the clue that opens the board.
+T Learn the small cages: Two cells adding to 3 can only be 1 and 2. Two adding to 17 are 8 and 9.
+T Use the 45 rule: Every row, column and box adds up to 45, so you can work out what is left.
+T Write notes early: Cages shrink fast once you can see the options.
+Q I am new to killer sudoku. Where do I start? On the Easy boards. The hints explain what to look at next.
+Q Does the clock matter? There is a clock, but no time limit.
+M cosmospicross roost wordsearch
+
+= jigsaw | #0f766e | Space jigsaw puzzles | Jigsaw Puzzles: Space & Galaxy
+H A quiet moment,|piece by piece.
+I Rebuild nebulae, ringed planets and star fields. Choose an easy 9 pieces or settle in with 100.
+F Every picture is open: Two free picture packs, unlocked from the start.
+F You choose the size: From 9 pieces up to 100.
+F A daily jigsaw: A new picture for everyone, every day.
+F It saves by itself: Put it down and carry on later.
+S Pick a picture and a size: Start small or go big.
+S Drag the pieces: They click into place when they are close.
+S Finish the picture: It joins your Collection.
+T Edges first: The frame makes everything else easier.
+T Sort by colour: Group the bright parts and leave the dark sky for last.
+T Zoom in on big puzzles: Pinch to get a closer look.
+Q Do I have to pay for pictures? No. Every picture in both packs is free from the start.
+Q Does it work on a tablet? Yes. It is made for phones and tablets.
+M mahjong colorbynumber tilewend
+
+= mahjong | #0f766e | Tile matching classic | Mahjong Solitaire: Classic
+H Match the tiles.|Clear the table.
+I The one-player classic with a clean, calm look. Find matching pairs that are free to move and take the board apart.
+F Easy to read: Free tiles glow and blocked ones stay dim.
+F Five board shapes: Garden, Turtle, Pyramid, Diamond and Fortress.
+F The full tile set: Suits, winds, dragons, flowers and seasons.
+F A hand when you need it: Hint, shuffle and undo.
+S Find a free tile: Nothing on top, and open on its left or right.
+S Tap its match: The pair disappears.
+S Clear the board: Plan ahead so you do not get stuck.
+T Open the tall stacks first: They hide the most tiles.
+T Free the long rows: Tiles in the middle of a row are the last to come loose.
+T Do not rush a pair: If three tiles match, take the two that open up the most.
+Q Is this the four-player game? No. This is mahjong solitaire, the tile-matching game for one.
+Q Is there a time limit? No. A faster clear scores more, but you can take all the time you want.
+M jigsaw triplematch tilewend
+
+= triplematch | #0f766e | Match three tiles | Trinket: Triple Tile Match
+H Tap three.|Clear the pile.
+I Pick tiles from the pile and collect three the same. Your tray holds only seven, so choose with care.
+F One tap to play: Anyone can start in seconds.
+F A daily puzzle: A fresh pile every day, with a streak to keep.
+F Four boosters: Undo, shuffle, an extra slot, or grab three at once.
+F Levels without end: They get trickier early on.
+S Tap a tile: It moves to your tray.
+S Collect three the same: They clear with a pop.
+S Never fill the tray: Seven tiles and it is over.
+T Finish what you started: Two of a kind in the tray should come before a new symbol.
+T Uncover as you go: Choose the tile that frees the most below it.
+T Keep two slots free: They save you when a surprise turns up.
+Q How is it different from mahjong? You match three tiles in place of two, and you have a small tray to manage.
+Q What if I get stuck? Use a booster to undo, shuffle or make more room.
+M mahjong starblast coinsort
+
+= starblast | #7a5300 | Tap to blast puzzle | Star Blast: Tap Block Puzzle
+H Tap. Blast.|Watch them fall.
+I Tap a group of blocks the same colour and they burst. The bigger the group, the bigger the score.
+F Just tap: Simple to start and hard to stop.
+F Big groups pay far more: Setting one up is the real puzzle.
+F A Journey of levels: Goals to clear, score and build big groups.
+F A new daily puzzle: One board every day.
+S Find two or more together: They must touch and share a colour.
+S Tap again to blast: The first tap shows the group, the second bursts it.
+S Set up the next one: One huge group beats many small ones.
+T Work from the bottom: Blasts low down move more blocks together.
+T Save one colour: Let it gather while you clear the others.
+T Finish clean: There is a bonus for clearing the whole board.
+Q Is it a match-3 game? Not quite. You do not swap blocks. You tap groups that are already touching.
+Q Can I play without a connection? Yes. The levels work offline.
+M triplematch hexaway cosmosmerge
+
+= pipeconnect | #b4232f | Connect the dots puzzle | Pipe Connect: Dot Puzzle
+H Join the dots.|Fill every space.
+I Link each pair of dots with a pipe, cross nothing, and leave no empty cell. Simple to learn and very hard to leave alone.
+F From 5x5 to 8x8: Small grids to learn on, big ones to plan.
+F A daily puzzle: With a streak to keep alive.
+F No time limit: A calm puzzle for any spare minute.
+F Help is there: A hint, or the whole answer, if you want it.
+S Drag from a dot: Draw a pipe to the dot of the same colour.
+S Do not cross: Pipes cannot share a cell.
+S Fill the grid: Every cell has to be used.
+T Start in the corners: Dots near the edge have the fewest ways out.
+T Hug the walls: Run the long pipes round the outside first.
+T Watch for empty pockets: A gap with one way in will never be filled.
+Q Do I have to fill every cell? Yes. Joining the dots is half of it. Filling the grid is the other half.
+Q Can I see the solution? Yes. There is an optional Solve button if a board has you stuck.
+M taparrows hexaway cosmospicross
+
+= taparrows | #0369a1 | Arrow escape puzzle | Tap Away: Arrow Puzzle
+H Which arrow|goes first?
+I Every arrow wants to leave, but only if its path is clear. Find the right order and empty the board in one satisfying run.
+F One-tap play: Tap any part of an arrow and the whole line slides away.
+F Every level can be solved: There is always a right order.
+F Boards that grow: From 5x5 up to 11x11, with longer, bendier arrows.
+F Hard levels, clearly marked: They start at level 25, for when you want a real test.
+S Look at the arrowhead: That is the way it will go.
+S Check the path: A blocked tap costs a heart.
+S Clear them all: Each arrow that leaves opens the way for another.
+T Start at the edge: Arrows that already point outwards can go first.
+T Work backwards: Find what blocks the arrow you want, then what blocks that one.
+T Do not guess: Hearts are for mistakes, not for trying things out.
+Q What happens when I run out of hearts? Take an extra heart for coins or a short ad, or simply try the level again.
+Q What does a hint do? It shows you an arrow that can leave right now.
+M pipeconnect busjam nudgewood
+
+= yarnloop | #b01e5b | Colour sorting puzzle | Color Loader: Tile Puzzle
+H Load the colours.|Empty the grid.
+I Numbered balls roll up on a conveyor. Tap one and it loads tiles of its own colour until it is full. Plan the order and nothing gets stuck.
+F A fresh idea: Colour sorting with a conveyor belt.
+F Every level can be solved: Each one is checked.
+F One tap at a time: Easy to learn, with plenty to think about.
+F A tutorial any time: Open it again whenever you need it.
+S Tap the front ball: It loads tiles of its colour from the bottom.
+S Watch the number: It shows how many more tiles the ball can take.
+S Use the rack: A ball with room left waits there until you need it.
+T Keep a rack slot free: A full rack is how most levels are lost.
+T Look one ball ahead: Check which colour comes next before you tap.
+T Open up the bottom row: Only the tiles on the edge can be loaded.
+Q What if there are no moves left? You can try the same level again straight away.
+Q Are the levels random? No. Each level is the same every time you play it.
+M coinsort watersort busjam
+
+= roost | #8a4b12 | Star Battle logic puzzle | Roost: Owl Logic Puzzle
+H Every owl|needs its space.
+I Place one owl in every row, column and colour, and never let two owls touch. It takes a minute to learn and no guessing to solve.
+F Pure logic: Every board can be solved by thinking it through.
+F A daily puzzle: A new wood to explore every day.
+F Hints that explain: They show you the next logical step and why.
+F Grows with you: From 5x5 up to 8x8, with a harder board every seventh level.
+S One owl each: Per row, per column and per colour.
+S No touching: Not even corner to corner.
+S Tap to rule out, double-tap to place: The last free cell is your owl.
+T Start with the smallest colour: It has the fewest places to hide an owl.
+T Mark the neighbours: Each owl rules out every cell around it.
+T Look for pairs: Two colours that share the same two rows rule everyone else out of them.
+Q Do I ever need to guess? No. Every puzzle can be solved by deduction.
+Q What happens if I place a wrong owl? It costs a heart, so it pays to be sure.
+M cosmospicross killersudoku rosewindow
+
+= busjam | #9a4a00 | Bus parking puzzle | Bus Depot: Color Sort Puzzle
+H Everyone gets|the right bus.
+I A packed depot, a queue of passengers, and only a few bays. Send the buses out in the right order and watch the windows fill up.
+F Cheerful and clear: Every bus shows which way it is facing.
+F Three sizes of bus: 3, 6 or 9 seats, so room really matters.
+F Every level can be solved: Each one is checked.
+F A breather after the hard ones: Tough levels come every tenth, with an easier one after.
+S Tap a bus with a clear lane: It drives to a boarding bay.
+S Match the colours: Passengers board a bus of their own colour.
+S Send everyone home: A full bus drives off and frees its bay.
+T Look at the queue first: The person at the front decides which bus you need.
+T Do not fill every bay: Keep one free for the bus you will need next.
+T Big buses need time: Bring a 9-seater out only when its passengers are near.
+Q What if the depot jams? Try the level again, or open an extra bay with coins or a short ad.
+Q Are the levels random? No. Each level is the same every time, so you can learn from your last try.
+M coinsort taparrows watersort
+
+= coinsort | #8a5a00 | Coin sorting puzzle | Coin Sort: Color Sort Puzzle
+H Stack by stack,|tidy the lot.
+I Jumbled coins, a few holders and one simple job: gather each colour together. Every finished stack locks in and clears away.
+F Very satisfying: Full stacks click shut and make room.
+F Same level for everyone: Try again and it is exactly the same board.
+F A gentle start: Five steps of difficulty over the first 25 levels.
+F A way back: Undo, a hint or an extra holder when it gets tight.
+S Tap a holder: It lifts the matching coins from the top.
+S Tap another: Drop them on the same colour or an empty holder.
+S Finish a colour: It locks and clears.
+T Protect your empty holder: It is the most useful space on the board.
+T Finish one colour early: A cleared stack gives you room for the rest.
+T Count your moves: Every level has a limit, so do not move a coin twice.
+Q Is there a timer? No. There is a move limit, but no clock.
+Q What if I run out of moves? You play the same board again, now that you know it.
+M watersort yarnloop busjam
+
+= watersort | #0369a1 | Pour and sort puzzle | Water Sort: Color Tube Puzzle
+H Pour. Sort.|Breathe out.
+I Pour coloured water between tubes until each one holds a single colour. There is no timer, so take as long as you like.
+F Truly calm: No clock and no pressure.
+F Every level can be solved: The same board for everyone.
+F Grows gently: More colours, then taller tubes, then trickier mixes.
+F A little help: Undo a pour, take a hint or add a tube.
+S Tap a tube: Its top colour lifts.
+S Tap another to pour: Onto the same colour, or into an empty tube.
+S One colour per tube: Then on to the next level.
+T Empty a tube first: You need a free one to sort anything.
+T Look below the top: Choose the pour that uncovers the colour you need.
+T Join colours early: Two short layers in one tube beat the same colour in two.
+Q Is there a time limit? No. There is no timer at all.
+Q Does it work on a flight? Yes. The whole game plays offline.
+M coinsort yarnloop colorbynumber
+
+= colorbynumber | #b4232f | Paint by number | Color by Number: Pixel Art
+H Pick a number.|Paint the picture.
+I A colouring book that always turns out right. Choose a colour, fill in its cells and watch the picture appear.
+F No mistakes to fear: The wrong cell simply does nothing.
+F Hand-made pictures: Animals, food, places, vehicles, space and more.
+F Fits your screen: No zooming needed, though you can if you like.
+F Quick to fill: Drag across the picture and every matching cell fills in.
+S Choose a colour: Each one has a number.
+S Tap or drag: Fill in the cells with that number.
+S Finish the picture: Then tap Next for a new one.
+T Looking for the last few? Tap the colour again and the empty cells show themselves.
+T Start with the background: The shape of the picture appears sooner.
+T Use the Fill helper at the end: One is free in every picture.
+Q Is there a timer? No. Colour at your own pace.
+Q Is it for children or adults? It is made as a relaxing colouring app for adults.
+M jigsaw watersort mahjong
+
+= soccer | #15803d | Free kick football game | Curve Soccer: Free Kick Game
+H Bend it round|the wall.
+I Draw the shot with your finger. The curve of your swipe is the curve of the ball, round the defenders and past the keeper.
+F You draw the shot: Direction, power and bend all come from one swipe.
+F See it before you shoot: A live line shows where the ball will go.
+F Every level is a new set piece: Walls, moving defenders, poles, rebounds and tight angles.
+F Miss? Go again: Try the same shot as many times as you need.
+S Swipe the path: Straight, curved, short or long.
+S Check the line: Adjust until it clears the wall.
+S Let go and score: Then on to the next free kick.
+T Watch the keeper: They lean towards the post they are about to dive for.
+T Curve more than you think: The wall is wider than it looks.
+T Aim for the corner: The middle is where the keeper is.
+Q Are there limited tries? No. Take the same shot as often as you like.
+Q Is there a full match? No. It is all about the free kicks, one scene at a time.
+M cleanbreak starblast taparrows
+
+= pixtopple | #a03a2c | Domino chain puzzle | Pixtopple: Domino Pixel Art
+H One push.|Watch it all fall.
+I Find the dominoes that point the wrong way, fix them and tap once. The chain runs across the board and paints a picture as it goes.
+F A payoff every time: Every level ends with the whole board toppling.
+F 200 levels in 10 albums: Then levels without end.
+F 100 pictures to collect: Animals, food, nature and more.
+F A Daily Masterpiece: With a calendar, so you can catch up on days you missed.
+S Find the odd one out: Some dominoes point the wrong way.
+S Tap to turn: Each tap is a quarter turn.
+S Push the gold one: Sit back and watch them all fall.
+T Follow the chain with your finger: Start at the gold domino and stop where it breaks.
+T Change as little as you can: Few changes and one push earn three stars.
+T Undo is free: Try an idea, then take it back.
+Q Are there lives or timers? No. Undo and Reset are always free.
+Q Can I show someone my chain? Yes. You can share a replay.
+M winduptoyshop rosewindow capsuletwist
+
+= capsuletwist | #b01e5b | Rotating ring puzzle | Capsule Twist: Rotate Rings
+H Turn the rings.|Meet who is inside.
+I Line up the doors, let the golden ball roll in and crack the capsule open. There is a little critter waiting in every one.
+F 96 critters to collect: Common, Rare, Epic and Secret, on 8 shelves.
+F Earned, never bought: You win every capsule by playing.
+F A Daily Capsule: Always Rare or better.
+F New twists as you go: Gears, stone rings, padlocks, keyholes and chains.
+S Turn a ring: Drag it, or use the turn buttons.
+S Line up the doors: Make a path from the gate to the middle.
+S Crack it open: The ball rolls in and the critter pops out.
+T Start from the middle: Set the inner ring first, then work outwards.
+T Turn the short way: Every turn counts towards three stars.
+T Check what moves together: Geared rings turn each other.
+Q Do I have to pay for capsules? No. Every capsule is earned by playing, and the odds are shown in the collection.
+Q Are there lives? No. No timers, no lives, and Undo is free.
+M winduptoyshop pixtopple rosewindow
+
+= rosewindow | #4338ca | Mirror and light puzzle | Rosewindow: Light Puzzle
+H Turn the mirrors.|Light the window.
+I A beam of white light, a dark stained glass window, and a few mirrors. Guide the light, mix the colours and make every pane glow.
+F Beautiful to finish: The window blooms and coloured light falls across the floor.
+F Real colour mixing: Red and green light make yellow, just as in real life.
+F Ten chapels of twenty windows: Then windows without end.
+F A Daily Window: A new one every day, with a calendar and streaks.
+S Tap a mirror: It turns and the beam bends.
+S Split the light: A prism makes red, green and blue.
+S Match every pane: Each one needs exactly its own colour.
+T Start at the pane: Work back from the glass to find where its light must come from.
+T Place the prism first: Everything after it depends on those three beams.
+T Remember light adds up: Two colours in one pane make a new one.
+Q Do I need to know about light? No. Each new idea arrives on its own with a short tip.
+Q Can I watch a finished window again? Yes. Replay any window you have restored, and share a short clip of it.
+M roost pixtopple winduptoyshop
+
+= crumbshare | #a03a2c | Cake cutting puzzle | Crumbshare: Cake Cut Puzzle
+H Cut the cake.|Keep it fair.
+I Every guest wants the same size slice and the same number of cherries. Draw your cuts and see if you can please the whole table.
+F Cakes of every kind: Round, heart, ring and tray cakes, and pizzas too.
+F Exactly one answer: Every level has been proven, so you never need to guess.
+F A Daily Bake: A new cake every day.
+F Happy guests: The slices slide across the table and everyone cheers.
+S Drag along the lines: That makes a cut. Drag over it again to remove it.
+S Share the size: Every guest gets one piece, all the same size.
+S Count the toppings: The cherries have to be shared too.
+T Do the sum first: Divide the squares by the guests and you know the size of a slice.
+T Start with the cherries: Two close together usually belong to different guests.
+T Check the corners: A corner can only belong to one slice.
+Q How do I get three stars? Finish with no hint and no wrong split.
+Q Are there lives or timers? No. Undo and Clear are always free.
+M pixtopple nudgewood capsuletwist
+
+= winduptoyshop | #8a5200 | Gear puzzle | Windup Toyshop: Gear Puzzle
+H Link the gears.|Wake the toy.
+I A crank, a few gears and a sleeping toy. Join them up, wind the handle and listen to the music box play.
+F 12 clockwork toys: Wake them all. Each has its own tune.
+F Real gears: Big ones turn slowly, small ones turn fast, and neighbours turn opposite ways.
+F Relax mode: No clock and no stars, just gears and music.
+F A Daily Wind: A new board every day, with a toy for the season.
+S Drag a gear to a peg: Gears that touch turn each other.
+S Reach the toy: It has to turn the right way.
+S Tap Wind: The gears spin and the toy wakes up.
+T Count the gears: Each extra one flips the direction.
+T Start from the toy: Check which way it turns, then build back to the crank.
+T Save the big gears: They reach further when pegs are far apart.
+Q Are there lives? No. Undo and Reset are always free.
+Q Is it difficult? It starts very gently. New ideas arrive one at a time, each with a short tip.
+M capsuletwist pixtopple rosewindow
+
+= cleanbreak | #15803d | Physics knockdown puzzle | Clean Break: Smash & Knockdown
+H Smash the green.|Save the red.
+I Jars, cans, plates and ice, all on one kitchen table. Knock off everything green without breaking anything red.
+F Real physics: Glass shatters, crates are heavy and plates break at a touch.
+F A puzzle, not just a smash: The red items make you think before you throw.
+F Ten tables of twenty levels: Hand-made, then tables without end.
+F Slow-motion smashes: Replay your best break and share it.
+S Drag back to aim: Let go to throw.
+S Clear the green: Break it or knock it off the table.
+S Protect the red: It must not break or fall.
+T Let things fall: One hit on a stack can do the work of three.
+T Ice needs two knocks: Plan for it, or drop something heavy on it.
+T Look at what is behind: The ball keeps going after it hits.
+Q Does a red item lose the level if it tips over? No. It only counts if it breaks or falls off the table.
+Q Are there lives? No. Retry is always free.
+M soccer pixtopple busjam
+
+= nudgewood | #8a4b12 | Sliding block puzzle | Nudgewood: Slide Block Puzzle
+H Slide the crates.|Free the gold one.
+I A wooden tray, packed tight. Nudge the crates out of the way until the gold one can slide home.
+F 1,000 levels: Ten workshops, from a gentle start to deep puzzles, and then more.
+F Always a way out: The game has solved every level itself.
+F New twists: Logs, pegs, ice crates and even two gold crates.
+F Calm by design: Warm wood, no timers and no lives.
+S Drag a crate: It slides along its own lane only.
+S Make a path: Move whatever blocks the gold crate.
+S Slide it out: The fewer moves, the more stars.
+T Ask what is in the way: Then ask what is in the way of that.
+T Use the corners: Park crates where they will not bother you again.
+T Replay for stars: Once you know the way, the short route is easier to see.
+Q What does a hint do? It shows you the next move. You pay with coins or a short video.
+Q Are Undo and Restart free? Yes, always.
+M tilewend taparrows crumbshare
+
+= tilewend | #7a5300 | Number slide puzzle | Tilewend: Number Slide Puzzle
+H One gap.|Put them in order.
+I The classic sliding number puzzle, with a new goal on each level. Swipe anywhere and the tile next to the gap moves in.
+F More than 1, 2, 3: Columns, snakes, spirals and reverse order keep it fresh.
+F From 3x3 to 5x5: A quick tray or a long think.
+F A fair par: Par is the true fewest moves, worked out by the game.
+F Green marks: See at once which tiles are already home.
+S Swipe anywhere: The tile beside the gap slides in.
+S Use a long swipe: It moves a whole line at once.
+S Match the goal: The small tray shows the order you need.
+T Finish the top row first: Then leave it alone and work down.
+T Place the last two together: The end of a row is easiest as a pair.
+T Hold Undo to rewind: It is free, so try things.
+Q Is every tray possible? Yes. The game solves every level before you see it.
+Q Is it the same as the 15 puzzle? It is the same idea, with new patterns to solve.
+M nudgewood game2048 jigsaw
+
+= hopverge | #15803d | Road crossing game | Hopverge: Road Crossing Game | hidden
+H Tap to hop.|Get to the other side.
+I Help Nib the red squirrel across busy roads, rivers, railways and dark country lanes. One thumb, 300 levels, and a new crossing every day.
+F Real levels: A start, a finish and three acorns to collect, with instant retries.
+F New lanes a few at a time: Logs, trains, lily pads, night roads, drawbridges and ferries.
+F A Daily Dash: One crossing a day, the same for everyone.
+F Endless mode: Opens after level 10 and goes on as long as you do.
+S Tap to hop: Nib moves one lane forward.
+S Swipe to step: Left, right or back, to get round a hedge or wait for a gap.
+S Collect the acorns: All three earn you three stars.
+T Stop on the grass: There is no traffic there, so read the next two lanes before you move.
+T Hop in behind a car: The gap just behind it is the longest you will get.
+T On a log, think sideways: It carries you along, so step back before you reach the edge.
+Q What happens after level 300? The game carries on. New crossings continue from level 301.
+Q Can I play one-handed? Yes. A thumb is all you need.
+M soccer cleanbreak pixtopple

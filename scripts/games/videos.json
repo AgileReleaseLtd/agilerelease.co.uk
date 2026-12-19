@@ -1,0 +1,147 @@
+{
+ "blockpuzzle": {
+  "id": "x74yaIIL570",
+  "title": "Block Puzzle: Can you score 400 points?",
+  "date": "2026-12-18"
+ },
+ "idlegalaxy": {
+  "id": "Wk7Foyd1g7A",
+  "title": "Starbit: Ready to prestige?",
+  "date": "2026-12-18"
+ },
+ "game2048": {
+  "id": "L1f70NNsxWU",
+  "title": "2048 Cosmos: Can you reach 2048?",
+  "date": "2026-12-17"
+ },
+ "watersort": {
+  "id": "IHr6JfeqBBo",
+  "title": "Water Sort: Can you sort every tube?",
+  "date": "2026-12-17"
+ },
+ "coinsort": {
+  "id": "MkhEUG_Igy4",
+  "title": "Coin Sort: Can you sort every stack?",
+  "date": "2026-12-16"
+ },
+ "jigsaw": {
+  "id": "ZahRWNEEo4k",
+  "title": "Jigsaw Puzzles: Can you finish this puzzle?",
+  "date": "2026-12-16"
+ },
+ "cosmospicross": {
+  "id": "3KFAyg5da5g",
+  "title": "Cosmos Nonograms: Can you solve Level 47?",
+  "date": "2026-12-15"
+ },
+ "drop2048": {
+  "id": "aqTmjxjByxg",
+  "title": "2048 Drop: Can you make 5 merges?",
+  "date": "2026-12-15"
+ },
+ "wordsearch": {
+  "id": "qX6GDLFQS3o",
+  "title": "Word Search: Can you find all 14 words?",
+  "date": "2026-12-14"
+ },
+ "roost": {
+  "id": "02XBEyJ-kdc",
+  "title": "Roost: Can you find the owls?",
+  "date": "2026-12-14"
+ },
+ "cleanbreak": {
+  "id": "G_04wkBkuTA",
+  "title": "Clean Break: Can you knock it down?",
+  "date": "2026-12-13"
+ },
+ "winduptoyshop": {
+  "id": "nXebkfil-74",
+  "title": "Windup Toyshop: Can you wake the toy?",
+  "date": "2026-12-13"
+ },
+ "crumbshare": {
+  "id": "4KbFOixXh28",
+  "title": "Crumbshare: Can you cut it fairly?",
+  "date": "2026-12-12"
+ },
+ "rosewindow": {
+  "id": "ZpUuzsTzeRw",
+  "title": "Rosewindow: Can you light every pane?",
+  "date": "2026-12-12"
+ },
+ "capsuletwist": {
+  "id": "E2xKw5E9r6s",
+  "title": "Capsule Twist: Can you crack the capsule?",
+  "date": "2026-12-11"
+ },
+ "killersudoku": {
+  "id": "64agKMWl_mQ",
+  "title": "Killer Sudoku: Can you solve this in 60s?",
+  "date": "2026-12-11"
+ },
+ "hexaway": {
+  "id": "ueyxfHK16z8",
+  "title": "Hexodus: Can you clear 5 lines?",
+  "date": "2026-12-10"
+ },
+ "cosmosmerge": {
+  "id": "DjMX3TW2G8E",
+  "title": "Cosmos Merge: Can you clear Level 1?",
+  "date": "2026-12-09"
+ },
+ "colorbynumber": {
+  "id": "hjYnKC_SSJo",
+  "title": "Color by Number: Can you finish the picture?",
+  "date": "2026-12-09"
+ },
+ "wordconnect": {
+  "id": "SK_0Nw2RhEQ",
+  "title": "Word Connect: Can you find all 4 words?",
+  "date": "2026-12-05"
+ },
+ "taparrows": {
+  "id": "E150txNqmgA",
+  "title": "Tap Away: Can you clear the board?",
+  "date": "2026-12-05"
+ },
+ "triplematch": {
+  "id": "WKxTuywWgNA",
+  "title": "Trinket: Can you clear all 39 tiles?",
+  "date": "2026-12-04"
+ },
+ "starblast": {
+  "id": "qtiS3fIysGU",
+  "title": "Star Blast: Can you hit 230 points?",
+  "date": "2026-12-04"
+ },
+ "pixtopple": {
+  "id": "W0U4uY8SNFA",
+  "title": "Pixtopple: Can you topple them all?",
+  "date": "2026-12-03"
+ },
+ "soccer": {
+  "id": "51r_Ff3DhUU",
+  "title": "Curve Soccer: Can you pop it AND score?",
+  "date": "2026-12-02"
+ },
+ "mahjong": {
+  "id": "KDUUiwwuhTo",
+  "title": "Mahjong Solitaire: Tiny board, 20 pairs",
+  "date": "2026-11-29"
+ },
+ "busjam": {
+  "id": "MTm7KSJJ364",
+  "title": "Bus Depot: Watch a full session of Bus Depot",
+  "date": "2026-11-23"
+ },
+ "yarnloop": {
+  "id": "c2GlfwQXJqk",
+  "title": "Color Loader: Watch a full session of Color Loader",
+  "date": "2026-11-22"
+ },
+ "pipeconnect": {
+  "id": "1fl8AtovL1Y",
+  "title": "Pipe Connect: Watch a full session of Pipe Connect",
+  "date": "2026-11-21"
+ }
+}
