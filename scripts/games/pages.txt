@@ -530,7 +530,7 @@ Q Is every tray possible? Yes. The game solves every level before you see it.
 Q Is it the same as the 15 puzzle? It is the same idea, with new patterns to solve.
 M nudgewood game2048 jigsaw
 
-= hopverge | #15803d | Road crossing game | Hopverge: Road Crossing Game | hidden
+= hopverge | #15803d | Road crossing game | Hopverge: Road Crossing Game
 H Tap to hop.|Get to the other side.
 I Help Nib the red squirrel across busy roads, rivers, railways and dark country lanes. One thumb, 300 levels, and a new crossing every day.
 F Real levels: A start, a finish and three acorns to collect, with instant retries.
