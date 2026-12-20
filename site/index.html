@@ -67,8 +67,8 @@
             <!-- Desktop Nav -->
             <div class="hidden md:flex space-x-8">
                 <a href="#services" class="text-sm font-medium hover:text-brand-600 transition">Services</a>
-                <a href="#websites" class="text-sm font-medium hover:text-brand-600 transition">Websites</a>
                 <a href="#products" class="text-sm font-medium hover:text-brand-600 transition">Products</a>
+                <a href="#websites" class="text-sm font-medium hover:text-brand-600 transition">Websites</a>
                 <a href="#approach" class="text-sm font-medium hover:text-brand-600 transition">Approach</a>
                 <a href="about-us.html" class="text-sm font-medium hover:text-brand-600 transition">About</a>
             </div>
@@ -89,8 +89,8 @@
     <div id="mobile-menu" class="hidden md:hidden bg-white border-b border-slate-100 absolute w-full shadow-xl z-40">
         <div class="px-4 py-6 flex flex-col space-y-4">
             <a href="#services" class="text-base font-semibold text-slate-900">Services</a>
-            <a href="#websites" class="text-base font-semibold text-slate-900">Websites</a>
             <a href="#products" class="text-base font-semibold text-slate-900">Products</a>
+            <a href="#websites" class="text-base font-semibold text-slate-900">Websites</a>
             <a href="#approach" class="text-base font-semibold text-slate-900">Approach</a>
             <a href="about-us.html" class="text-base font-semibold text-slate-900">About</a>
             <hr class="border-slate-100 my-2">
@@ -196,6 +196,283 @@
                 <h3 class="text-xl font-bold text-slate-900 mb-2">Integrations &amp; APIs</h3>
                 <p class="text-slate-500 text-sm">Third-party and government APIs, wired up properly. We built a full HMRC Making Tax Digital integration for EasyTaxer — compliance-grade integration is our comfort zone.</p>
             </div>
+        </div>
+    </div>
+</section>
+
+<!-- Products: the Android games first, then EasyTaxer -->
+<section id="products" class="py-24 bg-white border-t border-slate-100">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-16">
+            <h2 class="text-3xl md:text-4xl font-bold text-slate-900 mb-4">Our products</h2>
+            <p class="text-lg text-slate-500">We don&apos;t just consult on software — we build, own and operate it. Here&apos;s what we run.</p>
+        </div>
+
+        <!-- Android games portfolio -->
+        <div class="bg-slate-900 text-white rounded-3xl p-8 shadow-sm hover:shadow-md transition relative overflow-hidden flex flex-col justify-between games-card">
+            <div class="relative z-10">
+                <div class="w-12 h-12 bg-white/10 rounded-xl flex items-center justify-center text-xl mb-6"><i aria-hidden="true" class="fa-solid fa-gamepad"></i></div>
+                <h3 class="text-2xl font-bold mb-2">Android games</h3>
+                <p class="text-slate-300 mb-4">32 casual, easy-to-pick-up mobile games, live on Google Play — built, shipped and maintained by the same team.</p>
+            </div>
+            <a href="games/" class="relative z-10 mt-8 bg-white text-slate-900 px-5 py-2.5 rounded-full text-sm font-semibold hover:bg-slate-50 transition flex items-center justify-center gap-2">
+                See all our games <i aria-hidden="true" class="fa-solid fa-arrow-right text-sm"></i>
+            </a>
+            <div class="absolute bottom-0 right-0 w-32 h-32 bg-brand-500 rounded-full blur-3xl opacity-20"></div>
+        </div>
+
+        <h3 class="text-xl font-bold text-slate-900 mt-12 mb-4">
+            <a href="https://play.google.com/store/apps/dev?id=4658730428149254369" target="_blank" rel="noopener noreferrer" aria-label="Our games on Google Play (opens in a new tab)" class="inline-flex items-center gap-2 hover:underline">
+                Our games on Google Play <i aria-hidden="true" class="fa-solid fa-arrow-up-right-from-square text-xs text-brand-700"></i>
+            </a>
+        </h3>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+            <a href="games/game2048/" class="flex items-center gap-4 p-4 bg-white rounded-2xl border border-slate-100 shadow-sm hover:shadow-md transition">
+                <img src="img/games/game2048.webp" width="48" height="48" alt="" loading="lazy" class="w-12 h-12 rounded-xl shrink-0">
+                <span class="block">
+                    <span class="block font-bold text-slate-900 leading-tight">2048 Cosmos</span>
+                    <span class="block text-sm text-slate-500">Number Puzzle</span>
+                </span>
+            </a>
+            <a href="games/wordsearch/" class="flex items-center gap-4 p-4 bg-white rounded-2xl border border-slate-100 shadow-sm hover:shadow-md transition">
+                <img src="img/games/wordsearch.webp" width="48" height="48" alt="" loading="lazy" class="w-12 h-12 rounded-xl shrink-0">
+                <span class="block">
+                    <span class="block font-bold text-slate-900 leading-tight">Word Search</span>
+                    <span class="block text-sm text-slate-500">Word Find Puzzle</span>
+                </span>
+            </a>
+            <a href="games/drop2048/" class="flex items-center gap-4 p-4 bg-white rounded-2xl border border-slate-100 shadow-sm hover:shadow-md transition">
+                <img src="img/games/drop2048.webp" width="48" height="48" alt="" loading="lazy" class="w-12 h-12 rounded-xl shrink-0">
+                <span class="block">
+                    <span class="block font-bold text-slate-900 leading-tight">2048 Drop</span>
+                    <span class="block text-sm text-slate-500">Falling Tile Merge</span>
+                </span>
+            </a>
+            <a href="games/idlegalaxy/" class="flex items-center gap-4 p-4 bg-white rounded-2xl border border-slate-100 shadow-sm hover:shadow-md transition">
+                <img src="img/games/idlegalaxy.webp" width="48" height="48" alt="" loading="lazy" class="w-12 h-12 rounded-xl shrink-0">
+                <span class="block">
+                    <span class="block font-bold text-slate-900 leading-tight">Starbit</span>
+                    <span class="block text-sm text-slate-500">Space Idle Tycoon</span>
+                </span>
+            </a>
+            <a href="games/blockpuzzle/" class="flex items-center gap-4 p-4 bg-white rounded-2xl border border-slate-100 shadow-sm hover:shadow-md transition">
+                <img src="img/games/blockpuzzle.webp" width="48" height="48" alt="" loading="lazy" class="w-12 h-12 rounded-xl shrink-0">
+                <span class="block">
+                    <span class="block font-bold text-slate-900 leading-tight">Block Puzzle</span>
+                    <span class="block text-sm text-slate-500">9x9 Sudoku Grid</span>
+                </span>
+            </a>
+            <a href="games/hexaway/" class="flex items-center gap-4 p-4 bg-white rounded-2xl border border-slate-100 shadow-sm hover:shadow-md transition">
+                <img src="img/games/hexaway.webp" width="48" height="48" alt="" loading="lazy" class="w-12 h-12 rounded-xl shrink-0">
+                <span class="block">
+                    <span class="block font-bold text-slate-900 leading-tight">Hexodus</span>
+                    <span class="block text-sm text-slate-500">Hexa Block Puzzle</span>
+                </span>
+            </a>
+            <a href="games/cosmosmerge/" class="flex items-center gap-4 p-4 bg-white rounded-2xl border border-slate-100 shadow-sm hover:shadow-md transition">
+                <img src="img/games/cosmosmerge.webp" width="48" height="48" alt="" loading="lazy" class="w-12 h-12 rounded-xl shrink-0">
+                <span class="block">
+                    <span class="block font-bold text-slate-900 leading-tight">Cosmos Merge</span>
+                    <span class="block text-sm text-slate-500">Planet Drop</span>
+                </span>
+            </a>
+            <a href="games/cosmospicross/" class="flex items-center gap-4 p-4 bg-white rounded-2xl border border-slate-100 shadow-sm hover:shadow-md transition">
+                <img src="img/games/cosmospicross.webp" width="48" height="48" alt="" loading="lazy" class="w-12 h-12 rounded-xl shrink-0">
+                <span class="block">
+                    <span class="block font-bold text-slate-900 leading-tight">Cosmos Nonograms</span>
+                    <span class="block text-sm text-slate-500">Logic Art</span>
+                </span>
+            </a>
+            <a href="games/wordconnect/" class="flex items-center gap-4 p-4 bg-white rounded-2xl border border-slate-100 shadow-sm hover:shadow-md transition">
+                <img src="img/games/wordconnect.webp" width="48" height="48" alt="" loading="lazy" class="w-12 h-12 rounded-xl shrink-0">
+                <span class="block">
+                    <span class="block font-bold text-slate-900 leading-tight">Word Connect</span>
+                    <span class="block text-sm text-slate-500">Anagram Puzzle</span>
+                </span>
+            </a>
+            <a href="games/killersudoku/" class="flex items-center gap-4 p-4 bg-white rounded-2xl border border-slate-100 shadow-sm hover:shadow-md transition">
+                <img src="img/games/killersudoku.webp" width="48" height="48" alt="" loading="lazy" class="w-12 h-12 rounded-xl shrink-0">
+                <span class="block">
+                    <span class="block font-bold text-slate-900 leading-tight">Killer Sudoku</span>
+                    <span class="block text-sm text-slate-500">Sum Puzzles</span>
+                </span>
+            </a>
+            <a href="games/jigsaw/" class="flex items-center gap-4 p-4 bg-white rounded-2xl border border-slate-100 shadow-sm hover:shadow-md transition">
+                <img src="img/games/jigsaw.webp" width="48" height="48" alt="" loading="lazy" class="w-12 h-12 rounded-xl shrink-0">
+                <span class="block">
+                    <span class="block font-bold text-slate-900 leading-tight">Jigsaw Puzzles</span>
+                    <span class="block text-sm text-slate-500">Cosmos Art</span>
+                </span>
+            </a>
+            <a href="games/mahjong/" class="flex items-center gap-4 p-4 bg-white rounded-2xl border border-slate-100 shadow-sm hover:shadow-md transition">
+                <img src="img/games/mahjong.webp" width="48" height="48" alt="" loading="lazy" class="w-12 h-12 rounded-xl shrink-0">
+                <span class="block">
+                    <span class="block font-bold text-slate-900 leading-tight">Mahjong Solitaire</span>
+                    <span class="block text-sm text-slate-500">Tile Pairs</span>
+                </span>
+            </a>
+            <a href="games/triplematch/" class="flex items-center gap-4 p-4 bg-white rounded-2xl border border-slate-100 shadow-sm hover:shadow-md transition">
+                <img src="img/games/triplematch.webp" width="48" height="48" alt="" loading="lazy" class="w-12 h-12 rounded-xl shrink-0">
+                <span class="block">
+                    <span class="block font-bold text-slate-900 leading-tight">Trinket</span>
+                    <span class="block text-sm text-slate-500">Tile Match Puzzle</span>
+                </span>
+            </a>
+            <a href="games/starblast/" class="flex items-center gap-4 p-4 bg-white rounded-2xl border border-slate-100 shadow-sm hover:shadow-md transition">
+                <img src="img/games/starblast.webp" width="48" height="48" alt="" loading="lazy" class="w-12 h-12 rounded-xl shrink-0">
+                <span class="block">
+                    <span class="block font-bold text-slate-900 leading-tight">Star Blast</span>
+                    <span class="block text-sm text-slate-500">Tap Block Puzzle</span>
+                </span>
+            </a>
+            <a href="games/pipeconnect/" class="flex items-center gap-4 p-4 bg-white rounded-2xl border border-slate-100 shadow-sm hover:shadow-md transition">
+                <img src="img/games/pipeconnect.webp" width="48" height="48" alt="" loading="lazy" class="w-12 h-12 rounded-xl shrink-0">
+                <span class="block">
+                    <span class="block font-bold text-slate-900 leading-tight">Pipe Connect</span>
+                    <span class="block text-sm text-slate-500">Dot Puzzle</span>
+                </span>
+            </a>
+            <a href="games/taparrows/" class="flex items-center gap-4 p-4 bg-white rounded-2xl border border-slate-100 shadow-sm hover:shadow-md transition">
+                <img src="img/games/taparrows.webp" width="48" height="48" alt="" loading="lazy" class="w-12 h-12 rounded-xl shrink-0">
+                <span class="block">
+                    <span class="block font-bold text-slate-900 leading-tight">Tap Away</span>
+                    <span class="block text-sm text-slate-500">Arrow Puzzle</span>
+                </span>
+            </a>
+            <a href="games/yarnloop/" class="flex items-center gap-4 p-4 bg-white rounded-2xl border border-slate-100 shadow-sm hover:shadow-md transition">
+                <img src="img/games/yarnloop.webp" width="48" height="48" alt="" loading="lazy" class="w-12 h-12 rounded-xl shrink-0">
+                <span class="block">
+                    <span class="block font-bold text-slate-900 leading-tight">Color Loader</span>
+                    <span class="block text-sm text-slate-500">Tile Puzzle</span>
+                </span>
+            </a>
+            <a href="games/roost/" class="flex items-center gap-4 p-4 bg-white rounded-2xl border border-slate-100 shadow-sm hover:shadow-md transition">
+                <img src="img/games/roost.webp" width="48" height="48" alt="" loading="lazy" class="w-12 h-12 rounded-xl shrink-0">
+                <span class="block">
+                    <span class="block font-bold text-slate-900 leading-tight">Roost</span>
+                    <span class="block text-sm text-slate-500">Owl Logic Puzzle</span>
+                </span>
+            </a>
+            <a href="games/busjam/" class="flex items-center gap-4 p-4 bg-white rounded-2xl border border-slate-100 shadow-sm hover:shadow-md transition">
+                <img src="img/games/busjam.webp" width="48" height="48" alt="" loading="lazy" class="w-12 h-12 rounded-xl shrink-0">
+                <span class="block">
+                    <span class="block font-bold text-slate-900 leading-tight">Bus Depot</span>
+                    <span class="block text-sm text-slate-500">Color Sort Puzzle</span>
+                </span>
+            </a>
+            <a href="games/coinsort/" class="flex items-center gap-4 p-4 bg-white rounded-2xl border border-slate-100 shadow-sm hover:shadow-md transition">
+                <img src="img/games/coinsort.webp" width="48" height="48" alt="" loading="lazy" class="w-12 h-12 rounded-xl shrink-0">
+                <span class="block">
+                    <span class="block font-bold text-slate-900 leading-tight">Coin Sort</span>
+                    <span class="block text-sm text-slate-500">Sorting Puzzle</span>
+                </span>
+            </a>
+            <a href="games/watersort/" class="flex items-center gap-4 p-4 bg-white rounded-2xl border border-slate-100 shadow-sm hover:shadow-md transition">
+                <img src="img/games/watersort.webp" width="48" height="48" alt="" loading="lazy" class="w-12 h-12 rounded-xl shrink-0">
+                <span class="block">
+                    <span class="block font-bold text-slate-900 leading-tight">Water Sort</span>
+                    <span class="block text-sm text-slate-500">Pour Color Puzzle</span>
+                </span>
+            </a>
+            <a href="games/colorbynumber/" class="flex items-center gap-4 p-4 bg-white rounded-2xl border border-slate-100 shadow-sm hover:shadow-md transition">
+                <img src="img/games/colorbynumber.webp" width="48" height="48" alt="" loading="lazy" class="w-12 h-12 rounded-xl shrink-0">
+                <span class="block">
+                    <span class="block font-bold text-slate-900 leading-tight">Color by Number</span>
+                    <span class="block text-sm text-slate-500">Pixel Art</span>
+                </span>
+            </a>
+            <a href="games/soccer/" class="flex items-center gap-4 p-4 bg-white rounded-2xl border border-slate-100 shadow-sm hover:shadow-md transition">
+                <img src="img/games/soccer.webp" width="48" height="48" alt="" loading="lazy" class="w-12 h-12 rounded-xl shrink-0">
+                <span class="block">
+                    <span class="block font-bold text-slate-900 leading-tight">Curve Soccer</span>
+                    <span class="block text-sm text-slate-500">Football Shots</span>
+                </span>
+            </a>
+            <a href="games/pixtopple/" class="flex items-center gap-4 p-4 bg-white rounded-2xl border border-slate-100 shadow-sm hover:shadow-md transition">
+                <img src="img/games/pixtopple.webp" width="48" height="48" alt="" loading="lazy" class="w-12 h-12 rounded-xl shrink-0">
+                <span class="block">
+                    <span class="block font-bold text-slate-900 leading-tight">Pixtopple</span>
+                    <span class="block text-sm text-slate-500">Domino Pixel Art</span>
+                </span>
+            </a>
+            <a href="games/capsuletwist/" class="flex items-center gap-4 p-4 bg-white rounded-2xl border border-slate-100 shadow-sm hover:shadow-md transition">
+                <img src="img/games/capsule_twist.webp" width="48" height="48" alt="" loading="lazy" class="w-12 h-12 rounded-xl shrink-0">
+                <span class="block">
+                    <span class="block font-bold text-slate-900 leading-tight">Capsule Twist</span>
+                    <span class="block text-sm text-slate-500">Rotate Puzzle</span>
+                </span>
+            </a>
+            <a href="games/rosewindow/" class="flex items-center gap-4 p-4 bg-white rounded-2xl border border-slate-100 shadow-sm hover:shadow-md transition">
+                <img src="img/games/rosewindow.webp" width="48" height="48" alt="" loading="lazy" class="w-12 h-12 rounded-xl shrink-0">
+                <span class="block">
+                    <span class="block font-bold text-slate-900 leading-tight">Rosewindow</span>
+                    <span class="block text-sm text-slate-500">Light Puzzle</span>
+                </span>
+            </a>
+            <a href="games/crumbshare/" class="flex items-center gap-4 p-4 bg-white rounded-2xl border border-slate-100 shadow-sm hover:shadow-md transition">
+                <img src="img/games/crumbshare.webp" width="48" height="48" alt="" loading="lazy" class="w-12 h-12 rounded-xl shrink-0">
+                <span class="block">
+                    <span class="block font-bold text-slate-900 leading-tight">Crumbshare</span>
+                    <span class="block text-sm text-slate-500">Cake Cut Puzzle</span>
+                </span>
+            </a>
+            <a href="games/winduptoyshop/" class="flex items-center gap-4 p-4 bg-white rounded-2xl border border-slate-100 shadow-sm hover:shadow-md transition">
+                <img src="img/games/windup_toyshop.webp" width="48" height="48" alt="" loading="lazy" class="w-12 h-12 rounded-xl shrink-0">
+                <span class="block">
+                    <span class="block font-bold text-slate-900 leading-tight">Windup Toyshop</span>
+                    <span class="block text-sm text-slate-500">Gear Puzzle</span>
+                </span>
+            </a>
+            <a href="games/cleanbreak/" class="flex items-center gap-4 p-4 bg-white rounded-2xl border border-slate-100 shadow-sm hover:shadow-md transition">
+                <img src="img/games/clean_break.webp" width="48" height="48" alt="" loading="lazy" class="w-12 h-12 rounded-xl shrink-0">
+                <span class="block">
+                    <span class="block font-bold text-slate-900 leading-tight">Clean Break</span>
+                    <span class="block text-sm text-slate-500">Smash &amp; Knockdown</span>
+                </span>
+            </a>
+            <a href="games/nudgewood/" class="flex items-center gap-4 p-4 bg-white rounded-2xl border border-slate-100 shadow-sm hover:shadow-md transition">
+                <img src="games/img/nudgewood.webp" width="48" height="48" alt="" loading="lazy" class="w-12 h-12 rounded-xl shrink-0">
+                <span class="block">
+                    <span class="block font-bold text-slate-900 leading-tight">Nudgewood</span>
+                    <span class="block text-sm text-slate-500">Slide Block Puzzle</span>
+                </span>
+            </a>
+            <a href="games/tilewend/" class="flex items-center gap-4 p-4 bg-white rounded-2xl border border-slate-100 shadow-sm hover:shadow-md transition">
+                <img src="games/img/tilewend.webp" width="48" height="48" alt="" loading="lazy" class="w-12 h-12 rounded-xl shrink-0">
+                <span class="block">
+                    <span class="block font-bold text-slate-900 leading-tight">Tilewend</span>
+                    <span class="block text-sm text-slate-500">Number Slide Puzzle</span>
+                </span>
+            </a>
+            <a href="games/hopverge/" class="flex items-center gap-4 p-4 bg-white rounded-2xl border border-slate-100 shadow-sm hover:shadow-md transition">
+                <img src="games/img/hopverge.webp" width="48" height="48" alt="" loading="lazy" class="w-12 h-12 rounded-xl shrink-0">
+                <span class="block">
+                    <span class="block font-bold text-slate-900 leading-tight">Hopverge</span>
+                    <span class="block text-sm text-slate-500">Road Crossing Game</span>
+                </span>
+            </a>
+        </div>
+        <p class="mt-6 text-center">
+            <a href="https://play.google.com/store/apps/dev?id=4658730428149254369" target="_blank" rel="noopener noreferrer" aria-label="See all our games on Google Play (opens in a new tab)" class="inline-flex items-center gap-2 text-brand-700 font-semibold hover:underline">
+                <i aria-hidden="true" class="fa-brands fa-google-play text-sm"></i> See all our games on Google Play <i aria-hidden="true" class="fa-solid fa-arrow-up-right-from-square text-xs"></i>
+            </a>
+        </p>
+
+        <!-- EasyTaxer — real product -->
+        <div class="mt-12 bg-slate-50 rounded-3xl p-8 shadow-sm border border-slate-100 hover:shadow-md transition flex flex-col justify-between">
+            <div>
+                <div class="flex items-center gap-3 mb-6">
+                    <div class="w-12 h-12 bg-brand-700 rounded-xl flex items-center justify-center text-white font-bold text-lg">E</div>
+                    <div>
+                        <h3 class="text-2xl font-bold text-slate-900">EasyTaxer</h3>
+                        <p class="text-sm text-slate-500">HMRC-recognised Making Tax Digital software</p>
+                    </div>
+                </div>
+                <p class="text-slate-600 mb-6">Our flagship product. EasyTaxer helps UK sole traders and landlords meet their Making Tax Digital for Income Tax obligations — recording income and expenses, calculating tax in real time, and submitting quarterly updates and final declarations directly to HMRC. It&apos;s a live, revenue-generating SaaS platform we designed, built and run in-house.</p>
+            </div>
+            <a href="https://www.easytaxer.com" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-brand-600 font-semibold hover:underline">
+                Visit easytaxer.com <i aria-hidden="true" class="fa-solid fa-arrow-up-right-from-square text-xs"></i>
+            </a>
         </div>
     </div>
 </section>
@@ -579,278 +856,6 @@
             </div>
             <p class="text-sm text-slate-500 text-center mt-6">All prices include VAT at 20%. Something bigger or different? Tell us what you need and we&apos;ll give you a price.</p>
         </div>
-    </div>
-</section>
-
-<!-- Products / Portfolio -->
-<section id="products" class="py-24 bg-white border-t border-slate-100">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="text-center mb-16">
-            <h2 class="text-3xl md:text-4xl font-bold text-slate-900 mb-4">Our products</h2>
-            <p class="text-lg text-slate-500">We don&apos;t just consult on software — we build, own and operate it. Here&apos;s what we run.</p>
-        </div>
-
-        <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
-            <!-- EasyTaxer — real product -->
-            <div class="lg:col-span-2 bg-slate-50 rounded-3xl p-8 shadow-sm border border-slate-100 hover:shadow-md transition flex flex-col justify-between">
-                <div>
-                    <div class="flex items-center gap-3 mb-6">
-                        <div class="w-12 h-12 bg-brand-700 rounded-xl flex items-center justify-center text-white font-bold text-lg">E</div>
-                        <div>
-                            <h3 class="text-2xl font-bold text-slate-900">EasyTaxer</h3>
-                            <p class="text-sm text-slate-500">HMRC-recognised Making Tax Digital software</p>
-                        </div>
-                    </div>
-                    <p class="text-slate-600 mb-6">Our flagship product. EasyTaxer helps UK sole traders and landlords meet their Making Tax Digital for Income Tax obligations — recording income and expenses, calculating tax in real time, and submitting quarterly updates and final declarations directly to HMRC. It&apos;s a live, revenue-generating SaaS platform we designed, built and run in-house.</p>
-                </div>
-                <a href="https://www.easytaxer.com" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-brand-600 font-semibold hover:underline">
-                    Visit easytaxer.com <i aria-hidden="true" class="fa-solid fa-arrow-up-right-from-square text-xs"></i>
-                </a>
-            </div>
-
-            <!-- Android games portfolio -->
-            <div class="bg-slate-900 text-white rounded-3xl p-8 shadow-sm hover:shadow-md transition relative overflow-hidden flex flex-col justify-between">
-                <div class="relative z-10">
-                    <div class="w-12 h-12 bg-white/10 rounded-xl flex items-center justify-center text-xl mb-6"><i aria-hidden="true" class="fa-solid fa-gamepad"></i></div>
-                    <h3 class="text-2xl font-bold mb-2">Android games</h3>
-                    <p class="text-slate-300 mb-4">32 casual, easy-to-pick-up mobile games, live on Google Play — built, shipped and maintained by the same team.</p>
-                </div>
-                <a href="games/" class="relative z-10 mt-8 bg-white text-slate-900 px-5 py-2.5 rounded-full text-sm font-semibold hover:bg-slate-50 transition flex items-center justify-center gap-2">
-                    See all our games <i aria-hidden="true" class="fa-solid fa-arrow-right text-sm"></i>
-                </a>
-                <div class="absolute bottom-0 right-0 w-32 h-32 bg-brand-500 rounded-full blur-3xl opacity-20"></div>
-            </div>
-        </div>
-
-        <h3 class="text-xl font-bold text-slate-900 mt-12 mb-4">
-            <a href="https://play.google.com/store/apps/dev?id=4658730428149254369" target="_blank" rel="noopener noreferrer" aria-label="Our games on Google Play (opens in a new tab)" class="inline-flex items-center gap-2 hover:underline">
-                Our games on Google Play <i aria-hidden="true" class="fa-solid fa-arrow-up-right-from-square text-xs text-brand-700"></i>
-            </a>
-        </h3>
-        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
-            <a href="games/game2048/" class="flex items-center gap-4 p-4 bg-white rounded-2xl border border-slate-100 shadow-sm hover:shadow-md transition">
-                <img src="img/games/game2048.webp" width="48" height="48" alt="" loading="lazy" class="w-12 h-12 rounded-xl shrink-0">
-                <span class="block">
-                    <span class="block font-bold text-slate-900 leading-tight">2048 Cosmos</span>
-                    <span class="block text-sm text-slate-500">Number Puzzle</span>
-                </span>
-            </a>
-            <a href="games/wordsearch/" class="flex items-center gap-4 p-4 bg-white rounded-2xl border border-slate-100 shadow-sm hover:shadow-md transition">
-                <img src="img/games/wordsearch.webp" width="48" height="48" alt="" loading="lazy" class="w-12 h-12 rounded-xl shrink-0">
-                <span class="block">
-                    <span class="block font-bold text-slate-900 leading-tight">Word Search</span>
-                    <span class="block text-sm text-slate-500">Word Find Puzzle</span>
-                </span>
-            </a>
-            <a href="games/drop2048/" class="flex items-center gap-4 p-4 bg-white rounded-2xl border border-slate-100 shadow-sm hover:shadow-md transition">
-                <img src="img/games/drop2048.webp" width="48" height="48" alt="" loading="lazy" class="w-12 h-12 rounded-xl shrink-0">
-                <span class="block">
-                    <span class="block font-bold text-slate-900 leading-tight">2048 Drop</span>
-                    <span class="block text-sm text-slate-500">Falling Tile Merge</span>
-                </span>
-            </a>
-            <a href="games/idlegalaxy/" class="flex items-center gap-4 p-4 bg-white rounded-2xl border border-slate-100 shadow-sm hover:shadow-md transition">
-                <img src="img/games/idlegalaxy.webp" width="48" height="48" alt="" loading="lazy" class="w-12 h-12 rounded-xl shrink-0">
-                <span class="block">
-                    <span class="block font-bold text-slate-900 leading-tight">Starbit</span>
-                    <span class="block text-sm text-slate-500">Space Idle Tycoon</span>
-                </span>
-            </a>
-            <a href="games/blockpuzzle/" class="flex items-center gap-4 p-4 bg-white rounded-2xl border border-slate-100 shadow-sm hover:shadow-md transition">
-                <img src="img/games/blockpuzzle.webp" width="48" height="48" alt="" loading="lazy" class="w-12 h-12 rounded-xl shrink-0">
-                <span class="block">
-                    <span class="block font-bold text-slate-900 leading-tight">Block Puzzle</span>
-                    <span class="block text-sm text-slate-500">9x9 Sudoku Grid</span>
-                </span>
-            </a>
-            <a href="games/hexaway/" class="flex items-center gap-4 p-4 bg-white rounded-2xl border border-slate-100 shadow-sm hover:shadow-md transition">
-                <img src="img/games/hexaway.webp" width="48" height="48" alt="" loading="lazy" class="w-12 h-12 rounded-xl shrink-0">
-                <span class="block">
-                    <span class="block font-bold text-slate-900 leading-tight">Hexodus</span>
-                    <span class="block text-sm text-slate-500">Hexa Block Puzzle</span>
-                </span>
-            </a>
-            <a href="games/cosmosmerge/" class="flex items-center gap-4 p-4 bg-white rounded-2xl border border-slate-100 shadow-sm hover:shadow-md transition">
-                <img src="img/games/cosmosmerge.webp" width="48" height="48" alt="" loading="lazy" class="w-12 h-12 rounded-xl shrink-0">
-                <span class="block">
-                    <span class="block font-bold text-slate-900 leading-tight">Cosmos Merge</span>
-                    <span class="block text-sm text-slate-500">Planet Drop</span>
-                </span>
-            </a>
-            <a href="games/cosmospicross/" class="flex items-center gap-4 p-4 bg-white rounded-2xl border border-slate-100 shadow-sm hover:shadow-md transition">
-                <img src="img/games/cosmospicross.webp" width="48" height="48" alt="" loading="lazy" class="w-12 h-12 rounded-xl shrink-0">
-                <span class="block">
-                    <span class="block font-bold text-slate-900 leading-tight">Cosmos Nonograms</span>
-                    <span class="block text-sm text-slate-500">Logic Art</span>
-                </span>
-            </a>
-            <a href="games/wordconnect/" class="flex items-center gap-4 p-4 bg-white rounded-2xl border border-slate-100 shadow-sm hover:shadow-md transition">
-                <img src="img/games/wordconnect.webp" width="48" height="48" alt="" loading="lazy" class="w-12 h-12 rounded-xl shrink-0">
-                <span class="block">
-                    <span class="block font-bold text-slate-900 leading-tight">Word Connect</span>
-                    <span class="block text-sm text-slate-500">Anagram Puzzle</span>
-                </span>
-            </a>
-            <a href="games/killersudoku/" class="flex items-center gap-4 p-4 bg-white rounded-2xl border border-slate-100 shadow-sm hover:shadow-md transition">
-                <img src="img/games/killersudoku.webp" width="48" height="48" alt="" loading="lazy" class="w-12 h-12 rounded-xl shrink-0">
-                <span class="block">
-                    <span class="block font-bold text-slate-900 leading-tight">Killer Sudoku</span>
-                    <span class="block text-sm text-slate-500">Sum Puzzles</span>
-                </span>
-            </a>
-            <a href="games/jigsaw/" class="flex items-center gap-4 p-4 bg-white rounded-2xl border border-slate-100 shadow-sm hover:shadow-md transition">
-                <img src="img/games/jigsaw.webp" width="48" height="48" alt="" loading="lazy" class="w-12 h-12 rounded-xl shrink-0">
-                <span class="block">
-                    <span class="block font-bold text-slate-900 leading-tight">Jigsaw Puzzles</span>
-                    <span class="block text-sm text-slate-500">Cosmos Art</span>
-                </span>
-            </a>
-            <a href="games/mahjong/" class="flex items-center gap-4 p-4 bg-white rounded-2xl border border-slate-100 shadow-sm hover:shadow-md transition">
-                <img src="img/games/mahjong.webp" width="48" height="48" alt="" loading="lazy" class="w-12 h-12 rounded-xl shrink-0">
-                <span class="block">
-                    <span class="block font-bold text-slate-900 leading-tight">Mahjong Solitaire</span>
-                    <span class="block text-sm text-slate-500">Tile Pairs</span>
-                </span>
-            </a>
-            <a href="games/triplematch/" class="flex items-center gap-4 p-4 bg-white rounded-2xl border border-slate-100 shadow-sm hover:shadow-md transition">
-                <img src="img/games/triplematch.webp" width="48" height="48" alt="" loading="lazy" class="w-12 h-12 rounded-xl shrink-0">
-                <span class="block">
-                    <span class="block font-bold text-slate-900 leading-tight">Trinket</span>
-                    <span class="block text-sm text-slate-500">Tile Match Puzzle</span>
-                </span>
-            </a>
-            <a href="games/starblast/" class="flex items-center gap-4 p-4 bg-white rounded-2xl border border-slate-100 shadow-sm hover:shadow-md transition">
-                <img src="img/games/starblast.webp" width="48" height="48" alt="" loading="lazy" class="w-12 h-12 rounded-xl shrink-0">
-                <span class="block">
-                    <span class="block font-bold text-slate-900 leading-tight">Star Blast</span>
-                    <span class="block text-sm text-slate-500">Tap Block Puzzle</span>
-                </span>
-            </a>
-            <a href="games/pipeconnect/" class="flex items-center gap-4 p-4 bg-white rounded-2xl border border-slate-100 shadow-sm hover:shadow-md transition">
-                <img src="img/games/pipeconnect.webp" width="48" height="48" alt="" loading="lazy" class="w-12 h-12 rounded-xl shrink-0">
-                <span class="block">
-                    <span class="block font-bold text-slate-900 leading-tight">Pipe Connect</span>
-                    <span class="block text-sm text-slate-500">Dot Puzzle</span>
-                </span>
-            </a>
-            <a href="games/taparrows/" class="flex items-center gap-4 p-4 bg-white rounded-2xl border border-slate-100 shadow-sm hover:shadow-md transition">
-                <img src="img/games/taparrows.webp" width="48" height="48" alt="" loading="lazy" class="w-12 h-12 rounded-xl shrink-0">
-                <span class="block">
-                    <span class="block font-bold text-slate-900 leading-tight">Tap Away</span>
-                    <span class="block text-sm text-slate-500">Arrow Puzzle</span>
-                </span>
-            </a>
-            <a href="games/yarnloop/" class="flex items-center gap-4 p-4 bg-white rounded-2xl border border-slate-100 shadow-sm hover:shadow-md transition">
-                <img src="img/games/yarnloop.webp" width="48" height="48" alt="" loading="lazy" class="w-12 h-12 rounded-xl shrink-0">
-                <span class="block">
-                    <span class="block font-bold text-slate-900 leading-tight">Color Loader</span>
-                    <span class="block text-sm text-slate-500">Tile Puzzle</span>
-                </span>
-            </a>
-            <a href="games/roost/" class="flex items-center gap-4 p-4 bg-white rounded-2xl border border-slate-100 shadow-sm hover:shadow-md transition">
-                <img src="img/games/roost.webp" width="48" height="48" alt="" loading="lazy" class="w-12 h-12 rounded-xl shrink-0">
-                <span class="block">
-                    <span class="block font-bold text-slate-900 leading-tight">Roost</span>
-                    <span class="block text-sm text-slate-500">Owl Logic Puzzle</span>
-                </span>
-            </a>
-            <a href="games/busjam/" class="flex items-center gap-4 p-4 bg-white rounded-2xl border border-slate-100 shadow-sm hover:shadow-md transition">
-                <img src="img/games/busjam.webp" width="48" height="48" alt="" loading="lazy" class="w-12 h-12 rounded-xl shrink-0">
-                <span class="block">
-                    <span class="block font-bold text-slate-900 leading-tight">Bus Depot</span>
-                    <span class="block text-sm text-slate-500">Color Sort Puzzle</span>
-                </span>
-            </a>
-            <a href="games/coinsort/" class="flex items-center gap-4 p-4 bg-white rounded-2xl border border-slate-100 shadow-sm hover:shadow-md transition">
-                <img src="img/games/coinsort.webp" width="48" height="48" alt="" loading="lazy" class="w-12 h-12 rounded-xl shrink-0">
-                <span class="block">
-                    <span class="block font-bold text-slate-900 leading-tight">Coin Sort</span>
-                    <span class="block text-sm text-slate-500">Sorting Puzzle</span>
-                </span>
-            </a>
-            <a href="games/watersort/" class="flex items-center gap-4 p-4 bg-white rounded-2xl border border-slate-100 shadow-sm hover:shadow-md transition">
-                <img src="img/games/watersort.webp" width="48" height="48" alt="" loading="lazy" class="w-12 h-12 rounded-xl shrink-0">
-                <span class="block">
-                    <span class="block font-bold text-slate-900 leading-tight">Water Sort</span>
-                    <span class="block text-sm text-slate-500">Pour Color Puzzle</span>
-                </span>
-            </a>
-            <a href="games/colorbynumber/" class="flex items-center gap-4 p-4 bg-white rounded-2xl border border-slate-100 shadow-sm hover:shadow-md transition">
-                <img src="img/games/colorbynumber.webp" width="48" height="48" alt="" loading="lazy" class="w-12 h-12 rounded-xl shrink-0">
-                <span class="block">
-                    <span class="block font-bold text-slate-900 leading-tight">Color by Number</span>
-                    <span class="block text-sm text-slate-500">Pixel Art</span>
-                </span>
-            </a>
-            <a href="games/soccer/" class="flex items-center gap-4 p-4 bg-white rounded-2xl border border-slate-100 shadow-sm hover:shadow-md transition">
-                <img src="img/games/soccer.webp" width="48" height="48" alt="" loading="lazy" class="w-12 h-12 rounded-xl shrink-0">
-                <span class="block">
-                    <span class="block font-bold text-slate-900 leading-tight">Curve Soccer</span>
-                    <span class="block text-sm text-slate-500">Football Shots</span>
-                </span>
-            </a>
-            <a href="games/pixtopple/" class="flex items-center gap-4 p-4 bg-white rounded-2xl border border-slate-100 shadow-sm hover:shadow-md transition">
-                <img src="img/games/pixtopple.webp" width="48" height="48" alt="" loading="lazy" class="w-12 h-12 rounded-xl shrink-0">
-                <span class="block">
-                    <span class="block font-bold text-slate-900 leading-tight">Pixtopple</span>
-                    <span class="block text-sm text-slate-500">Domino Pixel Art</span>
-                </span>
-            </a>
-            <a href="games/capsuletwist/" class="flex items-center gap-4 p-4 bg-white rounded-2xl border border-slate-100 shadow-sm hover:shadow-md transition">
-                <img src="img/games/capsule_twist.webp" width="48" height="48" alt="" loading="lazy" class="w-12 h-12 rounded-xl shrink-0">
-                <span class="block">
-                    <span class="block font-bold text-slate-900 leading-tight">Capsule Twist</span>
-                    <span class="block text-sm text-slate-500">Rotate Puzzle</span>
-                </span>
-            </a>
-            <a href="games/rosewindow/" class="flex items-center gap-4 p-4 bg-white rounded-2xl border border-slate-100 shadow-sm hover:shadow-md transition">
-                <img src="img/games/rosewindow.webp" width="48" height="48" alt="" loading="lazy" class="w-12 h-12 rounded-xl shrink-0">
-                <span class="block">
-                    <span class="block font-bold text-slate-900 leading-tight">Rosewindow</span>
-                    <span class="block text-sm text-slate-500">Light Puzzle</span>
-                </span>
-            </a>
-            <a href="games/crumbshare/" class="flex items-center gap-4 p-4 bg-white rounded-2xl border border-slate-100 shadow-sm hover:shadow-md transition">
-                <img src="img/games/crumbshare.webp" width="48" height="48" alt="" loading="lazy" class="w-12 h-12 rounded-xl shrink-0">
-                <span class="block">
-                    <span class="block font-bold text-slate-900 leading-tight">Crumbshare</span>
-                    <span class="block text-sm text-slate-500">Cake Cut Puzzle</span>
-                </span>
-            </a>
-            <a href="games/winduptoyshop/" class="flex items-center gap-4 p-4 bg-white rounded-2xl border border-slate-100 shadow-sm hover:shadow-md transition">
-                <img src="img/games/windup_toyshop.webp" width="48" height="48" alt="" loading="lazy" class="w-12 h-12 rounded-xl shrink-0">
-                <span class="block">
-                    <span class="block font-bold text-slate-900 leading-tight">Windup Toyshop</span>
-                    <span class="block text-sm text-slate-500">Gear Puzzle</span>
-                </span>
-            </a>
-            <a href="games/cleanbreak/" class="flex items-center gap-4 p-4 bg-white rounded-2xl border border-slate-100 shadow-sm hover:shadow-md transition">
-                <img src="img/games/clean_break.webp" width="48" height="48" alt="" loading="lazy" class="w-12 h-12 rounded-xl shrink-0">
-                <span class="block">
-                    <span class="block font-bold text-slate-900 leading-tight">Clean Break</span>
-                    <span class="block text-sm text-slate-500">Smash &amp; Knockdown</span>
-                </span>
-            </a>
-            <a href="games/nudgewood/" class="flex items-center gap-4 p-4 bg-white rounded-2xl border border-slate-100 shadow-sm hover:shadow-md transition">
-                <img src="games/img/nudgewood.webp" width="48" height="48" alt="" loading="lazy" class="w-12 h-12 rounded-xl shrink-0">
-                <span class="block">
-                    <span class="block font-bold text-slate-900 leading-tight">Nudgewood</span>
-                    <span class="block text-sm text-slate-500">Slide Block Puzzle</span>
-                </span>
-            </a>
-            <a href="games/tilewend/" class="flex items-center gap-4 p-4 bg-white rounded-2xl border border-slate-100 shadow-sm hover:shadow-md transition">
-                <img src="games/img/tilewend.webp" width="48" height="48" alt="" loading="lazy" class="w-12 h-12 rounded-xl shrink-0">
-                <span class="block">
-                    <span class="block font-bold text-slate-900 leading-tight">Tilewend</span>
-                    <span class="block text-sm text-slate-500">Number Slide Puzzle</span>
-                </span>
-            </a>
-        </div>
-        <p class="mt-6 text-center">
-            <a href="https://play.google.com/store/apps/dev?id=4658730428149254369" target="_blank" rel="noopener noreferrer" aria-label="See all our games on Google Play (opens in a new tab)" class="inline-flex items-center gap-2 text-brand-700 font-semibold hover:underline">
-                <i aria-hidden="true" class="fa-brands fa-google-play text-sm"></i> See all our games on Google Play <i aria-hidden="true" class="fa-solid fa-arrow-up-right-from-square text-xs"></i>
-            </a>
-        </p>
     </div>
 </section>
 

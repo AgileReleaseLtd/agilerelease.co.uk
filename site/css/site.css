@@ -502,3 +502,22 @@
 .form-sent h3:focus {
     outline: none;
 }
+
+/* Home: the Android games card runs the full width of the products section, so on wider screens the text
+   sits on the left and the button on the right. */
+@media (min-width: 768px) {
+    .games-card {
+        flex-direction: row;
+        align-items: center;
+        gap: 2rem;
+    }
+
+    .games-card p {
+        margin-bottom: 0;
+    }
+
+    .games-card > a {
+        margin-top: 0;
+        flex-shrink: 0;
+    }
+}
