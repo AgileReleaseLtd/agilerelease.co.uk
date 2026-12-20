@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Write site/games/: the games page and one page per game.
+"""Write site/games/: the games page and one page per game; and site/404.html, which shares their header and footer.
 
     python3 scripts/build-games.py             # commit the result
     python3 scripts/build-games.py --preview   # also shows hidden games; never commit that
@@ -265,6 +265,50 @@ for i, p in pages.items():
         ld.append({'@context': 'https://schema.org', '@type': 'VideoObject', 'name': v['title'], 'description': f"Gameplay of {p['name']}: {plain}",
                    'thumbnailUrl': f'{BASE}{pic}/video.webp', 'uploadDate': v['date'], 'embedUrl': f"https://www.youtube-nocookie.com/embed/{v['id']}"})
     page(f'games/{i}/', f"{p['name']}: {plain} | Agile Release", desc, og, body, ld, theme=i, script=True)
+
+# ---- the "page not found" page -------------------------------------------------------------------------------------
+# GitHub Pages serves site/404.html for any address without a page, at that address, so every link in it is absolute
+# (NAV and FOOTER already are). It carries noindex, which keeps it out of the sitemap.
+(SITE / '404.html').write_text(f'''<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#0369a1">
+    <title>Page not found | Agile Release</title>
+    <meta name="robots" content="noindex">
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+    <link rel="icon" href="/favicon.ico" sizes="32x32">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+    <link rel="stylesheet" href="/css/fonts.css">
+    <link rel="stylesheet" href="/css/tailwind.css">
+    <link rel="stylesheet" href="/css/site.css">
+    <link rel="stylesheet" href="/css/fontawesome.min.css">
+    <script src="/js/site.js" defer></script>
+    <script src="/js/ga4-config.js" defer></script>
+    <script src="/js/consent.js" defer></script>
+</head>
+<body class="font-sans text-slate-600 antialiased relative">
+
+{NAV}
+
+<main class="nf">
+    <p class="nf-code">404</p>
+    <h1>We can&apos;t find that page</h1>
+    <p class="nf-lead">It may have moved, or the address may have a typo. Most people are looking for one of these:</p>
+    <ul class="nf-links">
+        <li><a href="/"><i aria-hidden="true" class="fa-solid fa-house"></i> Home page</a></li>
+        <li><a href="/games/"><i aria-hidden="true" class="fa-solid fa-gamepad"></i> Our {total} Android games</a></li>
+        <li><a href="/#websites"><i aria-hidden="true" class="fa-solid fa-globe"></i> Websites for businesses</a></li>
+        <li><a href="mailto:info@agilerelease.co.uk"><i aria-hidden="true" class="fa-solid fa-envelope"></i> Email us</a></li>
+    </ul>
+</main>
+
+{FOOTER}
+
+</body>
+</html>
+''')
 
 # ---- sitemap --------------------------------------------------------------------------------------------------------
 f = SITE / 'sitemap.xml'

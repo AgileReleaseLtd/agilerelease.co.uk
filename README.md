@@ -12,6 +12,7 @@ The company website of **Agile Release Limited** (Company No. 13237670): a stati
 | `site/.well-known/assetlinks.json` | Android App Links: lets the Roost app open `https://agilerelease.co.uk/c/roost` links itself. Lists the app's package and its signing certificate fingerprints. |
 | `pages.conf` | The site's settings: its domain and its Google Analytics 4 measurement id. |
 | `scripts/build-pages.sh` | Builds `_site/` from `site/` and checks the result. |
+| `scripts/subset-icons.py`, `scripts/fontawesome/` | The site serves Font Awesome cut down to the icons its pages use (a few KB instead of about 350 KB). `scripts/fontawesome/` holds the full copy, which is not published; the script writes the cut-down CSS and fonts into `site/css/`. |
 | `.github/workflows/pages.yml` | Runs the build and publishes `_site/` to GitHub Pages. |
 | `CNAME` | The custom domain, for reference. With the GitHub Actions publishing source the domain is set in Settings → Pages. |
 | `site/websiteNN-*/` | Sample websites for made-up businesses. Each one lives in its own private repo of the same name; `scripts/sync-sample.sh` copies it in. |
@@ -44,6 +45,10 @@ watch the run in the **Actions** tab. A failed build publishes nothing; the prev
   as its directory), that a page's canonical link names that same URL, and that `site/robots.txt` names the
   sitemap. **Add every new page to `site/sitemap.xml`**, or mark it `<meta name="robots" content="noindex">`; the
   build fails otherwise.
+- checks that the home page has a card for every live game in `scripts/games/pages.txt` (one not marked `hidden`),
+  and that the home and About pages give the right number of games;
+- checks that `css/fontawesome.min.css` carries exactly the icons the pages use. **After using a new icon, run
+  `python3 scripts/subset-icons.py`** (it needs `pip install fonttools brotli`) and commit what it writes.
 
 ### Check locally before pushing
 

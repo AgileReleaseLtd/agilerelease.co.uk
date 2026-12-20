@@ -503,6 +503,12 @@
     outline: none;
 }
 
+/* A link inside a sentence is underlined, not told apart by colour alone. */
+.in-text-link {
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
 /* Home: the Android games card runs the full width of the products section, so on wider screens the text
    sits on the left and the button on the right. */
 @media (min-width: 768px) {
@@ -520,4 +526,73 @@
         margin-top: 0;
         flex-shrink: 0;
     }
+}
+
+/* The "page not found" page (site/404.html, written by scripts/build-games.py). */
+.nf {
+    max-width: 42rem;
+    margin: 0 auto;
+    padding: 9rem 1.5rem 6rem;
+    text-align: center;
+}
+
+.nf-code {
+    font-weight: 800;
+    letter-spacing: 0.15em;
+    color: #0369a1;
+}
+
+.nf h1 {
+    margin: 0.5rem 0 1rem;
+    font-size: 2.25rem;
+    line-height: 1.15;
+    font-weight: 800;
+    color: #0f172a;
+}
+
+.nf-lead {
+    font-size: 1.125rem;
+    line-height: 1.6;
+}
+
+.nf-links {
+    display: grid;
+    gap: 0.75rem;
+    margin-top: 2.5rem;
+    text-align: left;
+}
+
+@media (min-width: 640px) {
+    .nf h1 {
+        font-size: 3rem;
+    }
+
+    .nf-links {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+.nf-links a {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    padding: 1rem 1.25rem;
+    border: 1px solid #e2e8f0;
+    border-radius: 1rem;
+    background: #fff;
+    font-weight: 600;
+    color: #0f172a;
+    transition: border-color 0.15s, box-shadow 0.15s;
+}
+
+.nf-links a:hover,
+.nf-links a:focus-visible {
+    border-color: #0369a1;
+    box-shadow: 0 4px 14px rgb(15 23 42 / 0.08);
+}
+
+.nf-links i {
+    width: 1.25rem;
+    text-align: center;
+    color: #0369a1;
 }

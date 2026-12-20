@@ -14,7 +14,8 @@ Screenshots of client websites, and the names and logos of other companies, belo
 
 Third-party parts keep their own licences:
 
-- Font Awesome Free 6.4.0 (site/css/fontawesome.min.css, site/css/fonts/fa-*): fonts SIL Open Font
+- Font Awesome Free 6.4.0 (site/css/fontawesome.min.css and site/css/fonts/fa-*, cut down to the icons in use by
+  scripts/subset-icons.py from the full copy in scripts/fontawesome/): fonts SIL Open Font
   License 1.1, code MIT License, icons CC BY 4.0. https://fontawesome.com/license/free
 - Plus Jakarta Sans (site/css/fonts/plus-jakarta-sans-*): SIL Open Font License 1.1.
 - Fonts in the sample websites (site/website*/css/fonts/), all SIL Open Font License 1.1: Archivo

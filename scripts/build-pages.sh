@@ -155,5 +155,26 @@ fi
 grep -q -x -F "Sitemap: ${SITEMAP_URL}" "${OUT}/robots.txt" 2> /dev/null \
     || bad "robots.txt does not name Sitemap: ${SITEMAP_URL}"
 
+# Every live game (a "= id | ..." line in scripts/games/pages.txt not marked hidden) has a card in the home page's games
+# list, and the home and About pages give the right number ("32 casual ..."). Hopverge once went live without its card.
+python3 - "$SRC" "${ROOT}/scripts/games/pages.txt" <<'PY' || bad "the home page games list or a games count is out of step with scripts/games/pages.txt"
+import re, sys
+site, pages = sys.argv[1], open(sys.argv[2]).read()
+live = [f[0] for f in (l[2:].split(' | ') for l in pages.splitlines() if l.startswith('= ')) if 'hidden' not in f[4:]]
+home, about = open(site + '/index.html').read(), open(site + '/about-us.html').read()
+problems = [f'home page has no card for {i}' for i in live if f'href="games/{i}/"' not in home]
+for name, text in (('index.html', home), ('about-us.html', about)):
+    counts = re.findall(r'(\d+) casual', text)
+    if counts != [str(len(live))]:
+        problems.append(f'{name} says {counts} casual games, there are {len(live)}')
+for p in problems: print('  ' + p, file=sys.stderr)
+sys.exit(1 if problems else 0)
+PY
+
+# Font Awesome is cut down to the icons the pages use (scripts/subset-icons.py). A page that starts using
+# another icon fails here until that script has been run again and its output committed.
+python3 "${ROOT}/scripts/subset-icons.py" --check \
+    || bad "css/fontawesome.min.css is not cut to the icons the pages use: run python3 scripts/subset-icons.py"
+
 [[ "$fail" -eq 0 ]] || die "checks failed; _site/ must not be published"
 echo "build-pages: _site/ ready for ${SITE_APEX} (${#PAGES[@]} pages; Google Analytics: ${GA4_MEASUREMENT_ID:-off})"
