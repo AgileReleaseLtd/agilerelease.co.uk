@@ -545,3 +545,37 @@ T Hop in behind a car: The gap just behind it is the longest you will get.
 T On a log, think sideways: It carries you along, so step back before you reach the edge.
 Q Can I play one-handed? Yes. A thumb is all you need.
 M soccer cleanbreak pixtopple
+
+= sneakwit | #a84300 | Trick puzzle game | Sneakwit
+H The obvious answer|is wrong.
+I Each level gives you one short goal, like "Wake the cat". The obvious move never works, so look again and find the trick.
+F Twenty trick puzzles: Each one has its own "aha" moment.
+F Your phone is part of it: Drag, hold and swipe, and sometimes tilt, flip, turn or shake.
+F Help when you are stuck: First a glow, then a ghost hand, then the full answer.
+F Light and Dark themes: And it plays offline.
+S Read the goal: It is at the top of the screen.
+S Try the obvious move: Then look for the trick.
+S Finish without a hint: That earns all three stars.
+T Look at everything on the screen: The answer may not be where the goal points.
+T Think about the phone itself: Some puzzles want more than a finger.
+T Retry as often as you like: It is always free.
+Q Is there a time limit? No. There are no timers, so take as long as you like.
+Q Will I need to shake my phone? Sometimes. A few puzzles want a tilt, a flip, a turn or a shake.
+M discwell pixtopple crumbshare
+
+= discwell | #7b2d8e | Four in a row puzzle | Discwell: Four in a Row Puzzle
+H Which column|wins?
+I Each puzzle shows a rack in the middle of a game. Find the drops that make four in a row before the computer can stop you.
+F 300 levels, then Endless: Early puzzles win in one drop. Later ones need two or three.
+F Full matches too: Every fifth level is a whole match against the computer.
+F A Daily Puzzle: With a calendar and a streak. It opens after level 10.
+F Discs you can tell apart: Stars and rings, so you do not need to rely on colour.
+S Pick a column: Slide along the rack and let go to drop your disc.
+S Think ahead: A disc falls to the lowest free spot.
+S Make four in a row: Across, up or diagonally.
+T Make two threats at once: The computer can only block one.
+T Watch the computer's three: Block it before you attack.
+T Look one spot higher: Its block may give you the place you need above it.
+Q Do Undo and Retry cost anything? No. Both are always free.
+Q Can I play again a level I have finished? Yes. The Levels screen lets you replay it and raise its stars.
+M sneakwit nudgewood roost

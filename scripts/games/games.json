@@ -20,7 +20,9 @@
     ["wordconnect", "Word Connect", "Swipe the letters to fill the crossword."],
     ["wordsearch", "Word Search", "Find the hidden words, with a puzzle every day."],
     ["pipeconnect", "Pipe Connect", "Join the matching dots and fill the grid."],
-    ["taparrows", "Tap Away", "Slide every arrow off the board."]
+    ["taparrows", "Tap Away", "Slide every arrow off the board."],
+    ["discwell", "Discwell", "Find the drop that makes four in a row."],
+    ["sneakwit", "Sneakwit", "The obvious answer is wrong. Find the trick."]
    ]
   },
   {
