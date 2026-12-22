@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#0369a1">
+    <title>Tintspill: Pick a colour. Flood the board. | Agile Release</title>
+    <meta name="description" content="Tintspill is a free Android game. Your colour starts in a corner. Tap a colour and your area turns that colour, joining every touching cell of it. Make the board one colour.">
+    <link rel="canonical" href="https://agilerelease.co.uk/games/tintspill/">
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+    <link rel="icon" href="/favicon.ico" sizes="32x32">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Agile Release">
+    <meta property="og:title" content="Tintspill: Pick a colour. Flood the board. | Agile Release">
+    <meta property="og:description" content="Tintspill is a free Android game. Your colour starts in a corner. Tap a colour and your area turns that colour, joining every touching cell of it. Make the board one colour.">
+    <meta property="og:url" content="https://agilerelease.co.uk/games/tintspill/">
+    <meta property="og:image" content="https://agilerelease.co.uk/games/tintspill/img/og.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="stylesheet" href="/css/fonts.css">
+    <link rel="stylesheet" href="/css/tailwind.css">
+    <link rel="stylesheet" href="/css/site.css">
+    <link rel="stylesheet" href="/css/fontawesome.min.css">
+    <link rel="stylesheet" href="/games/games.css">
+    <link rel="stylesheet" href="/games/themes.css">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "VideoGame", "name": "Tintspill: Color Flood Puzzle", "url": "https://agilerelease.co.uk/games/tintspill/", "description": "Your colour starts in a corner. Tap a colour and your area turns that colour, joining every touching cell of it. Make the board one colour.", "image": "https://agilerelease.co.uk/games/tintspill/img/og.jpg", "operatingSystem": "Android", "applicationCategory": "GameApplication", "gamePlatform": "Android", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "GBP"}, "publisher": {"@type": "Organization", "name": "Agile Release Limited", "url": "https://agilerelease.co.uk/"}}</script>
+    <script src="/js/site.js" defer></script>
+    <script src="/js/ga4-config.js" defer></script>
+    <script src="/js/consent.js" defer></script>
+    <script src="/games/game.js" defer></script>
+</head>
+<body class="font-sans text-slate-600 antialiased relative">
+
+<nav class="fixed w-full z-50 bg-white/80 backdrop-blur-md border-b border-slate-100">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex justify-between h-20 items-center">
+            <div class="flex items-center gap-2">
+                <a href="/" class="flex items-center gap-2 group">
+                    <div class="w-8 h-8 bg-brand-700 rounded-lg flex items-center justify-center text-white font-bold text-xs group-hover:bg-brand-800 transition">AR</div>
+                    <span class="nav-name font-bold text-xl text-slate-900 tracking-tight">Agile Release</span>
+                </a>
+            </div>
+
+            <!-- Desktop Nav -->
+            <div class="hidden md:flex space-x-8">
+                <a href="/#services" class="text-sm font-medium hover:text-brand-600 transition">Services</a>
+                <a href="/#products" class="text-sm font-medium hover:text-brand-600 transition">Products</a>
+                <a href="/#websites" class="text-sm font-medium hover:text-brand-600 transition">Websites</a>
+                <a href="/#approach" class="text-sm font-medium hover:text-brand-600 transition">Approach</a>
+                <a href="/about-us.html" class="text-sm font-medium hover:text-brand-600 transition">About</a>
+            </div>
+
+            <div class="flex items-center gap-4">
+                <a href="mailto:info@agilerelease.co.uk" class="hidden sm:block text-sm font-medium text-slate-900 hover:text-brand-600">Contact</a>
+                <a href="/#contact" class="nav-cta bg-slate-900 text-white px-5 py-2.5 rounded-full text-sm font-semibold hover:bg-slate-800 transition shadow-lg shadow-slate-200">Start a project</a>
+
+                <!-- Mobile Menu Button -->
+                <button id="mobile-menu-button" class="nav-menu-button md:hidden text-slate-600 hover:text-slate-900 ml-2" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-menu">
+                    <i id="mobile-menu-icon" aria-hidden="true" class="fa-solid fa-bars text-xl"></i>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Mobile Navigation Dropdown -->
+    <div id="mobile-menu" class="hidden md:hidden bg-white border-b border-slate-100 absolute w-full shadow-xl z-40">
+        <div class="px-4 py-6 flex flex-col space-y-4">
+            <a href="/#services" class="text-base font-semibold text-slate-900">Services</a>
+            <a href="/#products" class="text-base font-semibold text-slate-900">Products</a>
+            <a href="/#websites" class="text-base font-semibold text-slate-900">Websites</a>
+            <a href="/#approach" class="text-base font-semibold text-slate-900">Approach</a>
+            <a href="/about-us.html" class="text-base font-semibold text-slate-900">About</a>
+            <hr class="border-slate-100 my-2">
+            <a href="/#contact" class="text-base font-semibold text-slate-900">Start a project</a>
+        </div>
+    </div>
+</nav>
+
+<main class="g-main t-tintspill">
+    <section class="g-hero">
+        <div class="g-wrap g-hero-grid">
+            <div class="g-hero-text">
+                <p class="g-title"><img src="/games/img/tintspill.webp" width="72" height="72" alt=""><span><strong>Tintspill</strong><br>Color flood puzzle</span></p>
+                <h1>Pick a colour.<br>Flood the board.</h1>
+                <p class="g-lead">Your colour starts in a corner. Tap a colour and your area turns that colour, joining every touching cell of it. Make the board one colour.</p>
+                <p class="g-actions" id="install"><a class="g-button" href="https://play.google.com/store/apps/details?id=uk.co.agilerelease.tintspill&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dgamepage%26utm_campaign%3Dtintspill" target="_blank" rel="noopener"><i class="fa-brands fa-google-play" aria-hidden="true"></i> Get it free on Google Play<span class="visually-hidden"> (opens in a new tab)</span></a></p>
+                <ul class="g-facts"><li>Free to play</li><li>Works offline</li><li>No account needed</li></ul>
+                <div class="g-qr"><img src="/games/tintspill/img/qr.svg" width="116" height="116" alt="QR code for Tintspill on Google Play"><p><strong>On a computer?</strong><br>Scan this with your Android phone to install the game.</p></div>
+            </div>
+            <div class="g-hero-media">
+            <span class="g-phone"><img src="/games/tintspill/img/1.webp" width="540" height="960" alt="Tintspill being played" fetchpriority="high"></span>
+            </div>
+        </div>
+    </section>
+    <section class="g-section" aria-label="Screenshots">
+        <ul class="g-shots" tabindex="0">
+            <li><img src="/games/tintspill/img/2.webp" width="540" height="960" alt="Tintspill screenshot 1" loading="lazy" decoding="async"></li>
+            <li><img src="/games/tintspill/img/3.webp" width="540" height="960" alt="Tintspill screenshot 2" loading="lazy" decoding="async"></li>
+            <li><img src="/games/tintspill/img/4.webp" width="540" height="960" alt="Tintspill screenshot 3" loading="lazy" decoding="async"></li>
+            <li><img src="/games/tintspill/img/5.webp" width="540" height="960" alt="Tintspill screenshot 4" loading="lazy" decoding="async"></li>
+        </ul>
+    </section>
+    <section class="g-wrap g-section">
+        <h2>Why you will like it</h2>
+        <ul class="g-why">
+            <li><h3>Calm and quick</h3><p>One tap per move.</p></li>
+            <li><h3>New twists as you go</h3><p>Walls, frozen cells, two areas at once and locked colours.</p></li>
+            <li><h3>Colour-blind friendly</h3><p>Every colour has its own pattern.</p></li>
+            <li><h3>A Daily Puzzle</h3><p>With a calendar and a streak.</p></li>
+        </ul>
+    </section>
+    <section class="g-wrap g-section">
+        <h2>How to play</h2>
+        <ol class="g-how">
+            <li><h3>Tap a colour</h3><p>The buttons are at the bottom.</p></li>
+            <li><h3>Grow your area</h3><p>It joins every touching cell of that colour.</p></li>
+            <li><h3>Fill the board</h3><p>Before your moves run out.</p></li>
+        </ol>
+    </section>
+    <section class="g-band">
+        <div class="g-wrap">
+            <h2>Your first level is a minute away</h2>
+            <p class="g-actions"><a class="g-button" href="https://play.google.com/store/apps/details?id=uk.co.agilerelease.tintspill&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dgamepage_mid%26utm_campaign%3Dtintspill" target="_blank" rel="noopener"><i class="fa-brands fa-google-play" aria-hidden="true"></i> Get it free on Google Play<span class="visually-hidden"> (opens in a new tab)</span></a></p>
+        </div>
+    </section>
+    <section class="g-wrap g-section g-two">
+        <div>
+            <h2>Tips from the makers</h2>
+            <dl class="g-tips">
+                <div><dt>Go for the biggest patch</dt><dd>Grow fast early.</dd></div>
+                <div><dt>Look ahead</dt><dd>Pick the colour that opens the next one.</dd></div>
+                <div><dt>Undo is free</dt><dd>Hold it to rewind.</dd></div>
+            </dl>
+        </div>
+        <div class="g-faq">
+            <h2>Questions</h2>
+            <details><summary>Is Tintspill free?</summary><p>Yes. It is free to play and supported by ads. An optional purchase removes the banner ads.</p></details>
+            <details><summary>Can I play without internet?</summary><p>Yes. It plays offline, so it works on a plane, on the train or anywhere else.</p></details>
+            <details><summary>Do Undo and Retry cost anything?</summary><p>No. Both are always free.</p></details>
+            <details><summary>Do I need wifi?</summary><p>No. It plays offline.</p></details>
+            <details><summary>Do I need an account?</summary><p>No. Install it and play. Signing in to Google Play Games is optional.</p></details>
+            <details><summary>Is there an iPhone version?</summary><p>Not at the moment. Tintspill is for Android.</p></details>
+        </div>
+    </section>
+    <section class="g-wrap g-section">
+        <h2>You might also like</h2>
+        <ul class="g-grid">
+            <li class="t-rollgloss"><a class="g-card" href="/games/rollgloss/">
+                <img src="/games/img/rollgloss.webp" width="72" height="72" alt="" loading="lazy" decoding="async">
+                <span class="g-card-text"><span class="g-card-name">Rollgloss</span><span class="g-card-line">Swipe the glaze until every tile shines.</span></span>
+            </a></li>
+            <li class="t-hourgrain"><a class="g-card" href="/games/hourgrain/">
+                <img src="/games/img/hourgrain.webp" width="72" height="72" alt="" loading="lazy" decoding="async">
+                <span class="g-card-text"><span class="g-card-name">Hourgrain</span><span class="g-card-line">Drop blocks of sand and pour each colour away.</span></span>
+            </a></li>
+            <li class="t-watersort"><a class="g-card" href="/games/watersort/">
+                <img src="/games/img/watersort.webp" width="72" height="72" alt="" loading="lazy" decoding="async">
+                <span class="g-card-text"><span class="g-card-name">Water Sort</span><span class="g-card-line">Pour the colours until each tube matches.</span></span>
+            </a></li>
+        </ul>
+        <p class="g-note"><a href="/games/">See all 41 games</a> &nbsp; <a href="/android/privacy-policy.html">Privacy policy for our games</a></p>
+    </section>
+    <div class="g-bar" data-install-bar hidden>
+        <img src="/games/img/tintspill.webp" width="44" height="44" alt=""><span><strong>Tintspill</strong><br>Free on Google Play</span>
+        <a class="g-button" href="https://play.google.com/store/apps/details?id=uk.co.agilerelease.tintspill&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dgamepage_bar%26utm_campaign%3Dtintspill" target="_blank" rel="noopener">Install<span class="visually-hidden"> (opens in a new tab)</span></a>
+    </div>
+</main>
+
+<footer class="bg-white border-t border-slate-100 pt-16 pb-8">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-2 md:grid-cols-5 gap-8 mb-12">
+            <div class="col-span-2 md:col-span-1">
+                <div class="flex items-center gap-2 mb-4">
+                    <div class="w-6 h-6 bg-brand-700 rounded flex items-center justify-center text-white font-bold text-[10px]">AR</div>
+                    <span class="font-bold text-lg text-slate-900">Agile Release</span>
+                </div>
+                <p class="text-sm text-slate-500">A UK software studio &amp; consultancy that builds and runs its own products.</p>
+            </div>
+            <div>
+                <h4 class="font-bold text-slate-900 mb-4">Company</h4>
+                <ul class="space-y-2 text-sm text-slate-500">
+                    <li><a href="/about-us.html" class="hover:text-brand-600">About Us</a></li>
+                    <li><a href="/#approach" class="hover:text-brand-600">Approach</a></li>
+                    <li><a href="mailto:info@agilerelease.co.uk" class="hover:text-brand-600">Contact</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="font-bold text-slate-900 mb-4">Products</h4>
+                <ul class="space-y-2 text-sm text-slate-500">
+                    <li><a href="/games/" class="hover:text-brand-600">Android games</a></li>
+                    <li><a href="https://www.easytaxer.com" target="_blank" rel="noopener noreferrer" class="hover:text-brand-600">EasyTaxer</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="font-bold text-slate-900 mb-4">Services</h4>
+                <ul class="space-y-2 text-sm text-slate-500">
+                    <li><a href="/#services" class="hover:text-brand-600">Product engineering</a></li>
+                    <li><a href="/#services" class="hover:text-brand-600">Consultancy</a></li>
+                    <li><a href="/#services" class="hover:text-brand-600">Mobile &amp; apps</a></li>
+                    <li><a href="/#websites" class="hover:text-brand-600">Websites for businesses</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="font-bold text-slate-900 mb-4">Legal</h4>
+                <ul class="space-y-2 text-sm text-slate-500">
+                    <li><a href="/privacy-policy.html" class="hover:text-brand-600">Privacy Policy</a></li>
+                    <li><a href="/terms-and-conditions.html" class="hover:text-brand-600">Terms &amp; Conditions</a></li>
+                    <li><a href="/cookie-policy.html" class="hover:text-brand-600">Cookie Policy</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="border-t border-slate-100 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
+            <p class="text-xs text-slate-400">Agile Release Limited, registered in England &amp; Wales (Company No. 13237670, VAT No. 373385181).</p>
+        </div>
+    </div>
+</footer>
+
+</body>
+</html>

@@ -331,7 +331,7 @@ H Stack by stack,|tidy the lot.
 I Jumbled coins, a few holders and one simple job: gather each colour together. Every finished stack locks in and clears away.
 F Very satisfying: Full stacks click shut and make room.
 F Same level for everyone: Try again and it is exactly the same board.
-F A gentle start: Five steps of difficulty over the first 25 levels.
+F A gentle start: The first levels ease you in, one step at a time.
 F A way back: Undo, a hint or an extra holder when it gets tight.
 S Tap a holder: It lifts the matching coins from the top.
 S Tap another: Drop them on the same colour or an empty holder.
@@ -398,8 +398,8 @@ M cleanbreak starblast taparrows
 H One push.|Watch it all fall.
 I Find the dominoes that point the wrong way, fix them and tap once. The chain runs across the board and paints a picture as it goes.
 F A payoff every time: Every level ends with the whole board toppling.
-F 200 levels in 10 albums: Then levels without end.
-F 100 pictures to collect: Animals, food, nature and more.
+F Lots of levels in themed albums: Then levels without end.
+F Pictures to collect: Animals, food, nature and more.
 F A Daily Masterpiece: With a calendar, so you can catch up on days you missed.
 S Find the odd one out: Some dominoes point the wrong way.
 S Tap to turn: Each tap is a quarter turn.
@@ -499,7 +499,7 @@ M soccer pixtopple busjam
 = nudgewood | #8a4b12 | Sliding block puzzle | Nudgewood: Slide Block Puzzle
 H Slide the crates.|Free the gold one.
 I A wooden tray, packed tight. Nudge the crates out of the way until the gold one can slide home.
-F 1,000 levels: Ten workshops, from a gentle start to deep puzzles, and then more.
+F Lots of levels: Themed workshops, from a gentle start to deep puzzles, and new levels keep coming.
 F Always a way out: The game has solved every level itself.
 F New twists: Logs, pegs, ice crates and even two gold crates.
 F Calm by design: Warm wood, no timers and no lives.
@@ -532,7 +532,7 @@ M nudgewood game2048 jigsaw
 
 = hopverge | #15803d | Road crossing game | Hopverge: Road Crossing Game
 H Tap to hop.|Get to the other side.
-I Help Nib the red squirrel across busy roads, rivers, railways and dark country lanes. One thumb, 300 levels, and a new crossing every day.
+I Help Nib the red squirrel across busy roads, rivers, railways and dark country lanes. One thumb, lots of levels, and a new crossing every day.
 F Real levels: A start, a finish and three acorns to collect, with instant retries.
 F New lanes a few at a time: Logs, trains, lily pads, night roads, drawbridges and ferries.
 F A Daily Dash: One crossing a day, the same for everyone.
@@ -566,7 +566,7 @@ M discwell pixtopple crumbshare
 = discwell | #7b2d8e | Four in a row puzzle | Discwell: Four in a Row Puzzle
 H Which column|wins?
 I Each puzzle shows a rack in the middle of a game. Find the drops that make four in a row before the computer can stop you.
-F 300 levels, then Endless: Early puzzles win in one drop. Later ones need two or three.
+F Lots of levels, then Endless: Early puzzles win in one drop. Later ones need two or three.
 F Full matches too: Every fifth level is a whole match against the computer.
 F A Daily Puzzle: With a calendar and a streak. It opens after level 10.
 F Discs you can tell apart: Stars and rings, so you do not need to rely on colour.
@@ -579,3 +579,122 @@ T Look one spot higher: Its block may give you the place you need above it.
 Q Do Undo and Retry cost anything? No. Both are always free.
 Q Can I play again a level I have finished? Yes. The Levels screen lets you replay it and raise its stars.
 M sneakwit nudgewood roost
+
+= hourgrain | #7a6423 | Sand drop puzzle | Hourgrain: Sand Drop Puzzle
+H Drop a block.|Pour the sand away.
+I Drag a block over the glass jar and let go. It bursts into coloured sand. Link one colour from wall to wall and that band pours away.
+F Calm and satisfying: The sand slumps, slides and piles up like the real thing.
+F New ideas as you go: Gems, shaped jars, grey stone and glass shelves.
+F A Daily Jar: With a calendar, a monthly trophy and a day streak.
+F Light and Dark themes: And it plays offline.
+S Drag a block: Pick one of the three in your tray.
+S Let go over the jar: It bursts into sand.
+S Link wall to wall: One colour across the jar pours away.
+T Corners count: Grains that touch diagonally join up too.
+T Keep it low: The sand must stay under the rim.
+T Use few drops: The fewer you use, the more stars you get.
+Q Is there a timer? No. Take as long as you like over each jar.
+Q Do I need wifi? No. It plays offline.
+M tintspill towerlush watersort
+
+= tracewell | #286d8b | One line drawing puzzle | Tracewell
+H One line.|Every edge.
+I Put your finger on a dot and trace every line of the drawing exactly once. Each area fills with colour as you close it.
+F Pictures that come to life: The last line colours the whole drawing.
+F New rules one at a time: One-way lines, bridges, locked lines and more.
+F Every level can be solved: The game checks each one for you.
+F A Daily Puzzle: With a calendar and a streak.
+S Start on a dot: Then drag along the lines.
+S Trace every line once: And only once.
+S Lift your finger: The pen waits for you.
+T Look at the dots first: Where you start often matters.
+T Undo is free: So is Reset.
+T Save hard lines for later: Bridges and locks need a plan.
+Q Is there a time limit? No. The clock only counts for stars.
+Q Can I replay a picture? Yes. The Gallery keeps every finished picture.
+M pipeconnect rollgloss pegwise
+
+= rollgloss | #866218 | Paint maze puzzle | Rollgloss: Paint Maze Puzzle
+H Swipe. Roll.|Glaze every tile.
+I Swipe anywhere and a drop of glaze rolls until a wall stops it, painting every tile it crosses. Glaze the whole board to finish.
+F New tiles as you go: One-way tiles, portals, bumpers and dye gates.
+F Every level can be solved: A solver checks each one.
+F A Daily Puzzle: With a calendar and a streak.
+F Light and Dark themes: And it plays offline.
+S Swipe a direction: The drop rolls until it hits a wall.
+S Glaze every tile: Each tile it crosses is painted.
+S Mind the moves: Each level has a move limit.
+T Undo is free: It gives the move back.
+T Look for dead ends: Plan how to get back out.
+T Portals come in pairs: The drop leaves from the twin.
+Q Do Undo and Retry cost anything? No. Both are always free.
+Q Can I replay a level? Yes. The Levels screen lets you raise its stars.
+M tracewell tintspill taparrows
+
+= pegwise | #796525 | Code breaking puzzle | Pegwise: Color Code Puzzle
+H Guess. Read the marks.|Crack the code.
+I A brass lock hides a row of coloured pegs. Make a guess and every peg gets a mark. Work out the code before your guesses run out.
+F Clean logic: No words and no maths.
+F Twists as you climb: Two locks, fog, hidden marks and more.
+F A Daily Code: The same code for everyone, with one try a day.
+F Symbols on every colour: So you never need to rely on colour alone.
+S Fill the row: Then tap Guess.
+S A tick: Right colour, right place.
+S A circle: Right colour, wrong place. A cross means not in the code.
+T Use every mark: Each guess rules things out.
+T Test one idea at a time: Change a peg or two, not all.
+T Watch for bosses: A lighter level always follows.
+Q Can I share without spoiling it? Yes. You share the marks, not the code.
+Q Do I need wifi? No. It plays offline.
+M roost killersudoku tracewell
+
+= towerlush | #38712d | Tower stacking game | Towerlush
+H Tap to drop.|Grow a tower.
+I A floor slides in above your tower. Tap to drop it. Whatever hangs over the edge is cut off, so line each one up.
+F Perfect drops: Land close and the floor snaps into line at full width.
+F Special floors: Ice, moss, logs, gusts, pendulums and more.
+F A Daily Tower: With a calendar, a monthly trophy and a day streak.
+F Tower styles: Patchwork, woven reed, porcelain and neon.
+S Tap anywhere: The sliding floor drops.
+S Line it up: The overhang is sliced off.
+S Reach the goal: More perfect drops, more stars.
+T Watch the rhythm: Tap a moment early for a fast floor.
+T Chain perfect drops: Three in a row grow the floor wider.
+T Missed? Rewind takes the drop back.
+Q Can I play one-handed? Yes. A single tap is all you need.
+Q Do I need wifi? No. It plays offline.
+M hopverge munchcoil hourgrain
+
+= tintspill | #ac4b00 | Color flood puzzle | Tintspill: Color Flood Puzzle
+H Pick a colour.|Flood the board.
+I Your colour starts in a corner. Tap a colour and your area turns that colour, joining every touching cell of it. Make the board one colour.
+F Calm and quick: One tap per move.
+F New twists as you go: Walls, frozen cells, two areas at once and locked colours.
+F Colour-blind friendly: Every colour has its own pattern.
+F A Daily Puzzle: With a calendar and a streak.
+S Tap a colour: The buttons are at the bottom.
+S Grow your area: It joins every touching cell of that colour.
+S Fill the board: Before your moves run out.
+T Go for the biggest patch: Grow fast early.
+T Look ahead: Pick the colour that opens the next one.
+T Undo is free: Hold it to rewind.
+Q Do Undo and Retry cost anything? No. Both are always free.
+Q Do I need wifi? No. It plays offline.
+M rollgloss hourgrain watersort
+
+= munchcoil | #7f6224 | Classic snake game | Munchcoil: Classic Snake Game
+H Swipe to turn.|Eat the fruit.
+I Steer a knitted snake round a picnic cloth. Every fruit makes it longer. Eat the level's fruit without hitting a block or your own tail.
+F Classic snake, with levels: Worlds from Picnic to Feast, then Endless.
+F A second chance: Crashed? Go back to a safe spot.
+F A Daily Room: The same for everyone each day.
+F Relaxed speed: In Settings, with the same stars.
+S Swipe to turn: An L-shaped swipe turns twice.
+S Eat the fruit: Every one makes the snake longer.
+S Don't bite your tail: Or hit a wooden block.
+T Follow the faint line: It shows the path ahead.
+T Turn late: A grace step saves last-moment turns.
+T Use fewer steps: That earns more stars.
+Q Can I play one-handed? Yes. A thumb is all you need.
+Q Do I need wifi? No. It plays offline.
+M hopverge towerlush cleanbreak
