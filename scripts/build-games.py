@@ -6,6 +6,7 @@
 
 Reads scripts/games/: games.json (groups and one-line texts), pages.txt (the text of each page), videos.json (YouTube),
 press.json (live store texts, written by scripts/fetch-press.py).
+videos.json is written by scripts/collect-videos.py, which also fetches the stills (img/v-<video id>.webp).
 The header and footer come from site/index.html, so they always match the home page. A game marked "hidden" in pages.txt
 is left out everywhere. Pictures: site/games/<id>/img/ has 1.webp, 2.webp ... (540x960), video.webp and og.jpg.
 The QR codes need the segno package; without it the existing ones are kept. site/sitemap.xml is kept in step.
@@ -28,7 +29,10 @@ except ImportError:
 
 # ---- data -----------------------------------------------------------------------------------------------------------
 conf = json.loads((DATA / 'games.json').read_text())
-videos = json.loads((DATA / 'videos.json').read_text())
+# A list per game, written by scripts/collect-videos.py. The pinned one is the large video at the top of the page.
+shorts = json.loads((DATA / 'videos.json').read_text())
+videos = {i: v[0] for i, v in shorts.items() if v[0].get('pinned')}
+CHANNEL = 'https://www.youtube.com/@AgileReleaseGames'
 pages = {}
 for line in (DATA / 'pages.txt').read_text().splitlines():
     if not line or line.startswith('#'): continue
@@ -176,6 +180,27 @@ page('games/', 'Our Android games | Agile Release',
     <section class="g-wrap g-group"><p class="g-note"><a href="{DEV}" target="_blank" rel="noopener">See all our games on Google Play{NEW_TAB}</a></p></section>''',
      [{'@context': 'https://schema.org', '@type': 'CollectionPage', 'name': 'Our Android games', 'url': f'{BASE}/games/', 'publisher': ORG}])
 
+def videos_section(i):
+    if i not in shorts: return ''
+    tiles = []
+    for v in shorts[i]:
+        still = f"games/{i}/img/v-{v['id']}.webp"
+        assert (SITE / still).is_file(), f'{still} is missing: run scripts/collect-videos.py'
+        tiles.append(f'''            <li><a class="g-tile" href="https://www.youtube.com/shorts/{v['id']}" data-youtube="{v['id']}" target="_blank" rel="noopener">
+                <img src="/{still}" width="360" height="640" alt="Play video: {e(v['title'])}" loading="lazy" decoding="async">
+                <span class="g-tile-play"><i class="fa-solid fa-play" aria-hidden="true"></i></span>
+            </a><p>{e(v['title'])}</p></li>''')
+    return f'''
+    <section class="g-wrap g-section">
+        <h2>Videos</h2>
+        <ul class="g-videos">
+{chr(10).join(tiles)}
+        </ul>
+        <p class="g-videos-more"><button type="button" class="g-button" data-more-videos hidden>More videos</button></p>
+        <p class="g-note">Videos play from YouTube when you tap them. <a href="{CHANNEL}" target="_blank" rel="noopener">Our YouTube channel{NEW_TAB}</a></p>
+    </section>'''
+
+
 # ---- one page per game ----------------------------------------------------------------------------------------------
 for i, p in pages.items():
     n, pic, v = e(p['name']), f'/games/{i}/img', videos.get(i)
@@ -253,7 +278,7 @@ for i, p in pages.items():
 {chr(10).join(card(x) for x in p['M'])}
         </ul>
         <p class="g-note"><a href="/games/">See all {total} games</a> &nbsp; <a href="/android/privacy-policy.html">Privacy policy for our games</a></p>
-    </section>
+    </section>{videos_section(i)}
     <div class="g-bar" data-install-bar hidden>
         <img src="/games/img/{i}.webp" width="44" height="44" alt=""><span><strong>{n}</strong><br>Free on Google Play</span>
         <a class="g-button" href="{e(play(i, 'gamepage_bar'))}" target="_blank" rel="noopener">Install{NEW_TAB}</a>

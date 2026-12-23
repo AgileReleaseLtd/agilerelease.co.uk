@@ -65,6 +65,14 @@
 .g-faq details:last-of-type { border-bottom: 1px solid #e2e8f0; }
 .g-faq summary { cursor: pointer; padding: 1rem 0; font-weight: 700; color: #0f172a; }
 .g-faq details p { padding-bottom: 1.1rem; line-height: 1.6; }
+.g-videos { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.25rem 0.9rem; }
+.g-videos p { margin-top: 0.5rem; font-size: 0.92rem; line-height: 1.4; font-weight: 600; color: #334155; overflow-wrap: anywhere; }
+.g-tile { position: relative; display: block; width: 100%; aspect-ratio: 9 / 16; border: 0; border-radius: 1.1rem; overflow: hidden; background: #0f172a; }
+.g-tile img { width: 100%; height: 100%; object-fit: cover; }
+.g-tile-play { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); width: 3.25rem; height: 3.25rem; border-radius: 50%; background: rgb(255 255 255 / 0.92); color: var(--accent); display: grid; place-items: center; box-shadow: 0 6px 20px rgb(15 23 42 / 0.35); }
+.g-videos-more { margin-top: 1.5rem; text-align: center; }
+.g-videos-more button { cursor: pointer; border: 0; }
+.g-videos-more [hidden], .g-videos-more[hidden] { display: none; }
 .g-bar { position: fixed; z-index: 40; left: 0; right: 0; bottom: 0; display: flex; align-items: center; gap: 0.75rem; padding: 0.65rem 1rem calc(0.65rem + env(safe-area-inset-bottom)); background: #fff; border-top: 1px solid #cbd5e1; font-size: 0.88rem; line-height: 1.3; }
 .g-bar[hidden] { display: none; }
 .g-bar strong { color: #0f172a; font-size: 1rem; }
@@ -79,10 +87,14 @@
     .g-hero { padding: 3.25rem 0 3.5rem; }
     .g-hero-grid { grid-template-columns: 1.5fr 1fr; gap: 3rem; }
     .g-why { grid-template-columns: 1fr 1fr; }
+    .g-videos { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.75rem 1.25rem; }
     .g-how { grid-template-columns: repeat(3, 1fr); gap: 2.5rem; }
     .g-how li { padding-left: 0; padding-top: 3.5rem; }
     .g-two { grid-template-columns: 1fr 1fr; }
     .g-bar { display: none; }
+}
+@media (min-width: 64rem) {
+    .g-videos { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 }
 /* A visitor with a mouse is most likely not on the phone they would install on. */
 @media (min-width: 48rem) and (hover: hover) {

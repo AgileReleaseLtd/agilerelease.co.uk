@@ -9,7 +9,7 @@
             if (ev.ctrlKey || ev.metaKey || ev.shiftKey) return;
             ev.preventDefault();
             var frame = document.createElement('iframe');
-            frame.className = 'g-phone';
+            frame.className = link.className;
             frame.src = 'https://www.youtube-nocookie.com/embed/' + id + '?autoplay=1&rel=0&playsinline=1';
             frame.title = link.querySelector('img').alt;
             frame.allow = 'autoplay; encrypted-media; fullscreen; picture-in-picture';
@@ -19,6 +19,19 @@
             frame.focus();
         });
     });
+    // Six videos at first; the button brings the rest. Without JavaScript they are all there.
+    var more = document.querySelector('[data-more-videos]');
+    var extra = document.querySelectorAll('.g-videos li:nth-child(n+7)');
+    if (more && extra.length) {
+        extra.forEach(function (li) { li.hidden = true; });
+        more.hidden = false;
+        more.addEventListener('click', function () {
+            extra.forEach(function (li) { li.hidden = false; });
+            more.parentNode.hidden = true;
+            var next = extra[0].querySelector('a');
+            if (next) next.focus();
+        });
+    }
     // The bar shows once the first install button has scrolled off the top.
     var bar = document.querySelector('[data-install-bar]');
     var first = document.getElementById('install');

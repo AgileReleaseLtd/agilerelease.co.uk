@@ -13,6 +13,7 @@ The company website of **Agile Release Limited** (Company No. 13237670): a stati
 | `pages.conf` | The site's settings: its domain and its Google Analytics 4 measurement id. |
 | `scripts/build-pages.sh` | Builds `_site/` from `site/` and checks the result. |
 | `site/press/`, `scripts/fetch-press.py` | The press kit (linked from the footer). `python3 scripts/fetch-press.py` refreshes texts and pictures from the live store listings; `python3 scripts/build-games.py` then writes the pages. No level counts anywhere. |
+| `scripts/collect-videos.py` | The "Videos" section of the game pages. After new YouTube Shorts are posted: `python3 scripts/collect-videos.py` (on the machine with `~/workspace/social-poster`; needs Pillow), then `python3 scripts/build-games.py`, then commit and push. It writes `scripts/games/videos.json` and the stills `site/games/<id>/img/v-*.webp`. |
 | `site/<short>/` | One short address per live game (`agilerelease.co.uk/hop`) that sends the visitor to Google Play. Written by `python3 scripts/build-games.py` from `"short"` in `scripts/games/games.json`: give every new game one (3-6 lowercase letters); never change one that has been printed or shown in a video. |
 | `scripts/subset-icons.py`, `scripts/fontawesome/` | The site serves Font Awesome cut down to the icons its pages use (a few KB instead of about 350 KB). `scripts/fontawesome/` holds the full copy, which is not published; the script writes the cut-down CSS and fonts into `site/css/`. |
 | `.github/workflows/pages.yml` | Runs the build and publishes `_site/` to GitHub Pages. |
