@@ -1,0 +1,46 @@
+/* Link-play engine: shared look for /try/<idea>/ pages. A page themes it by setting the --te-* variables on :root. */
+:root{--te-ink:#2b2a3a;--te-soft:#5d5a70;--te-bg:#fff6e6;--te-card:#fff;--te-main:#d63a30;--te-ok:#23875a;--te-no:#d63a30;--te-line:#e8dcc6;color-scheme:only light}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;min-height:100%;background:var(--te-bg);color:var(--te-ink);font-family:ui-rounded,"Nunito","Segoe UI",Roboto,system-ui,sans-serif;font-size:16px}
+body{overscroll-behavior:none;touch-action:manipulation}
+button{font:inherit;color:inherit;border:0;background:none;padding:0;cursor:pointer}
+button:focus-visible,a:focus-visible{outline:3px solid #4d86e0;outline-offset:2px}
+.te-app{max-width:520px;min-height:100vh;min-height:100dvh;margin:0 auto;display:flex;flex-direction:column;padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom)}
+.te-main{flex:1;display:flex;flex-direction:column;min-height:0}
+.te-foot{padding:8px 16px 14px;font-size:12px;color:var(--te-soft);text-align:center}
+.te-foot p{margin:0 0 4px}
+.te-foot ul{list-style:none;margin:0;padding:0;display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+.te-foot a,.te-foot button{color:var(--te-soft);text-decoration:underline;font-size:12px}
+.te-btn{display:block;width:100%;min-height:56px;border:3px solid var(--te-ink);border-radius:28px;font-weight:800;font-size:19px;padding:8px 18px;box-shadow:0 4px 0 var(--te-ink);background:#fff}
+.te-btn:active{transform:translateY(3px);box-shadow:0 1px 0 var(--te-ink)}
+.te-btn-main{background:var(--te-main);color:#fff}
+.te-btn-soft{background:#fff;min-height:50px;font-size:17px}
+.te-btn-small{min-height:46px;font-size:16px;padding:4px 10px}
+.te-small{font-size:13px;color:var(--te-soft);margin:6px 0 12px;line-height:1.35}
+/* end screen */
+.te-end{margin:16px;padding:20px 18px;background:var(--te-card);border:3px solid var(--te-ink);border-radius:22px;text-align:center}
+.te-score{margin:0;font-size:44px;line-height:1.05}
+.te-head{margin:6px 0 12px;font-size:18px;font-weight:700}
+.te-rowlabel{margin:10px 0 4px;font-size:14px;font-weight:700;color:var(--te-soft)}
+.te-marks{display:flex;justify-content:center;gap:3px;flex-wrap:wrap}
+.te-marks span{width:23px;height:23px;border-radius:12px;border:2px solid var(--te-ink);color:#fff;font-weight:900;font-size:13px;line-height:19px}
+.te-ok{background:var(--te-ok)}.te-no{background:var(--te-no)}
+.te-vs{margin:12px 0 4px;font-size:18px;font-weight:800}
+.te-end .te-btn-main{margin-top:14px}
+.te-vote{margin-top:16px;padding-top:12px;border-top:2px dashed var(--te-line)}
+.te-vote p{margin:0 0 8px;font-weight:700}
+.te-voterow{display:flex;gap:8px}
+/* toast + copy sheet */
+.te-toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--te-ink);color:#fff;padding:12px 18px;border-radius:22px;font-weight:700;z-index:200;transition:opacity .5s}
+.te-toast.te-go{opacity:0}
+.te-sheet{position:fixed;inset:0;background:rgba(30,28,45,.45);display:flex;align-items:flex-end;justify-content:center;z-index:150;padding:16px}
+.te-card{background:#fff;border:3px solid var(--te-ink);border-radius:20px;padding:16px;max-width:480px;width:100%}
+.te-linkbox{width:100%;font:inherit;font-size:14px;padding:10px;border:2px solid var(--te-line);border-radius:10px;margin-bottom:12px;user-select:text;-webkit-user-select:text}
+/* the site's cookie banner (js/consent.js builds it with site-wide classes this page does not load) */
+#cookie-banner{position:fixed;left:10px;right:10px;bottom:10px;z-index:300;max-width:500px;margin:0 auto}
+#cookie-banner>div{background:#fff;border:3px solid var(--te-ink);border-radius:18px;padding:12px 14px;box-shadow:0 6px 24px rgba(0,0,0,.25)}
+#cookie-banner h2{margin:0 0 4px;font-size:16px}
+#cookie-banner p{margin:0 0 10px;font-size:13px;line-height:1.35;color:var(--te-soft)}
+#cookie-banner a{color:#2f5fc4}
+#cookie-banner div div{display:flex;gap:8px}
+#cookie-banner button{flex:1;min-height:44px;border-radius:22px;background:var(--te-ink);color:#fff;font-weight:700;font-size:14px;padding:4px 8px}
