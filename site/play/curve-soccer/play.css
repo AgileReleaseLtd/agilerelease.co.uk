@@ -1,0 +1,42 @@
+/* x-186: Curve Soccer web demo. The canvas sits in a portrait box: the whole screen on a phone, centred on a computer.
+   No positioned ancestor of the canvas, on purpose: gdx-teavm 1.7.1 turns a pointer into game coordinates with the
+   canvas' own offsetLeft/offsetTop only, so the canvas must be laid out against the page itself. The loading and
+   end cards are fixed layers that play.js places over the box. */
+:root{--cs-ink:#1f3b2c;--cs-soft:#5c6b62;--cs-bg:#f3eee5;--cs-green:#1f6b40;--cs-line:#d9d1c2;color-scheme:only light}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;height:100%;overflow:hidden;background:var(--cs-bg);color:var(--cs-ink);font-family:ui-rounded,"Nunito","Segoe UI",Roboto,system-ui,sans-serif}
+body{overscroll-behavior:none;touch-action:none;-webkit-user-select:none;user-select:none}
+.cs-page{height:100vh;height:100dvh;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom)}
+.cs-box{width:100vw;flex:1 1 auto;overflow:hidden;background:#efe9de}
+.cs-box canvas{display:block;outline:none;touch-action:none}
+.cs-layer{position:fixed;left:0;top:0;width:100vw;height:100vh;z-index:10}
+.cs-loading{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;background:var(--cs-bg);text-align:center;padding:24px}
+.cs-loading img{border-radius:22px;box-shadow:0 4px 14px rgba(0,0,0,.15)}
+.cs-loading-name{margin:10px 0 0;font-size:24px;font-weight:800;color:var(--cs-green)}
+.cs-loading-text{margin:0 0 6px;font-size:15px;color:var(--cs-soft)}
+.cs-bar{width:180px;height:8px;border-radius:4px;background:var(--cs-line);overflow:hidden}
+.cs-bar-fill{width:5%;height:100%;background:var(--cs-green);transition:width .3s}
+.cs-loading.cs-gone{display:none}
+.cs-end{display:flex;align-items:center;justify-content:center;background:rgba(20,32,25,.55);padding:18px}
+.cs-end[hidden]{display:none}
+.cs-card{background:#fff;border-radius:22px;padding:22px 18px 16px;max-width:360px;width:100%;text-align:center;box-shadow:0 10px 30px rgba(0,0,0,.3)}
+.cs-card img{border-radius:20px}
+.cs-card h1{margin:10px 0 6px;font-size:24px;color:var(--cs-green)}
+.cs-card p{margin:0 0 14px;font-size:15px;line-height:1.4;color:var(--cs-ink)}
+.cs-card .cs-small{margin:10px 0 0;font-size:12px;color:var(--cs-soft)}
+.cs-play-big{display:block;min-height:52px;padding:14px 12px;border-radius:26px;background:var(--cs-green);color:#fff;font-weight:800;font-size:16px;line-height:1.25;text-decoration:none;box-shadow:0 4px 0 #154a2c}
+.cs-play-big:active{transform:translateY(3px);box-shadow:0 1px 0 #154a2c}
+.cs-strip{flex:0 0 auto;width:100vw;height:52px;display:flex;align-items:center;justify-content:space-between;gap:10px;padding:0 10px 0 14px;background:#fff;border-top:1px solid var(--cs-line)}
+.cs-strip-text{font-size:13px;color:var(--cs-soft);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.cs-strip-text strong{color:var(--cs-ink)}
+.cs-play{flex:0 0 auto;padding:9px 14px;border-radius:20px;background:var(--cs-green);color:#fff;font-weight:800;font-size:14px;text-decoration:none}
+a:focus-visible{outline:3px solid #4d86e0;outline-offset:2px}
+.cs-nojs{position:fixed;inset:auto 0 60px;text-align:center}
+/* the site's cookie banner (js/consent.js builds it with site-wide classes this page does not load) */
+#cookie-banner{position:fixed;left:10px;right:10px;bottom:62px;z-index:300;max-width:440px;margin:0 auto}
+#cookie-banner>div{background:#fff;border:2px solid var(--cs-ink);border-radius:18px;padding:12px 14px;box-shadow:0 6px 24px rgba(0,0,0,.25)}
+#cookie-banner h2{margin:0 0 4px;font-size:16px}
+#cookie-banner p{margin:0 0 10px;font-size:13px;line-height:1.35;color:var(--cs-soft)}
+#cookie-banner a{color:#2f5fc4}
+#cookie-banner div div{display:flex;gap:8px}
+#cookie-banner button{flex:1;min-height:44px;border:0;border-radius:22px;background:var(--cs-ink);color:#fff;font:inherit;font-weight:700;font-size:14px;padding:4px 8px;cursor:pointer}

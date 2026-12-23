@@ -61,6 +61,14 @@ for p in "${PAGES[@]}"; do
     # A page with a click-to-play video (data-youtube, site/games/video.js) may also frame YouTube's no-cookie player.
     page_csp="$CSP"
     if grep -q 'data-youtube=' "${OUT}/${p}"; then page_csp="${CSP}; frame-src https://www.youtube-nocookie.com"; fi
+    # A web build of one of our games (<body data-webgame=...>, site/play/<game>/, x-186) needs, for that page only:
+    # 'wasm-unsafe-eval' (the FreeType font engine and libGDX helpers are WebAssembly; this allows compiling Wasm,
+    # not JavaScript eval), connect-src 'self' blob: (the game fetches its own assets; the sound player reads them back as blobs) and
+    # audio from its own files.
+    if grep -q '<body data-webgame=' "${OUT}/${p}"; then
+        page_csp="$(printf '%s' "$page_csp" | sed -E "s/script-src 'self'/script-src 'self' 'wasm-unsafe-eval'/; s/connect-src 'none'/connect-src 'self' blob:/; s/connect-src https:/connect-src 'self' blob: https:/")"
+        page_csp="${page_csp}; media-src 'self' data: blob:"
+    fi
     CSP="$page_csp" REFERRER="$REFERRER" perl -0777 -i -pe '
         # A comment on a line of its own goes with its line; any other comment just goes.
         s{^[ \t]*<!--.*?-->[ \t]*\n}{}gms;

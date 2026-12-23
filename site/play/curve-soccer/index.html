@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<meta name="robots" content="noindex">
+<meta name="color-scheme" content="only light">
+<meta name="theme-color" content="#f3eee5">
+<meta name="description" content="Play Curve Soccer in your browser: curl the ball past the keeper. The full game is free on Google Play.">
+<meta property="og:title" content="Curve Soccer: play it in your browser">
+<meta property="og:description" content="Curl the ball past the keeper. Try it here, then get the full game free on Google Play.">
+<meta property="og:image" content="https://agilerelease.co.uk/games/img/soccer.webp">
+<title>Curve Soccer: play in your browser</title>
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="stylesheet" href="play.css">
+<script src="play.js" defer></script>
+<script src="app.js" defer></script>
+<script src="../../js/ga4-config.js" defer></script>
+<script src="../../js/consent.js" defer></script>
+</head>
+<body data-webgame="curve-soccer">
+<!-- x-186 web test (unlisted: noindex, linked from nowhere). app.js, scripts/ and assets/ are the TeaVM build of the game:
+     game23-soccer branch wip/web-test, ./gradlew :web:buildWeb, then web/copy-to-site.sh <this folder>. data-webgame
+     gives this page its CSP additions (scripts/build-pages.sh). The demo ends after level 20 (WebDemo.java). -->
+<main class="cs-page">
+    <div class="cs-box" id="cs-box">
+        <canvas id="canvas" aria-label="Curve Soccer game"></canvas>
+        <div class="cs-layer cs-loading" id="cs-loading">
+            <img src="/games/img/soccer.webp" width="96" height="96" alt="">
+            <p class="cs-loading-name">Curve Soccer</p>
+            <p class="cs-loading-text" id="cs-loading-text">Loading the pitch...</p>
+            <div class="cs-bar"><div class="cs-bar-fill" id="cs-bar-fill"></div></div>
+        </div>
+        <div class="cs-layer cs-end" id="cs-end" hidden>
+            <div class="cs-card" role="dialog" aria-modal="true" aria-labelledby="cs-end-title">
+                <img src="/games/img/soccer.webp" width="88" height="88" alt="">
+                <h1 id="cs-end-title">Great shooting!</h1>
+                <p>That's the end of the web demo. Keep curling on your phone: the full game is free on Google Play, with your Daily Shootout, Cup Ties, balls to unlock and awards to win.</p>
+                <a class="cs-play-big" id="cs-end-play" href="https://play.google.com/store/apps/details?id=uk.co.agilerelease.soccer&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dweb_demo_end%26utm_campaign%3Dsoccer" target="_blank" rel="noopener">Get the full game free on Google Play</a>
+                <p class="cs-small">Android phones and tablets.</p>
+            </div>
+        </div>
+    </div>
+    <div class="cs-strip" id="cs-strip">
+        <span class="cs-strip-text"><strong>Curve Soccer</strong> is free on Google Play</span>
+        <a class="cs-play" id="cs-strip-play" href="https://play.google.com/store/apps/details?id=uk.co.agilerelease.soccer&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dweb_demo_bar%26utm_campaign%3Dsoccer" target="_blank" rel="noopener">Get it on Google Play</a>
+    </div>
+</main>
+<noscript><p class="cs-nojs">Please open this page in Chrome, Safari or Firefox.</p></noscript>
+</body>
+</html>
