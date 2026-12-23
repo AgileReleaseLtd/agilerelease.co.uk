@@ -93,3 +93,15 @@
 @media (prefers-reduced-motion: reduce) {
     .g-card, .g-button { transition: none; }
 }
+
+/* Press kit pages (site/press/) */
+.g-facts-sheet { display: grid; grid-template-columns: max-content 1fr; gap: .5rem 1.5rem; }
+.g-facts-sheet dt { font-weight: 700; color: #0f172a; }
+.g-facts-sheet dd { margin: 0; overflow-wrap: anywhere; }
+.g-facts-sheet a, .g-press-links a, .g-intro a { text-decoration: underline; }
+.g-press-text p { margin-bottom: 1rem; max-width: 46rem; }
+.g-press-feature { width: 100%; max-width: 46rem; height: auto; border-radius: 12px; }
+.g-press-shots { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 1rem; margin: 1rem 0 2rem; }
+.g-press-shots img { width: 100%; height: auto; border-radius: 12px; }
+.g-press-links { overflow-wrap: anywhere; font-size: .875rem; }
+.g-press-links li { margin-bottom: .25rem; }

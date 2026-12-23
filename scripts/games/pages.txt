@@ -433,7 +433,7 @@ H Turn the mirrors.|Light the window.
 I A beam of white light, a dark stained glass window, and a few mirrors. Guide the light, mix the colours and make every pane glow.
 F Beautiful to finish: The window blooms and coloured light falls across the floor.
 F Real colour mixing: Red and green light make yellow, just as in real life.
-F Ten chapels of twenty windows: Then windows without end.
+F Chapel after chapel: Then windows without end.
 F A Daily Window: A new one every day, with a calendar and streaks.
 S Tap a mirror: It turns and the beam bends.
 S Split the light: A prism makes red, green and blue.
@@ -484,7 +484,7 @@ H Smash the green.|Save the red.
 I Jars, cans, plates and ice, all on one kitchen table. Knock off everything green without breaking anything red.
 F Real physics: Glass shatters, crates are heavy and plates break at a touch.
 F A puzzle, not just a smash: The red items make you think before you throw.
-F Ten tables of twenty levels: Hand-made, then tables without end.
+F Table after table: Hand-made, then tables without end.
 F Slow-motion smashes: Replay your best break and share it.
 S Drag back to aim: Let go to throw.
 S Clear the green: Break it or knock it off the table.
@@ -549,7 +549,7 @@ M soccer cleanbreak pixtopple
 = sneakwit | #a84300 | Trick puzzle game | Sneakwit
 H The obvious answer|is wrong.
 I Each level gives you one short goal, like "Wake the cat". The obvious move never works, so look again and find the trick.
-F Twenty trick puzzles: Each one has its own "aha" moment.
+F Trick after trick: Each one has its own "aha" moment.
 F Your phone is part of it: Drag, hold and swipe, and sometimes tilt, flip, turn or shake.
 F Help when you are stuck: First a glow, then a ghost hand, then the full answer.
 F Light and Dark themes: And it plays offline.

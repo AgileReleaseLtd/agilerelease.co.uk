@@ -1,15 +1,17 @@
 #!/usr/bin/env python3
-"""Write site/games/: the games page and one page per game; and site/404.html, which shares their header and footer.
+"""Write site/games/: the games page and one page per game; site/press/: the press kit; and site/404.html, which shares their header and footer.
 
     python3 scripts/build-games.py             # commit the result
     python3 scripts/build-games.py --preview   # also shows hidden games; never commit that
 
-Reads scripts/games/: games.json (groups and one-line texts), pages.txt (the text of each page), videos.json (YouTube).
+Reads scripts/games/: games.json (groups and one-line texts), pages.txt (the text of each page), videos.json (YouTube),
+press.json (live store texts, written by scripts/fetch-press.py).
 The header and footer come from site/index.html, so they always match the home page. A game marked "hidden" in pages.txt
 is left out everywhere. Pictures: site/games/<id>/img/ has 1.webp, 2.webp ... (540x960), video.webp and og.jpg.
 The QR codes need the segno package; without it the existing ones are kept. site/sitemap.xml is kept in step.
 """
 import html, json, re, sys
+from datetime import datetime
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -266,6 +268,102 @@ for i, p in pages.items():
                    'thumbnailUrl': f'{BASE}{pic}/video.webp', 'uploadDate': v['date'], 'embedUrl': f"https://www.youtube-nocookie.com/embed/{v['id']}"})
     page(f'games/{i}/', f"{p['name']}: {plain} | Agile Release", desc, og, body, ld, theme=i, script=True)
 
+# ---- the press kit --------------------------------------------------------------------------------------------------
+# press.json comes from the live store listings (scripts/fetch-press.py). No level counts anywhere on these pages.
+press = json.loads((DATA / 'press.json').read_text())
+press = {i: press[i] for i in pages if i in press}
+# "2048" and "the 15 puzzle" are names, not counts.
+COUNTS = re.compile(r'(\b(?!2048\b|15 puzzle\b)\d{2,}(?:,\d{3})*|\d+(?:,\d{3})+\+?|hundreds of|thousands of|ten|twenty|fifty|a hundred)\s+([\w-]+\s+){0,3}?(levels?|puzzles?|jars|towers|crossings|boards|stages|trays|windows)\b', re.I)
+MAIL = 'info@agilerelease.co.uk'
+
+
+def released(i):
+    return datetime.strptime(press[i]['released'], '%b %d, %Y')
+
+
+def day(d):
+    return f'{d.day} {d:%B %Y}'
+
+
+def paragraphs(text):
+    return '\n'.join('        <p>%s</p>' % '<br>'.join(e(x) for x in block.split('\n')) for block in re.split(r'\n\s*\n', text))
+
+
+newest = sorted(press, key=released, reverse=True)
+for i in press:
+    p, k = pages[i], press[i]
+    text = '\n'.join([p['line'], k['short'], k['full']] + [a + ': ' + b for a, b in p['F']])
+    assert not COUNTS.search(text), f'{i}: the press kit gives a level count: {COUNTS.search(text)[0]!r}'
+    n, pic, v = e(p['name']), f'/press/img/{i}', videos.get(i)
+    files = [('icon.png', 'Icon, 512x512 PNG'), ('feature.jpg', 'Feature graphic, 1024x500 JPEG')] + [
+        (f'screen{x}.jpg', f'Screenshot {x}') for x in range(1, k['shots'] + 1)]
+    assert all((SITE / 'press/img' / i / f).is_file() for f, _ in files), f'{i}: a press picture is missing'
+    store = play(i, 'press')
+    video = f'\n            <dt>Video</dt><dd><a href="https://www.youtube.com/watch?v={v["id"]}" target="_blank" rel="noopener">{e(v["title"])}{NEW_TAB}</a> (YouTube id {v["id"]})</dd>' if v else ''
+    shots = '\n'.join(f'            <li><a href="{pic}/screen{x}.jpg" download="{i}-screenshot-{x}.jpg"><img src="{pic}/screen{x}.jpg" alt="{n} screenshot {x}" loading="lazy" decoding="async"></a></li>' for x in range(1, k['shots'] + 1))
+    links = '\n'.join(f'            <li><a href="{pic}/{f}" download="{i}-{f}">{BASE}{pic}/{f}</a> ({label})</li>' for f, label in files)
+    page(f'press/{i}/', f"{p['name']} press kit | Agile Release", f"Press kit for {p['name']}, an Android game: description, key features, screenshots and contact.",
+         f'/games/{i}/img/og.jpg', f"""    <section class="g-wrap g-intro">
+        <p><a href="/press/">Press kit: all games</a></p>
+        <p class="g-title"><img src="{pic}/icon.png" width="72" height="72" alt="{n} icon"><span><strong>{n}</strong><br>{e(p['kicker'])}</span></p>
+        <h1>{n} press kit</h1>
+        <p class="g-lead">{e(p['line'])}</p>
+    </section>
+    <section class="g-wrap g-section">
+        <h2>Fact sheet</h2>
+        <dl class="g-facts-sheet">
+            <dt>Store name</dt><dd>{e(k['title'])}</dd>
+            <dt>Developer</dt><dd>Agile Release Ltd</dd>
+            <dt>Released</dt><dd>{day(released(i))}</dd>
+            <dt>Platform</dt><dd>Android</dd>
+            <dt>Price</dt><dd>Free, with ads and optional purchases</dd>
+            <dt>Store page</dt><dd><a href="{e(store)}" target="_blank" rel="noopener">Get it on Google Play{NEW_TAB}</a></dd>
+            <dt>Web page</dt><dd><a href="/games/{i}/">{BASE}/games/{i}/</a></dd>{video}
+            <dt>Contact</dt><dd><a href="mailto:{MAIL}">{MAIL}</a></dd>
+        </dl>
+    </section>
+    <section class="g-wrap g-section g-press-text">
+        <h2>Short description</h2>
+        <p>{e(k['short'])}</p>
+        <h2>Description</h2>
+{paragraphs(k['full'])}
+    </section>
+    <section class="g-wrap g-section">
+        <h2>Key features</h2>
+        <ul class="g-why">
+{chr(10).join(f'            <li><h3>{e(a)}</h3><p>{e(b)}</p></li>' for a, b in p['F'])}
+        </ul>
+    </section>
+    <section class="g-wrap g-section">
+        <h2>Pictures</h2>
+        <p>You may use these pictures in articles and videos about the game. Select one to download it.</p>
+        <p><a href="{pic}/feature.jpg" download="{i}-feature.jpg"><img class="g-press-feature" src="{pic}/feature.jpg" width="1024" height="500" alt="{n} feature graphic" loading="lazy" decoding="async"></a></p>
+        <ul class="g-press-shots">
+{shots}
+        </ul>
+        <h2>Download all: picture links</h2>
+        <ul class="g-press-links">
+{links}
+        </ul>
+    </section>""", [], theme=i)
+
+rows = '\n'.join(f"""            <li class="t-{i}"><a class="g-card" href="/press/{i}/">
+                <img src="/games/img/{i}.webp" width="72" height="72" alt="" loading="lazy" decoding="async">
+                <span class="g-card-text"><span class="g-card-name">{e(pages[i]['name'])}</span><span class="g-card-line">{e(pages[i]['line'])} Released {day(released(i))}.</span></span>
+            </a></li>""" for i in newest)
+page('press/', 'Press kit | Agile Release', 'Press kit for the Android games of Agile Release Ltd: descriptions, pictures, videos and contact.',
+     '/games/img/og.jpg', f"""    <section class="g-wrap g-intro">
+        <h1>Press kit</h1>
+        <p class="g-lead">Agile Release Ltd is a small UK studio making free Android games. Each page below has the descriptions, key features, store link and downloadable pictures for one game.</p>
+        <p>Reviewers, journalists and creators: write to <a href="mailto:{MAIL}">{MAIL}</a>.</p>
+    </section>
+    <section class="g-wrap g-group">
+        <h2>Games, newest first</h2>
+        <ul class="g-grid">
+{rows}
+        </ul>
+    </section>""", [{'@context': 'https://schema.org', '@type': 'CollectionPage', 'name': 'Press kit', 'url': f'{BASE}/press/', 'publisher': ORG}])
+
 # ---- the "page not found" page -------------------------------------------------------------------------------------
 # GitHub Pages serves site/404.html for any address without a page, at that address, so every link in it is absolute
 # (NAV and FOOTER already are). It carries noindex, which keeps it out of the sitemap.
@@ -312,6 +410,8 @@ for i, p in pages.items():
 
 # ---- sitemap --------------------------------------------------------------------------------------------------------
 f = SITE / 'sitemap.xml'
-text = re.sub(r'  <url><loc>[^<]*/games/[^<]*</loc></url>\n', '', f.read_text())
-f.write_text(text.replace('</urlset>', ''.join(f'  <url><loc>{BASE}/games/{x}</loc></url>\n' for x in [''] + [i + '/' for i in pages]) + '</urlset>'))
+text = re.sub(r'  <url><loc>[^<]*/(games|press)/[^<]*</loc></url>\n', '', f.read_text())
+f.write_text(text.replace('</urlset>', ''.join(f'  <url><loc>{BASE}/games/{x}</loc></url>\n' for x in [''] + [i + '/' for i in pages])
+                                        + ''.join(f'  <url><loc>{BASE}/press/{x}</loc></url>\n' for x in [''] + [i + '/' for i in press]) + '</urlset>'))
+print(f'wrote the press kit: {len(press)} games')
 print(f'wrote the games page and {total} game pages, {sum(i in videos for i in pages)} with a video')
