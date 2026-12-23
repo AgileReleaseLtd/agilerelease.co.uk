@@ -268,6 +268,56 @@ for i, p in pages.items():
                    'thumbnailUrl': f'{BASE}{pic}/video.webp', 'uploadDate': v['date'], 'embedUrl': f"https://www.youtube-nocookie.com/embed/{v['id']}"})
     page(f'games/{i}/', f"{p['name']}: {plain} | Agile Release", desc, og, body, ld, theme=i, script=True)
 
+# ---- short addresses -------------------------------------------------------------------------------------------------
+# agilerelease.co.uk/<short> (games.json "short") sends the visitor to the game on Google Play: for videos, posts and QR codes,
+# where the address has to be typed. Pages has no server redirects, so each is a tiny page with a meta refresh and a plain link.
+short = conf['short']
+# Names the site already uses (or may want): a short address must never take one over.
+TAKEN = {p.name for p in SITE.iterdir() if p.is_file()} | {'android', 'c', 'css', 'js', 'img', 'games', 'press', 'try', 'play', 'xpromo'}
+assert len(set(short.values())) == len(short), 'games.json: two games share a short address'
+for i in pages:
+    assert i in short, f'{i}: give it a "short" address in games.json'
+    assert re.fullmatch('[a-z]{3,6}', short[i]) and short[i] not in TAKEN, f'{i}: bad short address {short[i]!r}'
+
+
+def short_play(i):
+    return f'https://play.google.com/store/apps/details?id=uk.co.agilerelease.{i}&referrer=utm_source%3Dshort%26utm_campaign%3D{short[i]}'
+
+
+MARK = 'data-short-link'
+for f in SITE.glob('*/index.html'):   # drop the addresses of games that are gone, hidden or renamed
+    if MARK in f.read_text() and f.parent.name not in {short[i] for i in pages}:
+        f.unlink()
+        f.parent.rmdir()
+for i, p in pages.items():
+    f = SITE / short[i] / 'index.html'
+    assert not f.parent.exists() or MARK in f.read_text(), f'{short[i]}: that folder is already something else'
+    f.parent.mkdir(exist_ok=True)
+    n, url = e(p['name']), e(short_play(i))
+    f.write_text(f'''<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="refresh" content="0; url={url}">
+    <title>{n} on Google Play | Agile Release</title>
+    <meta name="robots" content="noindex">
+    <link rel="canonical" href="{BASE}/{short[i]}/">
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+    <link rel="stylesheet" href="/css/short.css">
+</head>
+<body {MARK}>
+<main>
+    <img src="/games/img/{i}.webp" width="72" height="72" alt="">
+    <h1>{n}</h1>
+    <p>Free on Google Play</p>
+    <p><a href="{url}">Open Google Play</a></p>
+    <p><a class="quiet" href="/games/{i}/">About the game</a></p>
+</main>
+</body>
+</html>
+''')
+
 # ---- the press kit --------------------------------------------------------------------------------------------------
 # press.json comes from the live store listings (scripts/fetch-press.py). No level counts anywhere on these pages.
 press = json.loads((DATA / 'press.json').read_text())
@@ -318,6 +368,7 @@ for i in press:
             <dt>Platform</dt><dd>Android</dd>
             <dt>Price</dt><dd>Free, with ads and optional purchases</dd>
             <dt>Store page</dt><dd><a href="{e(store)}" target="_blank" rel="noopener">Get it on Google Play{NEW_TAB}</a></dd>
+            <dt>Short link</dt><dd><a href="/{short[i]}/">agilerelease.co.uk/{short[i]}</a> (goes to Google Play)</dd>
             <dt>Web page</dt><dd><a href="/games/{i}/">{BASE}/games/{i}/</a></dd>{video}
             <dt>Contact</dt><dd><a href="mailto:{MAIL}">{MAIL}</a></dd>
         </dl>
@@ -351,6 +402,8 @@ rows = '\n'.join(f"""            <li class="t-{i}"><a class="g-card" href="/pres
                 <img src="/games/img/{i}.webp" width="72" height="72" alt="" loading="lazy" decoding="async">
                 <span class="g-card-text"><span class="g-card-name">{e(pages[i]['name'])}</span><span class="g-card-line">{e(pages[i]['line'])} Released {day(released(i))}.</span></span>
             </a></li>""" for i in newest)
+short_rows = '\n'.join(f'            <li>{e(pages[i]["name"])}: <a href="/{short[i]}/">agilerelease.co.uk/{short[i]}</a></li>'
+                       for i in sorted(press, key=lambda i: pages[i]['name'].lower()))
 page('press/', 'Press kit | Agile Release', 'Press kit for the Android games of Agile Release Ltd: descriptions, pictures, videos and contact.',
      '/games/img/og.jpg', f"""    <section class="g-wrap g-intro">
         <h1>Press kit</h1>
@@ -361,6 +414,13 @@ page('press/', 'Press kit | Agile Release', 'Press kit for the Android games of 
         <h2>Games, newest first</h2>
         <ul class="g-grid">
 {rows}
+        </ul>
+    </section>
+    <section class="g-wrap g-section">
+        <h2>Short links to Google Play</h2>
+        <p>Easy to type or say: each one opens the game on Google Play.</p>
+        <ul class="g-press-links">
+{short_rows}
         </ul>
     </section>""", [{'@context': 'https://schema.org', '@type': 'CollectionPage', 'name': 'Press kit', 'url': f'{BASE}/press/', 'publisher': ORG}])
 
