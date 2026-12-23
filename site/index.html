@@ -66,9 +66,9 @@
 
             <!-- Desktop Nav -->
             <div class="hidden md:flex space-x-8">
-                <a href="#services" class="text-sm font-medium hover:text-brand-600 transition">Services</a>
                 <a href="#products" class="text-sm font-medium hover:text-brand-600 transition">Products</a>
                 <a href="#websites" class="text-sm font-medium hover:text-brand-600 transition">Websites</a>
+                <a href="#services" class="text-sm font-medium hover:text-brand-600 transition">Services</a>
                 <a href="#approach" class="text-sm font-medium hover:text-brand-600 transition">Approach</a>
                 <a href="about-us.html" class="text-sm font-medium hover:text-brand-600 transition">About</a>
             </div>
@@ -88,9 +88,9 @@
     <!-- Mobile Navigation Dropdown -->
     <div id="mobile-menu" class="hidden md:hidden bg-white border-b border-slate-100 absolute w-full shadow-xl z-40">
         <div class="px-4 py-6 flex flex-col space-y-4">
-            <a href="#services" class="text-base font-semibold text-slate-900">Services</a>
             <a href="#products" class="text-base font-semibold text-slate-900">Products</a>
             <a href="#websites" class="text-base font-semibold text-slate-900">Websites</a>
+            <a href="#services" class="text-base font-semibold text-slate-900">Services</a>
             <a href="#approach" class="text-base font-semibold text-slate-900">Approach</a>
             <a href="about-us.html" class="text-base font-semibold text-slate-900">About</a>
             <hr class="border-slate-100 my-2">
@@ -101,107 +101,8 @@
 
 <main>
 
-<!-- Hero Section -->
-<section class="pt-32 pb-20 hero-bg">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-        <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-brand-50 border border-brand-100 text-brand-600 text-xs font-bold mb-8">
-            <span class="w-2 h-2 rounded-full bg-brand-500 animate-pulse"></span>
-            UK software studio &amp; consultancy
-        </div>
-        <h1 class="text-5xl md:text-7xl font-extrabold text-slate-900 tracking-tight mb-6 leading-tight">
-            We build software <br class="hidden md:block" />
-            <span class="text-transparent bg-clip-text bg-gradient-to-r from-brand-600 to-violet-600">that actually ships.</span>
-        </h1>
-        <p class="text-lg md:text-xl text-slate-500 max-w-2xl mx-auto mb-10">
-            Agile Release is a product studio and consultancy. We build and run our own products — including the HMRC-recognised tax platform EasyTaxer — and bring that same pragmatic delivery to clients who need real software in production, not another slide deck.
-        </p>
-        <div class="flex flex-col sm:flex-row justify-center gap-4">
-            <a href="#contact" class="bg-brand-700 text-white px-8 py-4 rounded-2xl text-lg font-semibold hover:bg-brand-800 transition shadow-xl shadow-brand-200 flex items-center justify-center gap-2">
-                Start a project <i aria-hidden="true" class="fa-solid fa-arrow-right text-sm"></i>
-            </a>
-            <a href="#products" class="bg-white text-slate-700 border border-slate-200 px-8 py-4 rounded-2xl text-lg font-semibold hover:bg-slate-50 transition flex items-center justify-center">
-                See our products
-            </a>
-        </div>
-        <!-- For local businesses: straight to the samples and prices. -->
-        <p class="mt-8">
-            <a href="#websites" class="text-brand-700 font-semibold hover:underline">
-                Run a local business? See our sample websites and prices <i aria-hidden="true" class="fa-solid fa-arrow-down text-sm"></i>
-            </a>
-        </p>
-    </div>
-</section>
-
-<!-- Capabilities strip -->
-<section class="py-10 border-b border-slate-100 bg-white">
-    <div class="max-w-7xl mx-auto px-4 text-center">
-        <p class="text-sm font-semibold text-slate-400 uppercase tracking-wider mb-6">What we work with, day to day</p>
-        <div class="flex flex-wrap justify-center gap-8 md:gap-16 text-slate-500">
-            <div class="flex items-center gap-2 text-lg font-bold"><i aria-hidden="true" class="fa-solid fa-code text-2xl"></i> Web &amp; APIs</div>
-            <div class="flex items-center gap-2 text-lg font-bold"><i aria-hidden="true" class="fa-brands fa-android text-2xl"></i> Mobile</div>
-            <div class="flex items-center gap-2 text-lg font-bold"><i aria-hidden="true" class="fa-solid fa-cloud text-2xl"></i> Cloud</div>
-            <div class="flex items-center gap-2 text-lg font-bold"><i aria-hidden="true" class="fa-solid fa-diagram-project text-2xl"></i> Integrations</div>
-            <div class="flex items-center gap-2 text-lg font-bold"><i aria-hidden="true" class="fa-solid fa-lock text-2xl"></i> Security</div>
-        </div>
-    </div>
-</section>
-
-<!-- Services Grid (Bento Style) -->
-<section id="services" class="py-24 bg-slate-50">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="text-center mb-16">
-            <h2 class="text-3xl md:text-4xl font-bold text-slate-900 mb-4">What we do</h2>
-            <p class="text-lg text-slate-500">Product engineering and consultancy from a team that also ships its own software.</p>
-        </div>
-
-        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-            <!-- Large Feature -->
-            <div class="md:col-span-2 bg-white rounded-3xl p-8 shadow-sm border border-slate-100 hover:shadow-md transition">
-                <div class="h-full flex flex-col justify-between">
-                    <div>
-                        <div class="w-12 h-12 bg-indigo-100 text-indigo-600 rounded-xl flex items-center justify-center text-xl mb-6"><i aria-hidden="true" class="fa-solid fa-rocket"></i></div>
-                        <h3 class="text-2xl font-bold text-slate-900 mb-2">Product engineering, end to end</h3>
-                        <p class="text-slate-500">From a blank repository to a live, monitored service. We take on discovery, architecture, build, release and the unglamorous operational work that keeps software running — and we do it in small, shippable increments so you see progress every week, not every quarter.</p>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Tall Feature -->
-            <div class="md:col-span-1 bg-slate-900 text-white rounded-3xl p-8 shadow-sm hover:shadow-md transition relative overflow-hidden">
-                <div class="relative z-10">
-                    <div class="w-12 h-12 bg-white/10 rounded-xl flex items-center justify-center text-xl mb-6"><i aria-hidden="true" class="fa-solid fa-compass-drafting"></i></div>
-                    <h3 class="text-2xl font-bold mb-2">Technical consultancy</h3>
-                    <p class="text-slate-300">Architecture reviews, delivery rescues and a straight answer on the build-vs-buy call. We embed with your team and leave it stronger than we found it.</p>
-                </div>
-                <div class="absolute bottom-0 right-0 w-32 h-32 bg-brand-500 rounded-full blur-3xl opacity-20"></div>
-            </div>
-
-            <!-- Small Feature 1 -->
-            <div class="bg-white rounded-3xl p-8 shadow-sm border border-slate-100 hover:shadow-md transition">
-                <div class="w-12 h-12 bg-green-100 text-green-600 rounded-xl flex items-center justify-center text-xl mb-4"><i aria-hidden="true" class="fa-brands fa-android"></i></div>
-                <h3 class="text-xl font-bold text-slate-900 mb-2">Mobile &amp; apps</h3>
-                <p class="text-slate-500 text-sm">Android and cross-platform apps — designed, published and maintained. We run our own <a href="games/" class="text-brand-700 in-text-link">portfolio of games</a>, so we know the store lifecycle first-hand.</p>
-            </div>
-
-            <!-- Small Feature 2 -->
-            <div class="bg-white rounded-3xl p-8 shadow-sm border border-slate-100 hover:shadow-md transition">
-                <div class="w-12 h-12 bg-orange-100 text-orange-600 rounded-xl flex items-center justify-center text-xl mb-4"><i aria-hidden="true" class="fa-solid fa-cloud"></i></div>
-                <h3 class="text-xl font-bold text-slate-900 mb-2">Cloud &amp; platform</h3>
-                <p class="text-slate-500 text-sm">Deployment pipelines, infrastructure and observability that a small team can actually operate — no cloud bill surprises.</p>
-            </div>
-
-            <!-- Small Feature 3 -->
-            <div class="bg-white rounded-3xl p-8 shadow-sm border border-slate-100 hover:shadow-md transition">
-                <div class="w-12 h-12 bg-purple-100 text-purple-600 rounded-xl flex items-center justify-center text-xl mb-4"><i aria-hidden="true" class="fa-solid fa-diagram-project"></i></div>
-                <h3 class="text-xl font-bold text-slate-900 mb-2">Integrations &amp; APIs</h3>
-                <p class="text-slate-500 text-sm">Third-party and government APIs, wired up properly. We built a full HMRC Making Tax Digital integration for EasyTaxer — compliance-grade integration is our comfort zone.</p>
-            </div>
-        </div>
-    </div>
-</section>
-
 <!-- Products: the Android games first, then EasyTaxer -->
-<section id="products" class="py-24 bg-white border-t border-slate-100">
+<section id="products" class="pt-32 pb-20 bg-white">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="text-center mb-16">
             <h2 class="text-3xl md:text-4xl font-bold text-slate-900 mb-4">Our products</h2>
@@ -547,8 +448,53 @@
     </div>
 </section>
 
+<!-- Hero Section -->
+<section class="py-24 hero-bg border-t border-slate-100">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+        <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-brand-50 border border-brand-100 text-brand-600 text-xs font-bold mb-8">
+            <span class="w-2 h-2 rounded-full bg-brand-500 animate-pulse"></span>
+            UK software studio &amp; consultancy
+        </div>
+        <h1 class="text-5xl md:text-7xl font-extrabold text-slate-900 tracking-tight mb-6 leading-tight">
+            We build software <br class="hidden md:block" />
+            <span class="text-transparent bg-clip-text bg-gradient-to-r from-brand-600 to-violet-600">that actually ships.</span>
+        </h1>
+        <p class="text-lg md:text-xl text-slate-500 max-w-2xl mx-auto mb-10">
+            Agile Release is a product studio and consultancy. We build and run our own products — including the HMRC-recognised tax platform EasyTaxer — and bring that same pragmatic delivery to clients who need real software in production, not another slide deck.
+        </p>
+        <div class="flex flex-col sm:flex-row justify-center gap-4">
+            <a href="#contact" class="bg-brand-700 text-white px-8 py-4 rounded-2xl text-lg font-semibold hover:bg-brand-800 transition shadow-xl shadow-brand-200 flex items-center justify-center gap-2">
+                Start a project <i aria-hidden="true" class="fa-solid fa-arrow-right text-sm"></i>
+            </a>
+            <a href="#products" class="bg-white text-slate-700 border border-slate-200 px-8 py-4 rounded-2xl text-lg font-semibold hover:bg-slate-50 transition flex items-center justify-center">
+                See our products
+            </a>
+        </div>
+        <!-- For local businesses: straight to the samples and prices. -->
+        <p class="mt-8">
+            <a href="#websites" class="text-brand-700 font-semibold hover:underline">
+                Run a local business? See our sample websites and prices <i aria-hidden="true" class="fa-solid fa-arrow-down text-sm"></i>
+            </a>
+        </p>
+    </div>
+</section>
+
+<!-- Capabilities strip -->
+<section class="py-10 border-b border-slate-100 bg-white">
+    <div class="max-w-7xl mx-auto px-4 text-center">
+        <p class="text-sm font-semibold text-slate-400 uppercase tracking-wider mb-6">What we work with, day to day</p>
+        <div class="flex flex-wrap justify-center gap-8 md:gap-16 text-slate-500">
+            <div class="flex items-center gap-2 text-lg font-bold"><i aria-hidden="true" class="fa-solid fa-code text-2xl"></i> Web &amp; APIs</div>
+            <div class="flex items-center gap-2 text-lg font-bold"><i aria-hidden="true" class="fa-brands fa-android text-2xl"></i> Mobile</div>
+            <div class="flex items-center gap-2 text-lg font-bold"><i aria-hidden="true" class="fa-solid fa-cloud text-2xl"></i> Cloud</div>
+            <div class="flex items-center gap-2 text-lg font-bold"><i aria-hidden="true" class="fa-solid fa-diagram-project text-2xl"></i> Integrations</div>
+            <div class="flex items-center gap-2 text-lg font-bold"><i aria-hidden="true" class="fa-solid fa-lock text-2xl"></i> Security</div>
+        </div>
+    </div>
+</section>
+
 <!-- Websites for businesses -->
-<section id="websites" class="py-24 bg-white border-t border-slate-100">
+<section id="websites" class="py-24 bg-white">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="text-center mb-16">
             <h2 class="text-3xl md:text-4xl font-bold text-slate-900 mb-4">Websites for businesses</h2>
@@ -925,6 +871,60 @@
                 </div>
             </div>
             <p class="text-sm text-slate-500 text-center mt-6">All prices include VAT at 20%. Something bigger or different? Tell us what you need and we&apos;ll give you a price.</p>
+        </div>
+    </div>
+</section>
+
+<!-- Services Grid (Bento Style) -->
+<section id="services" class="py-24 bg-slate-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-16">
+            <h2 class="text-3xl md:text-4xl font-bold text-slate-900 mb-4">What we do</h2>
+            <p class="text-lg text-slate-500">Product engineering and consultancy from a team that also ships its own software.</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <!-- Large Feature -->
+            <div class="md:col-span-2 bg-white rounded-3xl p-8 shadow-sm border border-slate-100 hover:shadow-md transition">
+                <div class="h-full flex flex-col justify-between">
+                    <div>
+                        <div class="w-12 h-12 bg-indigo-100 text-indigo-600 rounded-xl flex items-center justify-center text-xl mb-6"><i aria-hidden="true" class="fa-solid fa-rocket"></i></div>
+                        <h3 class="text-2xl font-bold text-slate-900 mb-2">Product engineering, end to end</h3>
+                        <p class="text-slate-500">From a blank repository to a live, monitored service. We take on discovery, architecture, build, release and the unglamorous operational work that keeps software running — and we do it in small, shippable increments so you see progress every week, not every quarter.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tall Feature -->
+            <div class="md:col-span-1 bg-slate-900 text-white rounded-3xl p-8 shadow-sm hover:shadow-md transition relative overflow-hidden">
+                <div class="relative z-10">
+                    <div class="w-12 h-12 bg-white/10 rounded-xl flex items-center justify-center text-xl mb-6"><i aria-hidden="true" class="fa-solid fa-compass-drafting"></i></div>
+                    <h3 class="text-2xl font-bold mb-2">Technical consultancy</h3>
+                    <p class="text-slate-300">Architecture reviews, delivery rescues and a straight answer on the build-vs-buy call. We embed with your team and leave it stronger than we found it.</p>
+                </div>
+                <div class="absolute bottom-0 right-0 w-32 h-32 bg-brand-500 rounded-full blur-3xl opacity-20"></div>
+            </div>
+
+            <!-- Small Feature 1 -->
+            <div class="bg-white rounded-3xl p-8 shadow-sm border border-slate-100 hover:shadow-md transition">
+                <div class="w-12 h-12 bg-green-100 text-green-600 rounded-xl flex items-center justify-center text-xl mb-4"><i aria-hidden="true" class="fa-brands fa-android"></i></div>
+                <h3 class="text-xl font-bold text-slate-900 mb-2">Mobile &amp; apps</h3>
+                <p class="text-slate-500 text-sm">Android and cross-platform apps — designed, published and maintained. We run our own <a href="games/" class="text-brand-700 in-text-link">portfolio of games</a>, so we know the store lifecycle first-hand.</p>
+            </div>
+
+            <!-- Small Feature 2 -->
+            <div class="bg-white rounded-3xl p-8 shadow-sm border border-slate-100 hover:shadow-md transition">
+                <div class="w-12 h-12 bg-orange-100 text-orange-600 rounded-xl flex items-center justify-center text-xl mb-4"><i aria-hidden="true" class="fa-solid fa-cloud"></i></div>
+                <h3 class="text-xl font-bold text-slate-900 mb-2">Cloud &amp; platform</h3>
+                <p class="text-slate-500 text-sm">Deployment pipelines, infrastructure and observability that a small team can actually operate — no cloud bill surprises.</p>
+            </div>
+
+            <!-- Small Feature 3 -->
+            <div class="bg-white rounded-3xl p-8 shadow-sm border border-slate-100 hover:shadow-md transition">
+                <div class="w-12 h-12 bg-purple-100 text-purple-600 rounded-xl flex items-center justify-center text-xl mb-4"><i aria-hidden="true" class="fa-solid fa-diagram-project"></i></div>
+                <h3 class="text-xl font-bold text-slate-900 mb-2">Integrations &amp; APIs</h3>
+                <p class="text-slate-500 text-sm">Third-party and government APIs, wired up properly. We built a full HMRC Making Tax Digital integration for EasyTaxer — compliance-grade integration is our comfort zone.</p>
+            </div>
         </div>
     </div>
 </section>
