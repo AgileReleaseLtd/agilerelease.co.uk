@@ -698,3 +698,20 @@ T Use fewer steps: That earns more stars.
 Q Can I play one-handed? Yes. A thumb is all you need.
 Q Do I need wifi? No. It plays offline.
 M hopverge towerlush cleanbreak
+
+= sluicepin | #0e6e8c | Pin pull puzzle | Sluicepin
+H Pull the right pin.|Fill the cup.
+I Every pin holds something up: coloured beads, grey beads or soot. Pull the pins in the right order so the colour pours into the cup and the soot stays out.
+F The order is the puzzle: Look at the glass before you pull.
+F New pieces as you go: Flaps, slanted pins, counterweight gates, bridges and more.
+F Retry is always free: There are no lives and no countdown.
+F Weekly goals: They earn you free hints.
+S Pull a pin: Tap or swipe it, and the beads on it fall.
+S Fill each cup: With beads of its colour. The number is the least it needs.
+S Keep it clean: A wrong colour or one bead of soot fails the level.
+T Think about the order: One early pull can let the soot through.
+T Grey beads take a colour: From the first coloured bead they touch.
+T Rinse drops help: They wash soot away.
+Q Is there a time limit? No. Look as long as you like before you pull.
+Q Can I ask a friend for help? Yes. Share a picture of a level and ask which pin to pull first.
+M pixtopple tintspill watersort
