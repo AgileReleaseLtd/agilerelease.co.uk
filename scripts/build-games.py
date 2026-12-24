@@ -289,8 +289,9 @@ for i, p in pages.items():
            'operatingSystem': 'Android', 'applicationCategory': 'GameApplication', 'gamePlatform': 'Android',
            'offers': {'@type': 'Offer', 'price': '0', 'priceCurrency': 'GBP'}, 'publisher': ORG}]
     if v:
+        # videos.json keeps only the day; Google wants uploadDate as a date and time with a timezone, so start of that day, UTC.
         ld.append({'@context': 'https://schema.org', '@type': 'VideoObject', 'name': v['title'], 'description': f"Gameplay of {p['name']}: {plain}",
-                   'thumbnailUrl': f'{BASE}{pic}/video.webp', 'uploadDate': v['date'], 'embedUrl': f"https://www.youtube-nocookie.com/embed/{v['id']}"})
+                   'thumbnailUrl': f'{BASE}{pic}/video.webp', 'uploadDate': f"{v['date']}T00:00:00+00:00", 'embedUrl': f"https://www.youtube-nocookie.com/embed/{v['id']}"})
     page(f'games/{i}/', f"{p['name']}: {plain} | Agile Release", desc, og, body, ld, theme=i, script=True)
 
 # ---- short addresses -------------------------------------------------------------------------------------------------
