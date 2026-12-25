@@ -27,7 +27,8 @@
     ["tracewell", "Tracewell", "Trace every line in one stroke."],
     ["rollgloss", "Rollgloss", "Swipe the glaze until every tile shines."],
     ["pegwise", "Pegwise", "Read the marks and crack the colour code."],
-    ["tintspill", "Tintspill", "Pick a colour and flood the whole board."]
+    ["tintspill", "Tintspill", "Pick a colour and flood the whole board."],
+    ["alibiscuit", "Alibiscuit", "Read the clues and catch the biscuit thief."]
    ]
   },
   {
@@ -64,7 +65,12 @@
     ["starblast", "Star Blast", "Blast groups of the same colour for combos."],
     ["idlegalaxy", "Starbit", "Build a space empire that earns while you are away."],
     ["towerlush", "Towerlush", "Tap to drop each floor of a garden tower."],
-    ["munchcoil", "Munchcoil", "Classic snake: eat the fruit, miss your tail."]
+    ["munchcoil", "Munchcoil", "Classic snake: eat the fruit, miss your tail."],
+    ["gripspire", "Gripspire", "Tap to leap from wall to wall and climb to the top."],
+    ["swingbough", "Swingbough", "Hold to swing, let go to fly through the treetops."],
+    ["fizzlift", "Fizzlift", "Hold to rise, let go to sink, fly through the caves."],
+    ["carvelet", "Carvelet", "Swipe to carve down the slope and make every gate."],
+    ["pulsepond", "Pulsepond", "Hop on the beat and pick the next stone."]
    ]
   }
  ],
@@ -111,6 +117,12 @@
   "towerlush": "tower",
   "tintspill": "tint",
   "munchcoil": "snake",
-  "sluicepin": "pin"
+  "sluicepin": "pin",
+  "gripspire": "climb",
+  "swingbough": "swing",
+  "fizzlift": "cave",
+  "carvelet": "ski",
+  "pulsepond": "beat",
+  "alibiscuit": "thief"
  }
 }

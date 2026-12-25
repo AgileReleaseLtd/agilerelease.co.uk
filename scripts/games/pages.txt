@@ -715,3 +715,105 @@ T Rinse drops help: They wash soot away.
 Q Is there a time limit? No. Look as long as you like before you pull.
 Q Can I ask a friend for help? Yes. Share a picture of a level and ask which pin to pull first.
 M pixtopple tintspill watersort
+
+= gripspire | #2f6f2a | Wall jump game | Gripspire: Wall Jump Game
+H Tap to leap.|Climb to the top.
+I Dab the gecko clings to the wall of a tall shaft. Tap to leap across to the other wall, time each jump between the saws and reach the hatch at the top.
+F You set the pace: On a grip wall Dab holds on as long as you like.
+F New things as you climb: Slick walls, lasers, crumbling ledges, wind and the night shaft, each with a short demo.
+F A Daily Climb: With a calendar and a streak.
+F A second chance: After a fall, Dab goes back to the last safe row.
+S Tap anywhere: Dab leaps to the other wall, one row higher.
+S Swipe up or down: Dab takes one step along the same wall.
+S Collect the beetles: All three earn you three stars.
+T Watch the green guide: It shows when a leap is safe, and you can keep it on for every level.
+T Step instead of leaping: A swipe moves Dab along the wall, out of a saw's way.
+T Save a Shield for hard rows: It takes one hit for you.
+Q Can I play one-handed? Yes. A thumb is all you need.
+Q Does Dab slip off if I wait? Not on a grip wall. Dab holds on as long as you like.
+M fizzlift carvelet hopverge
+
+= swingbough | #8a4b00 | Rope swing game | Swingbough: Rope Swing Game | hidden
+H Hold to grab.|Let go to fly.
+I Bix the gibbon crosses the treetops from ring to ring to reach the nest. Hold to grab the glowing ring and swing, then let go to fly on the line of the swing.
+F The swing never dies down: You can always wait for the next one.
+F New things in the trees: Bounce leaves, wasps, moving rings, gusts and the night canopy, each with a short demo.
+F A Daily Swing: With a calendar and a streak.
+F A second chance: After a fall, Bix starts again from the last ring.
+S Hold anywhere: Bix grabs the ring and swings.
+S Let go: Bix flies on the line of the swing.
+S Collect the figs: All three earn you three stars.
+T Watch the flight guide: It shows where Bix will fly.
+T Wait for a better swing: It never slows down, so there is no rush.
+T Mind the thorns: Thorns and wasps end the run.
+Q Can I play one-handed? Yes. A thumb is all you need.
+Q Is there a time limit? No. The swing never dies down, so wait as long as you like.
+M gripspire fizzlift carvelet
+
+= fizzlift | #a34a00 | Cave flying game | Fizzlift: Cave Flying Game
+H Hold to rise.|Let go to sink.
+I Moss the mole has a fizzing bottle on its back and a lamp on its helmet. The cave scrolls by itself: hold to fizz up, let go to sink, and fly through to the cave mouth.
+F One touch to learn: Hold to rise, let go to sink, tap to fly level.
+F New things as you go: Bats, steam vents, up-draughts, falling rocks and dark stretches, each with a short demo.
+F A Daily Flight: With a calendar and a streak.
+F A second chance: After a crash, Moss goes back to the last checkpoint.
+S Hold anywhere: The bottle fizzes and Moss rises.
+S Let go: Moss sinks.
+S Grab the gems: All three earn you three stars.
+T Use small taps: They keep Moss flying level.
+T Follow the bubbles: The bubble guide shows where Moss is heading.
+T Keep clear of the steam: Rock, bats and steam all end the flight.
+Q Can I play one-handed? Yes. A thumb is all you need.
+Q Can I keep the guide on? Yes. It shows on the first levels, or always if you like.
+M gripspire carvelet towerlush
+
+= carvelet | #1d5fb8 | Ski slalom game | Carvelet: Ski Slalom Game
+H Swipe to carve.|Make every gate.
+I Pim the red panda skis down a snowy slope. Swipe left or right to carve, let go to run straight, and pass through every pair of flags on the way to the finish.
+F Easy to steer: Let go and the skis point straight down the hill again.
+F New things on the slope: Ice, moguls, log bridges, moving gates and jump ramps, each with a short demo.
+F A Daily Run: With a calendar and a streak.
+F A second chance: After a fall, Pim goes back to just above the last gate.
+S Swipe left or right: Pim carves that way.
+S Go through every gate: A missed gate or a crash ends the run.
+S Collect the pine cones: All three earn you three stars.
+T Hold both sides to brake: Slow down before a tight gate.
+T Follow the line guide: It shows where Pim is heading.
+T Shield up on icy runs: A Shield saves one fall for you.
+Q Can I play one-handed? Yes. A thumb is all you need.
+Q Can I slow down? Yes. Hold both sides of the screen and Pim brakes.
+M gripspire fizzlift munchcoil
+
+= pulsepond | #b8285f | Rhythm hop game | Pulsepond: Rhythm Hop Game
+H Hop on the beat.|Pick the stone.
+I Plip the water beetle hops forward on every beat by itself. Swipe left or right between the beats to choose the next stepping stone. Every level has its own tune.
+F Music made for every level: The stones follow the tune, so learn the song and your thumb learns the path.
+F Plays muted too: The stones pulse and a ring shows each landing.
+F A Daily Track: With a calendar and a streak.
+F A Sync check: It fits the beat to your phone.
+S Let Plip hop: It moves forward on every beat by itself.
+S Swipe left or right: Plip moves one column. No swipe, and it stays put.
+S Take the pearls: All three earn you three stars.
+T Listen to the notes: A higher note is a step right, a lower note a step left.
+T Swipe between the beats: That picks the next stone before Plip lands.
+T Run the Sync check: If the beat feels off, it fits the timing to your phone.
+Q Do I need the sound on? No. The stones pulse and a ring shows each landing, so you can play with the sound off.
+Q Is the first level hard? No. It waits for you until you have it.
+M hopverge towerlush gripspire
+
+= alibiscuit | #a8322b | Detective logic puzzle | Alibiscuit: Detective Puzzle | hidden
+H Someone ate the biscuit.|Who did it?
+I Every case is a small floor plan with a few animal suspects. Place one animal in each row and column so every clue is true. The one left alone with the biscuit is the thief.
+F A silly film for every case: Tap the thief and watch the crime.
+F Hints that help: They light up the clues you need, or place one animal for you.
+F A Daily case: With a weekly story about the Biscuit Boss.
+F No stress: No clock on screen, and a wrong square costs nothing.
+S Place the animals: Tap an animal, then tap a square.
+S Follow the clues: One animal in each row and column. A clue turns green when it is true.
+S Catch the thief: It is the animal alone in the room with the biscuit.
+T Tap a clue: It lights up the row, column or room it talks about.
+T Use Maybe marks: For the squares you are not sure about.
+T Later, someone lies: The thief may lie, and everybody else tells the truth.
+Q Is it scary? No. Nothing scary happens, and the only victim is a biscuit.
+Q Is there a time limit? No. There is no clock on screen.
+M roost sneakwit discwell
