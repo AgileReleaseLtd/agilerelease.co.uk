@@ -33,6 +33,7 @@
     var DENIED = 'denied';
     var ID_PATTERN = /^G-[A-Z0-9]{4,20}$/;
     var GTAG_ORIGIN = 'https://www.googletagmanager.com';
+    // From the site root, so the banner link also works on pages in a folder (websites/).
     var POLICY_HREF = '/cookie-policy.html';
 
     var measurementId = null;

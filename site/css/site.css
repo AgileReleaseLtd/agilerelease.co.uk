@@ -1,7 +1,7 @@
 /* Hand-written styles for what css/tailwind.css (prebuilt, only the classes already in use) does not have:
    a few Tailwind classes the pages use that it lacks, the top bar on narrow phones and the cookie banner link
-   (every page), and the sample websites, the website prices and the contact form on the home page. Colours
-   follow the brand (sky) and slate scales. */
+   (every page), and the sample websites, the website prices, the games QR code and the contact form on the home
+   page. Colours follow the brand (sky) and slate scales. */
 
 /* ── Tailwind classes missing from css/tailwind.css ───────────────────────────────────────────── */
 /* Without these the headline gradient faded to nothing, the EasyTaxer card took one column of three, and the
@@ -378,6 +378,30 @@
     }
 }
 
+/* ── Games QR code (#products, Android games card) ───────────────────────────────────────────── */
+/* The code sits on its own white tile (the SVG carries its quiet zone), so it scans on the dark card. */
+.games-qr {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-top: 1.5rem;
+}
+
+.games-qr img {
+    flex-shrink: 0;
+    width: 8rem;
+    height: 8rem;
+    border-radius: 0.75rem;
+    background: #fff;
+}
+
+.games-qr p {
+    margin: 0;
+    color: rgb(203 213 225);
+    font-size: 0.875rem;
+    line-height: 1.4;
+}
+
 /* ── Contact form ─────────────────────────────────────────────────────────────────────────────── */
 .contact-form {
     margin-top: 3rem;
@@ -595,4 +619,200 @@
     width: 1.25rem;
     text-align: center;
     color: #0369a1;
+}
+
+/* ── WhatsApp and email buttons (a-005, 2026-12-06) ──────────────────────────────────────────────── */
+/* WhatsApp's own green (#25d366) is too light for white text, so the buttons use green-700, 5:1 with white. */
+.hero-local {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.9rem;
+    margin-top: 2rem;
+}
+
+@media (min-width: 768px) {
+    .hero-local {
+        flex-direction: row;
+        justify-content: center;
+        gap: 2rem;
+    }
+}
+
+.wa-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    color: #15803d;
+    font-weight: 600;
+}
+
+.wa-link:hover {
+    text-decoration: underline;
+}
+
+.wa-link i {
+    font-size: 1.2rem;
+}
+
+.wa-button,
+.mail-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.6rem;
+    padding: 0.8rem 1.5rem;
+    border-radius: 999px;
+    font-weight: 600;
+    transition: background-color 0.15s, border-color 0.15s;
+}
+
+.wa-button {
+    background: #15803d;
+    color: #fff;
+    box-shadow: 0 12px 28px -14px rgb(21 128 61 / 0.7);
+}
+
+.wa-button:hover {
+    background: #166534;
+}
+
+.wa-button i {
+    font-size: 1.3rem;
+}
+
+.wa-button.is-large {
+    padding: 1rem 2rem;
+    border-radius: 1rem;
+    font-size: 1.125rem;
+}
+
+.mail-button {
+    border: 1.5px solid #e2e8f0;
+    background: #fff;
+    color: #0f172a;
+}
+
+.mail-button:hover {
+    border-color: #cbd5e1;
+    background: #f8fafc;
+}
+
+.contact-actions {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1rem;
+}
+
+/* The WhatsApp icon on the price buttons. */
+.price-cta i {
+    font-size: 1.1rem;
+}
+
+/* ── Free mock-up offer (home page prices and websites/) ─────────────────────────────────────────── */
+.offer {
+    display: grid;
+    gap: 1.5rem;
+    margin-top: 2.5rem;
+    padding: 2rem;
+    border: 2px dashed #86efac;
+    border-radius: 1.5rem;
+    background: #f0fdf4;
+}
+
+.offer-tag {
+    margin: 0 0 0.5rem;
+    color: #15803d;
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+}
+
+@media (min-width: 768px) {
+    .offer {
+        grid-template-columns: minmax(0, 1fr) auto;
+        align-items: center;
+        gap: 2rem;
+    }
+}
+
+/* ── websites/: how it works, a real site, questions ─────────────────────────────────────────────── */
+.steps {
+    display: grid;
+    gap: 1.5rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    counter-reset: step;
+}
+
+.steps li {
+    position: relative;
+    padding: 2rem 1.75rem 1.75rem;
+    border: 1px solid #e2e8f0;
+    border-radius: 1.5rem;
+    background: #fff;
+    counter-increment: step;
+}
+
+.steps li::before {
+    content: counter(step);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 2.5rem;
+    height: 2.5rem;
+    margin-bottom: 1.25rem;
+    border-radius: 999px;
+    background: #e0f2fe;
+    color: #075985;
+    font-weight: 800;
+}
+
+@media (min-width: 640px) {
+    .steps {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (min-width: 1024px) {
+    .steps {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+}
+
+.case {
+    display: grid;
+    gap: 2.5rem;
+    align-items: center;
+}
+
+@media (min-width: 1024px) {
+    .case {
+        grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+        gap: 4rem;
+    }
+}
+
+.questions dt {
+    margin-top: 2rem;
+    color: #0f172a;
+    font-size: 1.125rem;
+    font-weight: 700;
+}
+
+.questions dt:first-child {
+    margin-top: 0;
+}
+
+.questions dd {
+    margin: 0.5rem 0 0;
+    color: #475569;
+}
+
+/* On the dark contact band the email button stays white, so it reads as the second choice. */
+.bg-slate-900 .mail-button {
+    border-color: #fff;
 }

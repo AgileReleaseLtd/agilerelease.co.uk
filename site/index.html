@@ -123,11 +123,10 @@
                 See our products
             </a>
         </div>
-        <!-- For local businesses: straight to the samples and prices. -->
-        <p class="mt-8">
-            <a href="#websites" class="text-brand-700 font-semibold hover:underline">
-                Run a local business? See our sample websites and prices <i aria-hidden="true" class="fa-solid fa-arrow-down text-sm"></i>
-            </a>
+        <!-- For local businesses: their own page (websites/), or straight to WhatsApp. Styles: .hero-local in css/site.css -->
+        <p class="hero-local">
+            <a href="websites/" class="text-brand-700 font-semibold hover:underline">Run a local business? See our sample websites and prices <i aria-hidden="true" class="fa-solid fa-arrow-right text-sm"></i></a>
+            <a href="https://wa.me/447581779450?text=Hi%2C%20I%27d%20like%20to%20ask%20about%20a%20website%20for%20my%20business." target="_blank" rel="noopener" data-track="home-hero" class="wa-link"><i aria-hidden="true" class="fa-brands fa-whatsapp"></i> Send us a WhatsApp message</a>
         </p>
     </div>
 </section>
@@ -160,6 +159,13 @@
                 <div class="w-12 h-12 bg-white/10 rounded-xl flex items-center justify-center text-xl mb-6"><i aria-hidden="true" class="fa-solid fa-gamepad"></i></div>
                 <h3 class="text-2xl font-bold mb-2">Android games</h3>
                 <p class="text-slate-300 mb-4">46 casual, easy-to-pick-up mobile games, live on Google Play — built, shipped and maintained by the same team.</p>
+                <!-- QR code for visitors on a computer: it opens all our games on Google Play (the button below opens our
+                     games page). img/qr/games-google-play.svg is generated, not drawn; to change the link, make a new one.
+                     Styles: .games-qr in css/site.css -->
+                <div class="games-qr">
+                    <img src="img/qr/games-google-play.svg" width="128" height="128" alt="QR code for all our games on Google Play">
+                    <p>Scan with your phone&apos;s camera to see all our games on Google Play.</p>
+                </div>
             </div>
             <a href="games/" class="relative z-10 mt-8 bg-white text-slate-900 px-5 py-2.5 rounded-full text-sm font-semibold hover:bg-slate-50 transition flex items-center justify-center gap-2">
                 See all our games <i aria-hidden="true" class="fa-solid fa-arrow-right text-sm"></i>
@@ -530,6 +536,7 @@
             <p class="mt-8 flex flex-wrap justify-center gap-3">
                 <a href="#samples" class="inline-flex items-center gap-2 bg-white text-slate-700 border border-slate-200 px-5 py-2.5 rounded-full text-sm font-semibold hover:bg-slate-50 transition">Sample websites <i aria-hidden="true" class="fa-solid fa-arrow-down text-xs"></i></a>
                 <a href="#prices" class="inline-flex items-center gap-2 bg-white text-slate-700 border border-slate-200 px-5 py-2.5 rounded-full text-sm font-semibold hover:bg-slate-50 transition">Prices <i aria-hidden="true" class="fa-solid fa-arrow-down text-xs"></i></a>
+                <a href="websites/" class="inline-flex items-center gap-2 bg-white text-slate-700 border border-slate-200 px-5 py-2.5 rounded-full text-sm font-semibold hover:bg-slate-50 transition">How it works <i aria-hidden="true" class="fa-solid fa-arrow-right text-xs"></i></a>
             </p>
         </div>
 
@@ -577,8 +584,8 @@
                         <li class="flex items-center gap-2"><i aria-hidden="true" class="fa-solid fa-check text-sm"></i> The basics search engines look for</li>
                     </ul>
                 </div>
-                <a href="#contact" data-package="A website: not sure which package" class="relative z-10 mt-8 bg-white text-slate-900 px-5 py-2.5 rounded-full text-sm font-semibold hover:bg-slate-50 transition flex items-center justify-center gap-2">
-                    Get a website for your business <i aria-hidden="true" class="fa-solid fa-arrow-right text-sm"></i>
+                <a href="https://wa.me/447581779450?text=Hi%2C%20I%27d%20like%20to%20ask%20about%20a%20website%20for%20my%20business." target="_blank" rel="noopener" data-track="home-what-you-get" class="relative z-10 mt-8 bg-white text-slate-900 px-5 py-2.5 rounded-full text-sm font-semibold hover:bg-slate-50 transition flex items-center justify-center gap-2">
+                    <i aria-hidden="true" class="fa-brands fa-whatsapp text-base"></i> Get a website for your business<span class="visually-hidden"> (opens WhatsApp)</span>
                 </a>
                 <div class="absolute bottom-0 right-0 w-32 h-32 bg-brand-500 rounded-full blur-3xl opacity-20"></div>
             </div>
@@ -837,7 +844,7 @@
             </ul>
         </div>
 
-        <!-- Website prices (styles in css/site.css). The "Ask about" buttons go to the contact section. -->
+        <!-- Website prices (styles in css/site.css). The "Ask about" buttons open WhatsApp with a message about that package. -->
         <div id="prices" class="prices">
             <div class="text-center mb-12">
                 <h3 class="text-3xl font-bold text-slate-900 mb-4">Website prices</h3>
@@ -857,7 +864,7 @@
                         <li><i aria-hidden="true" class="fa-solid fa-check"></i> The areas you cover, or where to find you</li>
                         <li><i aria-hidden="true" class="fa-solid fa-check"></i> Works properly on phones, on your own domain with HTTPS</li>
                     </ul>
-                    <a href="#contact" data-package="A website: Business site" class="price-cta">Ask about a business site</a>
+                    <a href="https://wa.me/447581779450?text=Hi%2C%20I%27d%20like%20to%20ask%20about%20a%20business%20website." target="_blank" rel="noopener" data-track="home-price-business" class="price-cta"><i aria-hidden="true" class="fa-brands fa-whatsapp"></i> Ask about a business site<span class="visually-hidden"> (opens WhatsApp)</span></a>
                 </div>
 
                 <div class="price-card is-featured">
@@ -871,7 +878,7 @@
                         <li><i aria-hidden="true" class="fa-solid fa-check"></i> 12-month minimum, then cancel with 30 days&apos; notice</li>
                         <li><i aria-hidden="true" class="fa-solid fa-check"></i> Buy the site outright at any time for £299</li>
                     </ul>
-                    <a href="#contact" data-package="A website: Business site, monthly" class="price-cta">Ask about the monthly plan</a>
+                    <a href="https://wa.me/447581779450?text=Hi%2C%20I%27d%20like%20to%20ask%20about%20a%20business%20website%20on%20the%20monthly%20plan." target="_blank" rel="noopener" data-track="home-price-business-monthly" class="price-cta"><i aria-hidden="true" class="fa-brands fa-whatsapp"></i> Ask about the monthly plan<span class="visually-hidden"> (opens WhatsApp)</span></a>
                 </div>
 
                 <div class="price-card">
@@ -884,7 +891,7 @@
                         <li><i aria-hidden="true" class="fa-solid fa-check"></i> Your timetable or appointment times, easy to change</li>
                         <li><i aria-hidden="true" class="fa-solid fa-check"></i> Everything in the business site</li>
                     </ul>
-                    <a href="#contact" data-package="A website: Booking site" class="price-cta">Ask about a booking site</a>
+                    <a href="https://wa.me/447581779450?text=Hi%2C%20I%27d%20like%20to%20ask%20about%20a%20booking%20website." target="_blank" rel="noopener" data-track="home-price-booking" class="price-cta"><i aria-hidden="true" class="fa-brands fa-whatsapp"></i> Ask about a booking site<span class="visually-hidden"> (opens WhatsApp)</span></a>
                 </div>
             </div>
 
@@ -895,10 +902,20 @@
                 </div>
                 <div class="care-plan-price">
                     <p class="price-amount"><strong>£19.90</strong> <small>a month inc. VAT</small></p>
-                    <a href="#contact" data-package="A website: Care plan" class="inline-flex items-center gap-2 text-white font-semibold hover:underline">Ask about the care plan <i aria-hidden="true" class="fa-solid fa-arrow-right text-xs"></i></a>
+                    <a href="https://wa.me/447581779450?text=Hi%2C%20I%27d%20like%20to%20ask%20about%20the%20website%20care%20plan." target="_blank" rel="noopener" data-track="home-price-care-plan" class="inline-flex items-center gap-2 text-white font-semibold hover:underline"><i aria-hidden="true" class="fa-brands fa-whatsapp"></i> Ask about the care plan<span class="visually-hidden"> (opens WhatsApp)</span></a>
                 </div>
             </div>
             <p class="text-sm text-slate-500 text-center mt-6">All prices include VAT at 20%. Something bigger or different? Tell us what you need and we&apos;ll give you a price.</p>
+
+            <!-- Free mock-up offer (owner, 2026-12-06). Styles: .offer in css/site.css. Also on websites/index.html. -->
+            <div class="offer">
+                <div>
+                    <p class="offer-tag">Free, no obligation</p>
+                    <h4 class="text-2xl font-bold text-slate-900 mb-2">See your new home page in 48 hours</h4>
+                    <p class="text-slate-600">Not sure yet? Tell us your business name and what you do, and within 48 hours we&apos;ll send you a mock-up of your new home page, made for your business. If it&apos;s not for you, you owe us nothing.</p>
+                </div>
+                <a href="https://wa.me/447581779450?text=Hi%2C%20I%27d%20like%20a%20free%20mock-up%20of%20a%20home%20page%20for%20my%20business.%20My%20business%20is%3A%20" target="_blank" rel="noopener" data-track="home-mockup" class="wa-button"><i aria-hidden="true" class="fa-brands fa-whatsapp"></i> Ask for a free mock-up<span class="visually-hidden"> (opens WhatsApp)</span></a>
+            </div>
         </div>
     </div>
 </section>
@@ -989,9 +1006,11 @@
     <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
         <h2 class="text-3xl md:text-4xl font-bold text-slate-900 mb-4">Let&apos;s build something</h2>
         <p class="text-lg text-slate-500 mb-8">Have a product to build, a website your business needs, a delivery to rescue, or a technical decision to get right? Tell us what you&apos;re working on and we&apos;ll come back with a straight answer.</p>
-        <a href="mailto:info@agilerelease.co.uk" class="inline-flex items-center gap-2 bg-brand-700 text-white px-8 py-4 rounded-2xl text-lg font-semibold hover:bg-brand-800 transition shadow-xl shadow-brand-200">
-            <i aria-hidden="true" class="fa-solid fa-envelope"></i> info@agilerelease.co.uk
-        </a>
+        <!-- WhatsApp first: local business owners message rather than email (a-005). Styles: .contact-actions in css/site.css -->
+        <div class="contact-actions">
+            <a href="https://wa.me/447581779450?text=Hi%2C%20I%20found%20you%20on%20agilerelease.co.uk%20and%20I%27d%20like%20to%20talk%20about%20a%20project." target="_blank" rel="noopener" data-track="home-contact" class="wa-button is-large"><i aria-hidden="true" class="fa-brands fa-whatsapp"></i> Send a WhatsApp message<span class="visually-hidden"> (opens WhatsApp)</span></a>
+            <a href="mailto:info@agilerelease.co.uk" data-track="home-contact" class="mail-button"><i aria-hidden="true" class="fa-solid fa-envelope"></i> info@agilerelease.co.uk</a>
+        </div>
     </div>
 </section>
 
@@ -1030,7 +1049,7 @@
                     <li><a href="#services" class="hover:text-brand-600">Product engineering</a></li>
                     <li><a href="#services" class="hover:text-brand-600">Consultancy</a></li>
                     <li><a href="#services" class="hover:text-brand-600">Mobile &amp; apps</a></li>
-                    <li><a href="#websites" class="hover:text-brand-600">Websites for businesses</a></li>
+                    <li><a href="websites/" class="hover:text-brand-600">Websites for businesses</a></li>
                 </ul>
             </div>
             <div>
