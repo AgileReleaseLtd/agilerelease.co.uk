@@ -1,0 +1,41 @@
+/* x-209b challenge kit: the shared shell of every /c/<game>/play/ page (README.md). A page sets its colours on :root
+   (--ck-*) in its own game.css. No positioned ancestor of the canvas, on purpose: gdx-teavm 1.7.1 turns a pointer into
+   game coordinates with the canvas' own offsetLeft/offsetTop only, so the canvas is laid out against the page itself;
+   the loading and end cards are fixed layers that kit.js places over the box. */
+:root{--ck-ink:#1d2a22;--ck-soft:#5d6a62;--ck-bg:#f4efe4;--ck-box:#e9e3d6;--ck-main:#2f7a46;--ck-main-dark:#1f5a32;--ck-line:#d8d0bf;--ck-card:#fff;color-scheme:only light}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;height:100%;overflow:hidden;background:var(--ck-bg);color:var(--ck-ink);font-family:ui-rounded,"Nunito","Segoe UI",Roboto,system-ui,sans-serif}
+body{overscroll-behavior:none;touch-action:none;-webkit-user-select:none;user-select:none}
+.ck-page{height:100vh;height:100dvh;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom)}
+.ck-box{width:100vw;flex:1 1 auto;overflow:hidden;background:var(--ck-box)}
+.ck-box canvas{display:block;outline:none;touch-action:none}
+.ck-layer{position:fixed;left:0;top:0;width:100vw;height:100vh;z-index:10}
+.ck-loading{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;background:var(--ck-bg);text-align:center;padding:24px}
+.ck-icon{border-radius:22px;box-shadow:0 4px 14px rgba(0,0,0,.15)}
+.ck-kicker{margin:12px 0 0;font-size:13px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--ck-soft)}
+.ck-name{margin:2px 0 0;font-size:26px;font-weight:800;color:var(--ck-main)}
+.ck-loading-text{margin:2px 0 8px;font-size:15px;color:var(--ck-soft)}
+.ck-bar{width:180px;height:8px;border-radius:4px;background:var(--ck-line);overflow:hidden}
+.ck-bar-fill{width:5%;height:100%;background:var(--ck-main);transition:width .3s}
+.ck-loading.ck-gone{display:none}
+.ck-end{display:flex;align-items:center;justify-content:center;background:rgba(18,26,22,.58);padding:16px}
+.ck-end[hidden]{display:none}
+.ck-card{background:var(--ck-card);border-radius:22px;padding:20px 18px 14px;max-width:360px;width:100%;text-align:center;box-shadow:0 10px 30px rgba(0,0,0,.3)}
+.ck-card h1{margin:8px 0 4px;font-size:24px;line-height:1.2;color:var(--ck-main)}
+.ck-result{margin:0 0 4px;font-size:30px;font-weight:800;font-variant-numeric:tabular-nums}
+.ck-line{margin:0 0 12px;font-size:15px;line-height:1.4}
+.ck-badge-link{display:inline-block;margin:2px 0 0}
+.ck-badge-link img{display:block;height:64px;width:auto}
+.ck-buttons{display:flex;gap:10px;margin:10px 0 0}
+.ck-btn{flex:1;min-height:46px;border:2px solid var(--ck-main);border-radius:23px;background:#fff;color:var(--ck-main-dark);font:inherit;font-weight:800;font-size:15px;cursor:pointer;padding:6px 10px}
+.ck-btn:active{transform:translateY(2px)}
+.ck-small{margin:10px 0 0;font-size:11px;line-height:1.35;color:var(--ck-soft)}
+.ck-small a{color:var(--ck-soft)}
+.ck-strip{flex:0 0 auto;width:100vw;height:56px;display:flex;align-items:center;justify-content:space-between;gap:8px;padding:0 4px 0 14px;background:#fff;border-top:1px solid var(--ck-line)}
+.ck-strip-text{font-size:13px;line-height:1.25;color:var(--ck-soft);overflow:hidden}
+.ck-strip-text strong{display:block;color:var(--ck-ink);font-size:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ck-strip .ck-badge-link img{height:48px}
+.ck-toast{position:fixed;left:50%;bottom:76px;transform:translateX(-50%);z-index:40;background:var(--ck-ink);color:#fff;font-size:14px;font-weight:700;padding:10px 16px;border-radius:20px;transition:opacity .4s}
+.ck-toast.ck-go{opacity:0}
+a:focus-visible,button:focus-visible{outline:3px solid #4d86e0;outline-offset:2px}
+.ck-nojs{position:fixed;inset:auto 0 70px;text-align:center}

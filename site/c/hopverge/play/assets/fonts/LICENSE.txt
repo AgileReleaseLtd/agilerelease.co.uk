@@ -1,0 +1,42 @@
+game-font.ttf is DejaVu Sans Bold, from the DejaVu Fonts project
+(https://dejavu-fonts.github.io/). The DejaVu fonts are free: they may be
+redistributed and used (including commercially and embedded in applications)
+under the DejaVu Fonts License, a permissive license derived from the Bitstream
+Vera Fonts license.
+
+Full license text: https://dejavu-fonts.github.io/License.html
+
+To swap the game's typeface, replace game-font.ttf with any .ttf (keep the
+filename) — it is generated into a scalable BitmapFont at runtime by
+core/.../render/GameAssets.kt.
+
+--------------------------------------------------------------------------------
+Script fonts (1.0.59): Japanese, Korean, Thai
+--------------------------------------------------------------------------------
+
+DejaVu has no Japanese, Korean or Thai, so each of those languages has a small
+font of its own beside it. All three are SUBSETS (only the characters the game's
+own strings use), instantiated from the variable fonts published at
+https://github.com/google/fonts and built by tools/fonts/build_fonts.py. They are
+Modified Versions under the SIL Open Font License, Version 1.1, which permits
+embedding and redistribution in a commercial app; each carries its own font name
+("Game Font JA / KO / TH") and keeps the original copyright and licence records.
+
+game-font-ja.ttf   subset of Noto Sans JP (wght 800)
+                   Copyright 2014-2021 Adobe (http://www.adobe.com/), with
+                   Reserved Font Name 'Source'
+                   Licence: OFL-NotoSansJP.txt
+
+game-font-ko.ttf   subset of Noto Sans KR (wght 800)
+                   Copyright 2014-2021 Adobe (http://www.adobe.com/), with
+                   Reserved Font Name 'Source'
+                   Licence: OFL-NotoSansKR.txt
+
+game-font-th.ttf   subset of Noto Sans Thai (wght 800, wdth 100)
+game-font-th.map   Copyright 2022 The Noto Project Authors
+                   (https://github.com/notofonts/thai)
+                   Licence: OFL-NotoSansThai.txt
+                   Each shaped Thai cluster the game uses is drawn as one glyph in
+                   the private-use area; the .map file lists them.
+
+The OFL texts above are the files shipped with the source fonts, unchanged.

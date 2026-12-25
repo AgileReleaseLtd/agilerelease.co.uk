@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<meta name="robots" content="noindex">
+<meta name="color-scheme" content="only light">
+<meta name="theme-color" content="#eaf3e4">
+<meta name="description" content="Today's Hopverge crossing, in your browser. Tap to hop over the roads, rivers and railways. A new one every day.">
+<meta property="og:title" content="Hopverge: today's crossing">
+<meta property="og:description" content="Tap to hop. Can you cross today's road? Play it in your browser.">
+<meta property="og:image" content="https://agilerelease.co.uk/games/hopverge/img/og.jpg">
+<title>Hopverge: today's crossing</title>
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="stylesheet" href="../../_kit/kit.css">
+<link rel="stylesheet" href="game.css">
+<script src="game.js" defer></script>
+<script src="../../_kit/kit.js" defer></script>
+<script src="app.js" defer></script>
+</head>
+<body data-webgame="hopverge">
+<!-- x-209b challenge page (UNLISTED: noindex, linked from nowhere, not in sitemap.xml). Plays today's Daily of the real
+     game: app.js, scripts/ and assets/ are its TeaVM build (game40-hopverge branch wip/x209b-web, ./gradlew :web:buildWeb,
+     then web/copy-to-site.sh <this folder>). Shared shell: ../../_kit/ (README.md there). data-webgame gives the page its
+     CSP additions (scripts/build-pages.sh). No cookies, no storage, no analytics, no ads. -->
+<main class="ck-page">
+    <div class="ck-box" id="ck-box">
+        <canvas id="canvas" aria-label="Hopverge game"></canvas>
+        <div class="ck-layer ck-loading" id="ck-loading">
+            <img class="ck-icon" src="/games/img/hopverge.webp" width="96" height="96" alt="">
+            <p class="ck-kicker">Today's crossing</p>
+            <p class="ck-name">Hopverge</p>
+            <p class="ck-loading-text" id="ck-date"></p>
+            <p class="ck-loading-text" id="ck-loading-text">Loading the road...</p>
+            <div class="ck-bar"><div class="ck-bar-fill" id="ck-bar-fill"></div></div>
+        </div>
+        <div class="ck-layer ck-end" id="ck-end" hidden>
+            <div class="ck-card" role="dialog" aria-modal="true" aria-labelledby="ck-end-title">
+                <img class="ck-icon" src="/games/img/hopverge.webp" width="72" height="72" alt="">
+                <h1 id="ck-end-title">Crossed!</h1>
+                <p class="ck-result" id="ck-end-result"></p>
+                <p class="ck-line" id="ck-end-line"></p>
+                <a class="ck-badge-link" href="https://play.google.com/store/apps/details?id=uk.co.agilerelease.hopverge&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dchallenge_end%26utm_campaign%3Dhopverge" target="_blank" rel="noopener"><img src="../../_kit/google-play-badge-en.png" width="646" height="250" alt="Get it on Google Play"></a>
+                <div class="ck-buttons">
+                    <button type="button" class="ck-btn" id="ck-again">Play again</button>
+                    <button type="button" class="ck-btn" id="ck-share">Share</button>
+                </div>
+                <p class="ck-small">Nothing is saved or tracked on this page. <a href="/privacy-policy.html">Privacy</a><br>Google Play and the Google Play logo are trademarks of Google LLC.</p>
+            </div>
+        </div>
+    </div>
+    <div class="ck-strip" id="ck-strip">
+        <span class="ck-strip-text"><strong>Hopverge</strong>Free on Android</span>
+        <a class="ck-badge-link" href="https://play.google.com/store/apps/details?id=uk.co.agilerelease.hopverge&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dchallenge_bar%26utm_campaign%3Dhopverge" target="_blank" rel="noopener"><img src="../../_kit/google-play-badge-en.png" width="646" height="250" alt="Get it on Google Play"></a>
+    </div>
+</main>
+<noscript><p class="ck-nojs">Please open this page in Chrome, Safari or Firefox.</p></noscript>
+</body>
+</html>
