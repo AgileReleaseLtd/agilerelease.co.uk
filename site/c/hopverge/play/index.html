@@ -7,9 +7,23 @@
 <meta name="color-scheme" content="only light">
 <meta name="theme-color" content="#eaf3e4">
 <meta name="description" content="Today's Hopverge crossing, in your browser. Tap to hop over the roads, rivers and railways. A new one every day.">
-<meta property="og:title" content="Hopverge: today's crossing">
-<meta property="og:description" content="Tap to hop. Can you cross today's road? Play it in your browser.">
-<meta property="og:image" content="https://agilerelease.co.uk/games/hopverge/img/og.jpg">
+<link rel="canonical" href="https://agilerelease.co.uk/c/hopverge/play/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Agile Release">
+<meta property="og:title" content="Hopverge: play today's crossing in your browser">
+<meta property="og:description" content="Tap to hop Nib the squirrel over roads, rivers and railways. A new crossing every day. Free, no sign-up, nothing to install.">
+<meta property="og:url" content="https://agilerelease.co.uk/c/hopverge/play/">
+<meta property="og:image" content="https://agilerelease.co.uk/c/hopverge/play/og.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Hopverge: a red squirrel and a road crossing board. Play in your browser.">
+<meta property="og:locale" content="en_GB">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Hopverge: play today's crossing in your browser">
+<meta name="twitter:description" content="Tap to hop Nib the squirrel over roads, rivers and railways. A new crossing every day. Free, no sign-up.">
+<meta name="twitter:image" content="https://agilerelease.co.uk/c/hopverge/play/og.jpg">
+<meta name="twitter:image:alt" content="Hopverge: a red squirrel and a road crossing board. Play in your browser.">
 <title>Hopverge: today's crossing</title>
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <link rel="stylesheet" href="../../_kit/kit.css">
@@ -19,7 +33,7 @@
 <script src="app.js" defer></script>
 </head>
 <body data-webgame="hopverge">
-<!-- x-209b challenge page (UNLISTED: noindex, linked from nowhere, not in sitemap.xml). Plays today's Daily of the real
+<!-- x-209b challenge page (live 26 Dec, owner OK; shared by link: noindex + not in sitemap.xml, linked from nowhere on the site). Plays today's Daily of the real
      game: app.js, scripts/ and assets/ are its TeaVM build (game40-hopverge branch wip/x209b-web, ./gradlew :web:buildWeb,
      then web/copy-to-site.sh <this folder>). Shared shell: ../../_kit/ (README.md there). data-webgame gives the page its
      CSP additions (scripts/build-pages.sh). No cookies, no storage, no analytics, no ads. -->
@@ -40,18 +54,18 @@
                 <h1 id="ck-end-title">Crossed!</h1>
                 <p class="ck-result" id="ck-end-result"></p>
                 <p class="ck-line" id="ck-end-line"></p>
-                <a class="ck-badge-link" href="https://play.google.com/store/apps/details?id=uk.co.agilerelease.hopverge&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dchallenge_end%26utm_campaign%3Dhopverge" target="_blank" rel="noopener"><img src="../../_kit/google-play-badge-en.png" width="646" height="250" alt="Get it on Google Play"></a>
+                <a class="ck-get" href="https://play.google.com/store/apps/details?id=uk.co.agilerelease.hopverge&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dchallenge_end%26utm_campaign%3Dhopverge" target="_blank" rel="noopener">Get Hopverge free on Google Play</a>
                 <div class="ck-buttons">
                     <button type="button" class="ck-btn" id="ck-again">Play again</button>
                     <button type="button" class="ck-btn" id="ck-share">Share</button>
                 </div>
-                <p class="ck-small">Nothing is saved or tracked on this page. <a href="/privacy-policy.html">Privacy</a><br>Google Play and the Google Play logo are trademarks of Google LLC.</p>
+                <p class="ck-small">Nothing is saved or tracked on this page. <a href="/privacy-policy.html">Privacy</a></p>
             </div>
         </div>
     </div>
     <div class="ck-strip" id="ck-strip">
         <span class="ck-strip-text"><strong>Hopverge</strong>Free on Android</span>
-        <a class="ck-badge-link" href="https://play.google.com/store/apps/details?id=uk.co.agilerelease.hopverge&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dchallenge_bar%26utm_campaign%3Dhopverge" target="_blank" rel="noopener"><img src="../../_kit/google-play-badge-en.png" width="646" height="250" alt="Get it on Google Play"></a>
+        <a class="ck-get ck-get-small" href="https://play.google.com/store/apps/details?id=uk.co.agilerelease.hopverge&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dchallenge_bar%26utm_campaign%3Dhopverge" target="_blank" rel="noopener">Get it on Google Play</a>
     </div>
 </main>
 <noscript><p class="ck-nojs">Please open this page in Chrome, Safari or Firefox.</p></noscript>
