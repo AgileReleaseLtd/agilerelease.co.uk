@@ -191,6 +191,36 @@
           432
         ]
       }
+    },
+    "pipeconnect": {
+      "slug": "pipe-connect",
+      "name": "Pipe Connect",
+      "repo": "game15-pipe-connect",
+      "branch": "wip/x237-web",
+      "theme": "#f4efe6",
+      "title": "Pipe Connect: today's Daily puzzle",
+      "description": "Today's Pipe Connect Daily, in your browser. Join each pair of matching dots with a pipe and fill the grid. A new puzzle every day.",
+      "og_title": "Pipe Connect: play today's Daily puzzle in your browser",
+      "og_description": "Draw a pipe between each pair of matching dots, never crossing, and fill every square of the grid. A new Daily puzzle every day. Free, no sign-up, nothing to install.",
+      "twitter_description": "Join each pair of matching dots with a pipe and fill the grid. A new Daily puzzle every day. Free, no sign-up.",
+      "og_alt": "Pipe Connect: coloured pipes joining pairs of dots on a grid. Play in your browser.",
+      "kicker": "Today's Daily puzzle",
+      "loading": "Laying the pipes...",
+      "end_title": "Connected!",
+      "link": "play today's Daily puzzle in your browser",
+      "og": {
+        "x": 136,
+        "cy": 455,
+        "size": 36,
+        "fill": "#33d1c0",
+        "text": "#0d1330",
+        "cover": [
+          130,
+          405,
+          450,
+          475
+        ]
+      }
     }
   }
 }
