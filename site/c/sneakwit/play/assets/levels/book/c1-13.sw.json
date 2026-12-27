@@ -1,0 +1,47 @@
+{
+  "id": "c1-13",
+  "schema": 1,
+  "engine": 1,
+  "chapter": 1,
+  "band": 3,
+  "prompt": "p.c1_13",
+  "explain": ["p.c1_13_s1", "p.c1_13_s2"],
+  "needs": [],
+  "par": 25,
+  "daily": false,
+  "tags": ["swipe"],
+  "scene": {
+    "bg": "paper_sky",
+    "w": 1080,
+    "h": 1920,
+    "objects": [
+      {"id": "cloud", "art": "cloud", "x": 540, "y": 560, "z": 1, "state": "dry"},
+      {"id": "flower", "art": "flower_wilt", "x": 540, "y": 1450, "z": 1},
+      {"id": "can", "art": "can", "x": 860, "y": 1560, "z": 2, "drag": {"back": true}},
+      {"id": "sun", "art": "sun", "x": 160, "y": 420, "z": 0},
+      {"id": "ground", "art": "ground", "x": 540, "y": 1820, "touch": false}
+    ]
+  },
+  "rules": [
+    {"on": "tap", "obj": "cloud", "do": [{"anim": "cloud", "as": "flash"}, {"fail": "cloud_giggles"}]},
+    {"on": "swipe", "obj": "cloud", "dir": "down", "if": [{"state": "cloud", "is": "dry"}], "do": [{"swap": "cloud", "art": "cloud_rain"}, {"state": "cloud", "to": "wet"}, {"anim": "cloud", "as": "shake"}, {"sound": "whoosh"}]},
+    {"on": "swipe", "obj": "cloud", "dir": "down", "if": [{"state": "cloud", "is": "wet"}], "do": [{"fx": "rain", "at": "cloud"}, {"fx": "splash", "at": "flower"}, {"sound": "splash"}, {"after": 0.9, "do": [{"swap": "flower", "art": "flower"}, {"anim": "flower", "as": "grow"}, {"sound": "chirp"}, {"win": 1}]}]},
+    {"on": "swipe", "obj": "cloud", "dir": "up", "do": [{"anim": "cloud", "as": "bounce"}]},
+    {"on": "drop", "a": "can", "b": "flower", "do": [{"anim": "can", "as": "shake"}, {"fail": "can_empty"}]},
+    {"on": "tap", "obj": "sun", "do": [{"anim": "sun", "as": "spin"}]}
+  ],
+  "fail": ["cloud_giggles", "can_empty"],
+  "hints": [
+    {"steps": 2, "glow": ["cloud"], "how": "p.c1_13_h1", "what": "p.c1_13_w1"}
+  ],
+  "witness": [
+    {"t": 0.8, "ev": "swipe", "obj": "cloud", "dir": "down"},
+    {"t": 1.8, "ev": "swipe", "obj": "cloud", "dir": "down"}
+  ],
+  "decoys": [
+    {"ev": "tap", "obj": "cloud", "expect": "fail:cloud_giggles"},
+    {"ev": "drag", "obj": "can", "to": "flower", "expect": "fail:can_empty"},
+    {"ev": "swipe", "obj": "cloud", "dir": "down", "expect": "neutral"}
+  ],
+  "orig": "principle: physical consistency (wring a cloud like a sponge); not derived from any known level"
+}

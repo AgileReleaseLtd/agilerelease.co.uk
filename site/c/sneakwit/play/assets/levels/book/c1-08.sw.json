@@ -1,0 +1,52 @@
+{
+  "id": "c1-08",
+  "schema": 1,
+  "engine": 1,
+  "chapter": 1,
+  "band": 2,
+  "prompt": "p.c1_08",
+  "explain": ["p.c1_08_s1", "p.c1_08_s2", "p.c1_08_s3"],
+  "needs": ["shake"],
+  "par": 30,
+  "daily": false,
+  "tags": ["shake", "drag"],
+  "scene": {
+    "bg": "paper",
+    "w": 1080,
+    "h": 1920,
+    "objects": [
+      {"id": "tree", "art": "tree", "x": 420, "y": 820, "z": 0},
+      {"id": "apple", "art": "apple", "x": 520, "y": 620, "z": 2, "drag": {}},
+      {"id": "ball", "art": "ball", "x": 300, "y": 700, "z": 2, "drag": {"back": true}},
+      {"id": "basket", "art": "basket", "x": 820, "y": 1560, "z": 1},
+      {"id": "ground", "art": "ground", "x": 540, "y": 1800, "touch": false}
+    ],
+    "vars": {"shakes": 0}
+  },
+  "rules": [
+    {"on": "start", "do": [{"lock": "apple"}, {"lock": "ball"}]},
+    {"on": "tap", "obj": "tree", "do": [{"anim": "tree", "as": "shake"}, {"sound": "bonk"}, {"fail": "tree_bonk"}]},
+    {"on": "drag.start", "obj": "apple", "if": [{"state": "apple", "is": "idle"}], "do": [{"anim": "tree", "as": "wiggle"}, {"fail": "branch_bends"}]},
+    {"on": "shake", "if": [{"state": "apple", "is": "idle"}], "do": [{"anim": "tree", "as": "shake"}, {"anim": "apple", "as": "wiggle"}, {"inc": "shakes"}, {"sound": "whoosh"}]},
+    {"on": "var", "if": [{"var": "shakes", "gte": 3}], "do": [{"tween": "apple", "to": [300, 1600], "sec": 0.5}, {"tween": "ball", "to": [560, 1640], "sec": 0.6}, {"state": "apple", "to": "down"}, {"unlock": "apple"}, {"unlock": "ball"}, {"sound": "bonk"}]},
+    {"on": "drop", "a": "apple", "b": "basket", "do": [{"snap": "apple->basket"}, {"anim": "basket", "as": "bounce"}, {"sound": "ding"}, {"win": 1}]},
+    {"on": "drop", "a": "ball", "b": "basket", "do": [{"anim": "ball", "as": "bounce"}, {"sound": "bonk"}]}
+  ],
+  "fail": ["tree_bonk", "branch_bends"],
+  "hints": [
+    {"steps": 3, "glow": ["tree", "apple"], "how": "p.c1_08_h1", "what": "p.c1_08_w1"},
+    {"steps": 1, "glow": ["apple", "basket"], "how": "p.c1_08_h2", "what": "p.c1_08_w2"}
+  ],
+  "witness": [
+    {"t": 0.6, "ev": "shake"},
+    {"t": 1.8, "ev": "shake"},
+    {"t": 3.0, "ev": "shake"},
+    {"t": 4.2, "ev": "drag", "obj": "apple", "to": "basket", "sec": 0.5}
+  ],
+  "decoys": [
+    {"ev": "tap", "obj": "tree", "expect": "fail:tree_bonk"},
+    {"ev": "drag", "obj": "apple", "to": "basket", "expect": "fail:branch_bends"},
+    {"ev": "shake", "expect": "neutral"}
+  ],
+  "orig": "principle: device motion (shake the world, not the tree); not derived from any known level"
+}

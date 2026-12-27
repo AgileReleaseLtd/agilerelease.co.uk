@@ -1,0 +1,55 @@
+{
+  "id": "c1-01",
+  "schema": 1,
+  "engine": 1,
+  "chapter": 1,
+  "band": 1,
+  "prompt": "p.c1_01",
+  "explain": ["p.c1_01_s1", "p.c1_01_s2", "p.c1_01_s3"],
+  "needs": [],
+  "par": 25,
+  "daily": false,
+  "tags": ["longpress", "drag", "drop"],
+  "scene": {
+    "bg": "paper",
+    "w": 1080,
+    "h": 1920,
+    "objects": [
+      {"id": "rug", "art": "rug", "x": 540, "y": 1330, "z": 0, "touch": false},
+      {"id": "cat", "art": "cat_sleep", "x": 540, "y": 1240, "z": 1, "tags": ["target"]},
+      {"id": "shelf", "art": "shelf", "x": 800, "y": 700, "touch": false},
+      {"id": "clock", "art": "clock", "x": 800, "y": 590, "z": 2, "state": "tick", "drag": {"back": true}},
+      {"id": "pillow", "art": "pillow", "x": 230, "y": 1560, "z": 2, "drag": {"back": true}},
+      {"id": "fish", "art": "fish", "x": 860, "y": 1580, "z": 2, "drag": {"back": true}},
+      {"id": "lamp", "art": "lamp_off", "x": 190, "y": 800, "state": "off"}
+    ]
+  },
+  "rules": [
+    {"on": "tap", "obj": "cat", "do": [{"anim": "cat", "as": "droop"}, {"fx": "zzz", "at": "cat"}, {"fail": "cat_curls"}]},
+    {"on": "drop", "a": "pillow", "b": "cat", "do": [{"snap": "pillow->cat"}, {"fx": "zzz", "at": "cat"}, {"fail": "cat_snuggles"}]},
+    {"on": "drop", "a": "fish", "b": "cat", "do": [{"snap": "fish->cat"}, {"anim": "cat", "as": "munch"}, {"sound": "pop"}, {"fx": "zzz", "at": "cat"}, {"fail": "full_and_sleepy"}]},
+    {"on": "tap", "obj": "clock", "if": [{"state": "clock", "is": "tick"}], "do": [{"anim": "clock", "as": "wiggle"}, {"sound": "tap"}]},
+    {"on": "longpress", "obj": "clock", "if": [{"state": "clock", "is": "tick"}], "do": [{"state": "clock", "to": "ring"}, {"anim": "clock", "as": "ring"}, {"sound": "ring"}]},
+    {"on": "drop", "a": "clock", "b": "cat", "if": [{"state": "clock", "is": "tick"}], "do": [{"tween": "clock", "to": [760, 1150], "sec": 0.2}, {"fx": "zzz", "at": "cat"}, {"fail": "tick_lullaby"}]},
+    {"on": "drop", "a": "clock", "b": "cat", "if": [{"state": "clock", "is": "ring"}], "do": [{"tween": "clock", "to": [760, 1150], "sec": 0.2}, {"lock": "clock"}, {"anim": "clock", "as": "ring"}, {"sound": "ring"}, {"after": 0.6, "do": [{"swap": "cat", "art": "cat_awake"}, {"anim": "cat", "as": "wake"}, {"fx": "love", "at": "cat"}, {"sound": "chirp"}, {"win": 1}]}]},
+    {"on": "tap", "obj": "lamp", "if": [{"state": "lamp", "is": "off"}], "do": [{"swap": "lamp", "art": "lamp_on"}, {"state": "lamp", "to": "on"}]},
+    {"on": "tap", "obj": "lamp", "if": [{"state": "lamp", "is": "on"}], "do": [{"swap": "lamp", "art": "lamp_off"}, {"state": "lamp", "to": "off"}]}
+  ],
+  "fail": ["cat_curls", "cat_snuggles", "full_and_sleepy", "tick_lullaby"],
+  "hints": [
+    {"steps": 1, "glow": ["clock"], "how": "p.c1_01_h1", "what": "p.c1_01_w1"},
+    {"steps": 1, "glow": ["clock", "cat"], "how": "p.c1_01_h2", "what": "p.c1_01_w2"}
+  ],
+  "witness": [
+    {"t": 0.8, "ev": "longpress", "obj": "clock", "sec": 1.0},
+    {"t": 2.4, "ev": "drag", "obj": "clock", "to": "cat", "sec": 0.5}
+  ],
+  "decoys": [
+    {"ev": "tap", "obj": "cat", "expect": "fail:cat_curls"},
+    {"ev": "drag", "obj": "clock", "to": "cat", "expect": "fail:tick_lullaby"},
+    {"ev": "drag", "obj": "pillow", "to": "cat", "expect": "fail:cat_snuggles"},
+    {"ev": "tap", "obj": "clock", "expect": "neutral"},
+    {"ev": "tap", "obj": "lamp", "expect": "neutral"}
+  ],
+  "orig": "principle: cause chain (a sound needs to be loud and near the sleeper); not derived from any known level"
+}

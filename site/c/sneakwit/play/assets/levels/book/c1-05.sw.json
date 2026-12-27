@@ -1,0 +1,53 @@
+{
+  "id": "c1-05",
+  "schema": 1,
+  "engine": 1,
+  "chapter": 1,
+  "band": 2,
+  "prompt": "p.c1_05",
+  "explain": ["p.c1_05_s1", "p.c1_05_s2", "p.c1_05_s3"],
+  "needs": ["tilt"],
+  "par": 30,
+  "daily": false,
+  "tags": ["drag", "tilt"],
+  "scene": {
+    "bg": "paper",
+    "w": 1080,
+    "h": 1920,
+    "objects": [
+      {"id": "shelf", "art": "shelf", "x": 330, "y": 620, "touch": false},
+      {"id": "jug", "art": "jug", "x": 330, "y": 510, "z": 1},
+      {"id": "coaster", "art": "coaster", "x": 480, "y": 860, "z": 0, "size": [140, 30]},
+      {"id": "glass", "art": "glass_empty", "x": 780, "y": 1450, "z": 2, "drag": {"back": true}},
+      {"id": "bowl", "art": "bowl", "x": 300, "y": 1500, "z": 2, "drag": {"back": true}},
+      {"id": "ball", "art": "ball", "x": 540, "y": 1650, "z": 2, "drag": {"back": true}},
+      {"id": "puddle", "art": "puddle", "x": 540, "y": 1690, "z": 0, "visible": false, "touch": false}
+    ],
+    "vars": {"placed": 0}
+  },
+  "rules": [
+    {"on": "tap", "obj": "jug", "do": [{"anim": "jug", "as": "wiggle"}, {"sound": "bonk"}, {"fail": "jug_heavy"}]},
+    {"on": "drop", "a": "glass", "b": "coaster", "do": [{"tween": "glass", "to": [480, 800], "sec": 0.15}, {"lock": "glass"}, {"set": "placed", "to": 1}, {"sound": "tap"}]},
+    {"on": "tilt", "if": [{"var": "placed", "eq": 0}], "do": [{"show": "puddle"}, {"fx": "splash", "at": "jug"}, {"fail": "spilled"}]},
+    {"on": "tilt", "dir": "right", "if": [{"var": "placed", "eq": 1}], "do": [{"anim": "jug", "as": "wiggle"}, {"fx": "splash", "at": "glass"}]},
+    {"on": "tilt", "dir": "right", "min": 1.2, "if": [{"var": "placed", "eq": 1}], "do": [{"anim": "jug", "as": "spin"}, {"swap": "glass", "art": "glass_full"}, {"fx": "splash", "at": "glass"}, {"anim": "glass", "as": "pop"}, {"sound": "splash"}, {"win": 1}]},
+    {"on": "tilt", "dir": "left", "if": [{"var": "placed", "eq": 1}], "do": [{"show": "puddle"}, {"fx": "splash", "at": "jug"}, {"fail": "spilled"}]},
+    {"on": "tilt", "dir": "up", "if": [{"var": "placed", "eq": 1}], "do": [{"show": "puddle"}, {"fx": "splash", "at": "jug"}, {"fail": "spilled"}]},
+    {"on": "tilt", "dir": "down", "if": [{"var": "placed", "eq": 1}], "do": [{"show": "puddle"}, {"fx": "splash", "at": "jug"}, {"fail": "spilled"}]}
+  ],
+  "fail": ["jug_heavy", "spilled"],
+  "hints": [
+    {"steps": 1, "glow": ["glass", "coaster"], "how": "p.c1_05_h1", "what": "p.c1_05_w1"},
+    {"steps": 1, "glow": ["jug"], "how": "p.c1_05_h2", "what": "p.c1_05_w2"}
+  ],
+  "witness": [
+    {"t": 0.8, "ev": "drag", "obj": "glass", "to": "coaster", "sec": 0.5},
+    {"t": 2.0, "ev": "tilt", "dir": "right", "sec": 1.8}
+  ],
+  "decoys": [
+    {"ev": "tap", "obj": "jug", "expect": "fail:jug_heavy"},
+    {"ev": "tilt", "dir": "right", "expect": "fail:spilled"},
+    {"ev": "tap", "obj": "glass", "expect": "neutral"}
+  ],
+  "orig": "principle: device motion as gravity (pour by tipping the phone); not derived from any known level"
+}

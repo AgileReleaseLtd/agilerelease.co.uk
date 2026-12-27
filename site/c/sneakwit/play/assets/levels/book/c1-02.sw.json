@@ -1,0 +1,58 @@
+{
+  "id": "c1-02",
+  "schema": 1,
+  "engine": 1,
+  "chapter": 1,
+  "band": 1,
+  "prompt": "p.c1_02",
+  "explain": ["p.c1_02_s1", "p.c1_02_s2"],
+  "needs": [],
+  "par": 30,
+  "daily": false,
+  "tags": ["tap", "count", "drag"],
+  "scene": {
+    "bg": "paper_night",
+    "w": 1080,
+    "h": 1920,
+    "objects": [
+      {"id": "hill", "art": "hill", "x": 540, "y": 1700, "touch": false},
+      {"id": "s1", "art": "star", "x": 200, "y": 520, "z": 1, "tags": ["star"]},
+      {"id": "s2", "art": "star", "x": 880, "y": 420, "z": 1, "tags": ["star"]},
+      {"id": "s3", "art": "star", "x": 420, "y": 980, "z": 1, "tags": ["star"]},
+      {"id": "s4", "art": "star", "x": 160, "y": 1380, "z": 1, "tags": ["star"]},
+      {"id": "s5", "art": "star", "x": 760, "y": 760, "z": 1, "tags": ["star"]},
+      {"id": "moon", "art": "moon", "x": 760, "y": 760, "z": 3, "drag": {}},
+      {"id": "cloud", "art": "cloud", "x": 420, "y": 1520, "z": 2, "touch": false}
+    ],
+    "zones": {"over_s5": [600, 600, 320, 320]}
+  },
+  "rules": [
+    {"on": "var", "if": [{"count": "star", "state": "found", "gte": 5}], "do": [{"fx": "sparkle", "at": "s1"}, {"fx": "sparkle", "at": "s2"}, {"fx": "sparkle", "at": "s3"}, {"fx": "sparkle", "at": "s4"}, {"fx": "sparkle", "at": "s5"}, {"sound": "ding"}]},
+    {"on": "tap", "obj": "s1", "if": [{"state": "s1", "is": "idle"}], "do": [{"state": "s1", "to": "found"}, {"anim": "s1", "as": "pop"}, {"sound": "pop"}]},
+    {"on": "tap", "obj": "s2", "if": [{"state": "s2", "is": "idle"}], "do": [{"state": "s2", "to": "found"}, {"anim": "s2", "as": "pop"}, {"sound": "pop"}]},
+    {"on": "tap", "obj": "s3", "if": [{"state": "s3", "is": "idle"}], "do": [{"state": "s3", "to": "found"}, {"anim": "s3", "as": "pop"}, {"sound": "pop"}]},
+    {"on": "tap", "obj": "s4", "if": [{"state": "s4", "is": "idle"}], "do": [{"state": "s4", "to": "found"}, {"anim": "s4", "as": "pop"}, {"sound": "pop"}]},
+    {"on": "tap", "obj": "s5", "if": [{"state": "s5", "is": "idle"}], "do": [{"state": "s5", "to": "found"}, {"anim": "s5", "as": "pop"}, {"sound": "pop"}]},
+    {"on": "var", "if": [{"state": "s5", "is": "idle"}, {"not": {"in": "moon", "zone": "over_s5"}}], "do": [{"state": "s5", "to": "found"}, {"anim": "s5", "as": "pop"}, {"sound": "pop"}]}
+  ],
+  "win": [{"count": "star", "state": "found", "gte": 5}],
+  "fail": [],
+  "hints": [
+    {"steps": 4, "glow": ["s1", "s2", "s3", "s4"], "how": "p.c1_02_h1", "what": "p.c1_02_w1"},
+    {"steps": 1, "glow": ["moon"], "how": "p.c1_02_h2", "what": "p.c1_02_w2"}
+  ],
+  "witness": [
+    {"t": 0.5, "ev": "tap", "obj": "s1"},
+    {"t": 1.0, "ev": "tap", "obj": "s2"},
+    {"t": 1.5, "ev": "tap", "obj": "s3"},
+    {"t": 2.0, "ev": "tap", "obj": "s4"},
+    {"t": 2.6, "ev": "drag", "obj": "moon", "to": [620, 1250], "sec": 0.4}
+  ],
+  "decoys": [
+    {"seq": [{"t": 0.2, "ev": "tap", "obj": "s1"}, {"t": 0.6, "ev": "tap", "obj": "s1"}, {"t": 1.0, "ev": "tap", "obj": "s1"}, {"t": 1.4, "ev": "tap", "obj": "s1"}, {"t": 1.8, "ev": "tap", "obj": "s1"}], "expect": "neutral"},
+    {"ev": "tap", "obj": "moon", "expect": "neutral"},
+    {"ev": "drag", "obj": "moon", "to": [800, 790], "expect": "neutral"},
+    {"seq": [{"t": 0.2, "ev": "tap", "obj": "s1"}, {"t": 0.6, "ev": "tap", "obj": "s2"}, {"t": 1.0, "ev": "tap", "obj": "s3"}, {"t": 1.4, "ev": "tap", "obj": "s4"}, {"t": 1.8, "ev": "chrome", "id": "#prompt"}], "expect": "neutral"}
+  ],
+  "orig": "principle: hidden in plain sight (one thing covers another); not derived from any known level"
+}

@@ -1,0 +1,48 @@
+{
+  "id": "c1-15",
+  "schema": 1,
+  "engine": 1,
+  "chapter": 1,
+  "band": 3,
+  "prompt": "p.c1_15",
+  "explain": ["p.c1_15_s1", "p.c1_15_s2", "p.c1_15_s3"],
+  "needs": [],
+  "par": 25,
+  "daily": false,
+  "tags": ["swipe", "drag", "drop"],
+  "scene": {
+    "bg": "paper_sky",
+    "w": 1080,
+    "h": 1920,
+    "objects": [
+      {"id": "sun", "art": "sun", "x": 820, "y": 450, "z": 2, "drag": {"back": true}},
+      {"id": "puddle", "art": "puddle", "x": 540, "y": 1500, "z": 1},
+      {"id": "pillow", "art": "pillow", "x": 220, "y": 1150, "z": 2, "drag": {"back": true}},
+      {"id": "cloud", "art": "cloud_rain", "x": 540, "y": 1100, "z": 1, "state": "raining"}
+    ]
+  },
+  "rules": [
+    {"on": "tap", "obj": "puddle", "do": [{"fx": "splash", "at": "puddle"}, {"sound": "splash"}, {"fail": "splash"}]},
+    {"on": "drop", "a": "pillow", "b": "puddle", "do": [{"snap": "pillow->puddle"}, {"fx": "splash", "at": "puddle"}, {"fail": "pillow_soaked"}]},
+    {"on": "tap", "obj": "cloud", "do": [{"fx": "rain", "at": "cloud"}, {"fail": "more_rain"}]},
+    {"on": "swipe", "obj": "cloud", "dir": "left", "if": [{"state": "cloud", "is": "raining"}], "do": [{"tween": "cloud", "to": [-200, 1100], "sec": 0.5}, {"state": "cloud", "to": "gone"}, {"sound": "whoosh"}]},
+    {"on": "swipe", "obj": "cloud", "dir": "right", "if": [{"state": "cloud", "is": "raining"}], "do": [{"tween": "cloud", "to": [1280, 1100], "sec": 0.5}, {"state": "cloud", "to": "gone"}, {"sound": "whoosh"}]},
+    {"on": "drop", "a": "sun", "b": "puddle", "if": [{"state": "cloud", "is": "raining"}], "do": [{"fx": "rain", "at": "cloud"}, {"fail": "still_raining"}]},
+    {"on": "drop", "a": "sun", "b": "puddle", "if": [{"state": "cloud", "is": "gone"}], "do": [{"fx": "smoke", "at": "puddle"}, {"tween": "puddle", "sec": 0.6, "scale": 0.1}, {"after": 0.6, "do": [{"hide": "puddle"}, {"win": 1}]}]}
+  ],
+  "fail": ["splash", "pillow_soaked", "more_rain", "still_raining"],
+  "hints": [
+    {"steps": 1, "glow": ["cloud"], "how": "p.c1_15_h1", "what": "p.c1_15_w1"},
+    {"steps": 1, "glow": ["sun", "puddle"], "how": "p.c1_15_h2", "what": "p.c1_15_w2"}
+  ],
+  "witness": [
+    {"t": 0.8, "ev": "swipe", "obj": "cloud", "dir": "left"},
+    {"t": 2.0, "ev": "drag", "obj": "sun", "to": "puddle", "sec": 0.6}
+  ],
+  "decoys": [
+    {"ev": "tap", "obj": "puddle", "expect": "fail:splash"},
+    {"ev": "drag", "obj": "sun", "to": "puddle", "expect": "fail:still_raining"},
+    {"ev": "tap", "obj": "cloud", "expect": "fail:more_rain"}
+  ],
+  "orig": "principle: weather as a tool (stop the cause, then dry); not derived from any known level"
+}

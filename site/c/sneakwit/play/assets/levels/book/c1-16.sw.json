@@ -1,0 +1,50 @@
+{
+  "id": "c1-16",
+  "schema": 1,
+  "engine": 1,
+  "chapter": 1,
+  "band": 3,
+  "prompt": "p.c1_16",
+  "explain": ["p.c1_16_s1", "p.c1_16_s2", "p.c1_16_s3"],
+  "needs": [],
+  "par": 30,
+  "daily": false,
+  "tags": ["swipe"],
+  "scene": {
+    "bg": "paper",
+    "w": 1080,
+    "h": 1920,
+    "objects": [
+      {"id": "rug", "art": "rug", "x": 540, "y": 1330, "z": 2, "size": [560, 160], "state": "flat"},
+      {"id": "lump", "art": "dot", "x": 540, "y": 1300, "z": 1, "touch": false, "size": [120, 60]},
+      {"id": "box", "art": "box_up", "x": 250, "y": 800, "z": 1},
+      {"id": "bush", "art": "bush", "x": 840, "y": 820, "z": 2, "state": "full"},
+      {"id": "cat", "art": "cat_awake", "x": 840, "y": 820, "z": 1, "visible": false}
+    ]
+  },
+  "rules": [
+    {"on": "tap", "obj": "box", "do": [{"anim": "box", "as": "shake"}, {"fail": "box_empty"}]},
+    {"on": "tap", "obj": "bush", "do": [{"anim": "bush", "as": "shake"}, {"fail": "only_leaves"}]},
+    {"on": "tap", "obj": "rug", "do": [{"anim": "rug", "as": "wiggle"}, {"fail": "lump_hisses"}]},
+    {"on": "swipe", "obj": "rug", "dir": "left", "if": [{"state": "rug", "is": "flat"}], "do": [{"tween": "rug", "to": [160, 1330], "sec": 0.3}, {"state": "rug", "to": "pulled"}, {"hide": "lump"}, {"anim": "bush", "as": "wiggle"}, {"sound": "whoosh"}]},
+    {"on": "swipe", "obj": "rug", "dir": "right", "if": [{"state": "rug", "is": "flat"}], "do": [{"tween": "rug", "to": [920, 1330], "sec": 0.3}, {"state": "rug", "to": "pulled"}, {"hide": "lump"}, {"anim": "bush", "as": "wiggle"}, {"sound": "whoosh"}]},
+    {"on": "swipe", "obj": "bush", "dir": "right", "if": [{"state": "rug", "is": "pulled"}], "do": [{"tween": "bush", "to": [840, 1000], "sec": 0.3}, {"show": "cat"}, {"anim": "cat", "as": "pop"}, {"sound": "chirp"}, {"win": 1}]},
+    {"on": "swipe", "obj": "bush", "if": [{"state": "rug", "is": "flat"}], "do": [{"anim": "bush", "as": "shake"}, {"fail": "only_leaves"}]}
+  ],
+  "fail": ["box_empty", "only_leaves", "lump_hisses"],
+  "hints": [
+    {"steps": 1, "glow": ["rug"], "how": "p.c1_16_h1", "what": "p.c1_16_w1"},
+    {"steps": 1, "glow": ["bush"], "how": "p.c1_16_h2", "what": "p.c1_16_w2"}
+  ],
+  "witness": [
+    {"t": 0.8, "ev": "swipe", "obj": "rug", "dir": "left"},
+    {"t": 1.8, "ev": "swipe", "obj": "bush", "dir": "right"}
+  ],
+  "decoys": [
+    {"ev": "tap", "obj": "box", "expect": "fail:box_empty"},
+    {"ev": "tap", "obj": "rug", "expect": "fail:lump_hisses"},
+    {"ev": "swipe", "obj": "bush", "dir": "down", "expect": "fail:only_leaves"},
+    {"ev": "swipe", "obj": "rug", "dir": "up", "expect": "neutral"}
+  ],
+  "orig": "principle: attention (it moves when you look); not derived from any known level"
+}

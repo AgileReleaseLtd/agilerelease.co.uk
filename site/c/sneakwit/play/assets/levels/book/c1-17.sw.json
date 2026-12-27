@@ -1,0 +1,50 @@
+{
+  "id": "c1-17",
+  "schema": 1,
+  "engine": 1,
+  "chapter": 1,
+  "band": 3,
+  "prompt": "p.c1_17",
+  "explain": ["p.c1_17_s1", "p.c1_17_s2", "p.c1_17_s3"],
+  "needs": [],
+  "par": 25,
+  "daily": false,
+  "tags": ["swipe"],
+  "scene": {
+    "bg": "paper_night",
+    "w": 1080,
+    "h": 1920,
+    "objects": [
+      {"id": "lamp", "art": "lamp_on", "x": 300, "y": 1100, "z": 1},
+      {"id": "window", "art": "window", "x": 760, "y": 760, "z": 0, "touch": false},
+      {"id": "moon", "art": "moon", "x": 760, "y": 760, "z": 1, "state": "up"},
+      {"id": "hill", "art": "hill", "x": 540, "y": 1700, "z": 3, "touch": false},
+      {"id": "sun", "art": "sun", "x": 760, "y": 1560, "z": 2}
+    ]
+  },
+  "rules": [
+    {"on": "tap", "obj": "lamp", "do": [{"anim": "lamp", "as": "shake"}, {"fail": "bulb_blinks"}]},
+    {"on": "tap", "obj": "moon", "do": [{"anim": "moon", "as": "glow"}]},
+    {"on": "swipe", "obj": "moon", "dir": "down", "if": [{"state": "moon", "is": "up"}], "do": [{"tween": "moon", "to": [760, 1700], "sec": 0.6}, {"state": "moon", "to": "set"}, {"sound": "whoosh"}]},
+    {"on": "swipe", "obj": "moon", "dir": "up", "do": [{"anim": "moon", "as": "bounce"}]},
+    {"on": "swipe", "obj": "sun", "dir": "up", "if": [{"state": "moon", "is": "up"}], "do": [{"tween": "sun", "to": [760, 1000], "sec": 0.4}, {"anim": "lamp", "as": "wiggle"}, {"fail": "two_lights"}]},
+    {"on": "swipe", "obj": "sun", "dir": "up", "if": [{"state": "moon", "is": "set"}], "do": [{"tween": "sun", "to": [760, 760], "sec": 0.6}, {"after": 0.6, "do": [{"swap": "lamp", "art": "lamp_off"}, {"anim": "sun", "as": "glow"}, {"fx": "sparkle", "at": "sun"}, {"sound": "tap"}, {"win": 1}]}]},
+    {"on": "tap", "obj": "sun", "do": [{"anim": "sun", "as": "spin"}]}
+  ],
+  "fail": ["bulb_blinks", "two_lights"],
+  "hints": [
+    {"steps": 1, "glow": ["moon"], "how": "p.c1_17_h1", "what": "p.c1_17_w1"},
+    {"steps": 1, "glow": ["sun"], "how": "p.c1_17_h2", "what": "p.c1_17_w2"}
+  ],
+  "witness": [
+    {"t": 0.8, "ev": "swipe", "obj": "moon", "dir": "down"},
+    {"t": 2.0, "ev": "swipe", "obj": "sun", "dir": "up"}
+  ],
+  "decoys": [
+    {"ev": "tap", "obj": "lamp", "expect": "fail:bulb_blinks"},
+    {"ev": "swipe", "obj": "sun", "dir": "up", "expect": "fail:two_lights"},
+    {"ev": "swipe", "obj": "moon", "dir": "up", "expect": "neutral"},
+    {"ev": "tap", "obj": "moon", "expect": "neutral"}
+  ],
+  "orig": "principle: time passing (set the moon, raise the sun); not derived from any known level"
+}

@@ -1,0 +1,53 @@
+{
+  "id": "c1-19",
+  "schema": 1,
+  "engine": 1,
+  "chapter": 1,
+  "band": 3,
+  "prompt": "p.c1_19",
+  "explain": ["p.c1_19_s1", "p.c1_19_s2", "p.c1_19_s3"],
+  "needs": ["turn"],
+  "par": 30,
+  "daily": false,
+  "tags": ["drag", "turn"],
+  "scene": {
+    "bg": "paper",
+    "w": 1080,
+    "h": 1920,
+    "objects": [
+      {"id": "plant", "art": "flower_wilt", "x": 540, "y": 1450, "z": 1},
+      {"id": "can", "art": "can", "x": 820, "y": 700, "z": 2, "drag": {"back": true}},
+      {"id": "bowl", "art": "bowl", "x": 260, "y": 760, "z": 2, "drag": {"back": true}},
+      {"id": "jug", "art": "jug", "x": 540, "y": 560, "z": 2, "drag": {"back": true}},
+      {"id": "cloud", "art": "cloud", "x": 250, "y": 450, "z": 1},
+      {"id": "ground", "art": "ground", "x": 540, "y": 1820, "touch": false}
+    ],
+    "vars": {"ready": 0}
+  },
+  "rules": [
+    {"on": "tap", "obj": "plant", "do": [{"anim": "plant", "as": "droop"}, {"fail": "plant_droops"}]},
+    {"on": "tap", "obj": "cloud", "do": [{"anim": "cloud", "as": "bounce"}, {"fail": "cloud_dry"}]},
+    {"on": "drop", "a": "can", "b": "plant", "do": [{"tween": "can", "to": [540, 1250], "sec": 0.15}, {"lock": "can"}, {"set": "ready", "to": 1}]},
+    {"on": "turn", "if": [{"var": "ready", "eq": 1}], "do": [{"anim": "can", "as": "spin"}, {"fx": "splash", "at": "plant"}]},
+    {"on": "turn", "min": 2.5, "if": [{"var": "ready", "eq": 1}], "do": [{"swap": "plant", "art": "flower"}, {"anim": "plant", "as": "grow"}, {"sound": "splash"}, {"win": 1}]},
+    {"on": "turn", "if": [{"var": "ready", "eq": 0}], "do": [{"anim": "can", "as": "spin"}, {"fx": "splash", "at": "can"}, {"fail": "watered_floor"}]},
+    {"on": "drop", "a": "jug", "b": "plant", "do": [{"anim": "jug", "as": "wiggle"}, {"fail": "jug_empty"}]},
+    {"on": "drop", "a": "bowl", "b": "plant", "do": [{"anim": "bowl", "as": "wiggle"}, {"fail": "jug_empty"}]}
+  ],
+  "fail": ["plant_droops", "cloud_dry", "watered_floor", "jug_empty"],
+  "hints": [
+    {"steps": 1, "glow": ["can", "plant"], "how": "p.c1_19_h1", "what": "p.c1_19_w1"},
+    {"steps": 1, "glow": ["can"], "how": "p.c1_19_h2", "what": "p.c1_19_w2"}
+  ],
+  "witness": [
+    {"t": 0.8, "ev": "drag", "obj": "can", "to": "plant", "sec": 0.5},
+    {"t": 2.0, "ev": "turn", "sec": 3.0}
+  ],
+  "decoys": [
+    {"ev": "tap", "obj": "plant", "expect": "fail:plant_droops"},
+    {"ev": "turn", "sec": 1, "expect": "fail:watered_floor"},
+    {"ev": "tap", "obj": "cloud", "expect": "fail:cloud_dry"},
+    {"ev": "drag", "obj": "jug", "to": "plant", "expect": "fail:jug_empty"}
+  ],
+  "orig": "principle: device motion as gravity (turn the phone to tip the can); not derived from any known level"
+}
