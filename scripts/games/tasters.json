@@ -221,6 +221,36 @@
           475
         ]
       }
+    },
+    "mahjong": {
+      "slug": "mahjong",
+      "name": "Mahjong Solitaire",
+      "repo": "game12-mahjong",
+      "branch": "wip/x237-web",
+      "theme": "#f4efe6",
+      "title": "Mahjong Solitaire: today's Daily board",
+      "description": "Today's Mahjong Solitaire Daily, in your browser. Match free tiles in pairs and clear the board. A new board every day.",
+      "og_title": "Mahjong Solitaire: play today's Daily board in your browser",
+      "og_description": "Match pairs of free tiles and clear the whole board. A new Daily board every day, harder at the weekend. Free, no sign-up, nothing to install.",
+      "twitter_description": "Match pairs of free tiles and clear the whole board. A new Daily board every day. Free, no sign-up.",
+      "og_alt": "Mahjong Solitaire: four mahjong tiles on a night sky. Play in your browser.",
+      "kicker": "Today's Daily board",
+      "loading": "Stacking the tiles...",
+      "end_title": "Board cleared!",
+      "link": "play today's Daily board in your browser",
+      "og": {
+        "x": 88,
+        "cy": 478,
+        "size": 36,
+        "fill": "#34d3a0",
+        "text": "#0b1030",
+        "cover": [
+          84,
+          448,
+          690,
+          508
+        ]
+      }
     }
   }
 }
