@@ -576,6 +576,106 @@
         "rim": "#fff7dc",
         "shadow": "#0a0f24"
       }
+    },
+    "pegwise": {
+      "slug": "pegwise",
+      "name": "Pegwise",
+      "repo": "game36-pegwise",
+      "branch": "wip/x237-web",
+      "theme": "#f4efe6",
+      "title": "Pegwise: today's Daily Code",
+      "description": "Today's Pegwise Daily Code, in your browser. Guess the hidden row of coloured pegs, read the marks and crack it in six guesses. A new code every day.",
+      "og_title": "Pegwise: crack today's Daily Code in your browser",
+      "og_description": "A brass lock hides a row of coloured pegs. Make a guess, read the mark under every peg and crack the code in six guesses. A new Daily Code every day. Free, no sign-up, nothing to install.",
+      "twitter_description": "A brass lock hides a row of coloured pegs. Read the marks and crack it in six guesses. A new Daily Code every day. Free, no sign-up.",
+      "og_alt": "Pegwise: a brass lock over rows of coloured pegs with ticks, circles and crosses. Play in your browser.",
+      "kicker": "Today's Daily Code",
+      "loading": "Locking the code away...",
+      "end_title": "Code cracked!",
+      "link": "crack today's Daily Code in your browser",
+      "og": {
+        "x": 70,
+        "cy": 560,
+        "fill": "#ffd34e",
+        "text": "#1b2140",
+        "rim": "#fff7dc",
+        "shadow": "#7a2c06"
+      }
+    },
+    "tilewend": {
+      "slug": "tilewend",
+      "name": "Tilewend",
+      "repo": "game38-tilewend",
+      "branch": "wip/x237-web",
+      "theme": "#f4efe6",
+      "title": "Tilewend: today's Daily Tray",
+      "description": "Today's Tilewend Daily Tray, in your browser. Swipe to slide the number tiles into the order the small tray shows. A new tray every day.",
+      "og_title": "Tilewend: solve today's Daily Tray in your browser",
+      "og_description": "The classic sliding number puzzle with a new goal every day. Swipe anywhere, slide the tiles through the gap and match the small tray. Free, no sign-up, nothing to install.",
+      "twitter_description": "The classic sliding number puzzle with a new goal every day. Swipe anywhere and slide the tiles into place. Free, no sign-up.",
+      "og_alt": "Tilewend: a tray of numbered sliding tiles with one gap. Play in your browser.",
+      "kicker": "Today's Daily Tray",
+      "loading": "Shuffling the tiles...",
+      "end_title": "Tray in order!",
+      "link": "solve today's Daily Tray in your browser",
+      "og": {
+        "x": 70,
+        "cy": 410,
+        "fill": "#ffd34e",
+        "text": "#1b2140",
+        "rim": "#fff7dc",
+        "shadow": "#06573f"
+      }
+    },
+    "discwell": {
+      "slug": "discwell",
+      "name": "Discwell",
+      "repo": "game39-discwell",
+      "branch": "wip/x237-web",
+      "theme": "#f4efe6",
+      "title": "Discwell: today's Daily Puzzle",
+      "description": "Today's Discwell Daily Puzzle, in your browser. The game is half played and it is your turn: find the drop that makes four in a row. A new puzzle every day.",
+      "og_title": "Discwell: find four in a row in today's Daily Puzzle",
+      "og_description": "A rack in the middle of a game, and it is your turn. Find the drop that makes four in a row. A new Daily Puzzle every day. Free, no sign-up, nothing to install.",
+      "twitter_description": "A rack in the middle of a game, and it is your turn. Find the drop that makes four in a row. A new Daily Puzzle every day. Free, no sign-up.",
+      "og_alt": "Discwell: purple and green discs in a rack, with four in a row marked. Play in your browser.",
+      "kicker": "Today's Daily Puzzle",
+      "loading": "Setting up the rack...",
+      "end_title": "Four in a row!",
+      "link": "play today's Daily Puzzle in your browser",
+      "og": {
+        "x": 50,
+        "cy": 420,
+        "fill": "#ffd34e",
+        "text": "#1b2140",
+        "rim": "#fff7dc",
+        "shadow": "#2f0b45"
+      }
+    },
+    "tintspill": {
+      "slug": "tintspill",
+      "name": "Tintspill",
+      "repo": "game41-tintspill",
+      "branch": "wip/x237-web",
+      "theme": "#f4efe6",
+      "title": "Tintspill: today's Daily Puzzle",
+      "description": "Today's Tintspill Daily Puzzle, in your browser. Tap a colour, your area turns that colour and grows. Fill the board before the moves run out. A new board every day.",
+      "og_title": "Tintspill: fill today's Daily Puzzle in your browser",
+      "og_description": "Start in the corner, tap a colour and your area turns that colour, joining every touching cell of it. Fill the whole board before the moves run out. A new Daily Puzzle every day. Free, no sign-up, nothing to install.",
+      "twitter_description": "Tap a colour and your area grows into every touching cell of it. Fill the board before the moves run out. A new Daily Puzzle every day. Free, no sign-up.",
+      "og_alt": "Tintspill: a blue blob spreading over a board of coloured cells. Play in your browser.",
+      "kicker": "Today's Daily Puzzle",
+      "loading": "Mixing the colours...",
+      "end_title": "Board filled!",
+      "link": "fill today's Daily Puzzle in your browser",
+      "og": {
+        "x": 150,
+        "cy": 566,
+        "fill": "#ffd34e",
+        "text": "#1b2140",
+        "rim": "#fff7dc",
+        "shadow": "#04332a"
+      }
     }
   }
 }
