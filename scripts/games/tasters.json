@@ -131,6 +131,36 @@
         "rim": "#ffffff",
         "shadow": "#8a3a00"
       }
+    },
+    "killersudoku": {
+      "slug": "killer-sudoku",
+      "name": "Killer Sudoku",
+      "repo": "game10-killer-sudoku",
+      "branch": "wip/x237-web",
+      "theme": "#f4efe6",
+      "title": "Killer Sudoku: today's Daily puzzle",
+      "description": "Today's Killer Sudoku Daily, in your browser. Fill the grid so every cage adds up to its sum. A new puzzle every day.",
+      "og_title": "Killer Sudoku: play today's Daily puzzle in your browser",
+      "og_description": "Place the digits so every row, column and box holds 1 to 9 and every dashed cage adds up to its sum. A new Daily puzzle every day. Free, no sign-up, nothing to install.",
+      "twitter_description": "Place the digits so every dashed cage adds up to its sum. A new Daily puzzle every day. Free, no sign-up.",
+      "og_alt": "Killer Sudoku: a sudoku grid with dashed sum cages. Play in your browser.",
+      "kicker": "Today's Daily puzzle",
+      "loading": "Drawing the cages...",
+      "end_title": "Solved!",
+      "link": "play today's Daily puzzle in your browser",
+      "og": {
+        "x": 136,
+        "cy": 455,
+        "size": 36,
+        "fill": "#ffc94a",
+        "text": "#0f1538",
+        "cover": [
+          130,
+          405,
+          520,
+          475
+        ]
+      }
     }
   }
 }
