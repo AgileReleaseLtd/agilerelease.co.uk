@@ -60,6 +60,54 @@
         fill.style.width = pct + '%';
     }, 200);
 
+    // The game could not start: say so and offer the app, instead of a bar that waits at 90% for ever (owner, 27 Dec).
+    // The small reason line is what a visitor can read out to us; nothing is sent anywhere.
+    var started = false, failCard = null, firstError = '', errorAt = 0, lastCount = -1, lastChange = Date.now(), watch = 0;
+    var ERROR_WAIT = 6000, STALL_WAIT = 40000;   // after a script error / with no new file arriving
+    function fail(reason) {
+        if (started || failCard) return;
+        clearInterval(timer);
+        loading.classList.add('ck-failed');
+        var get = document.querySelector('.ck-strip .ck-get');
+        failCard = document.createElement('div');
+        failCard.className = 'ck-fail'; failCard.setAttribute('role', 'alert');
+        var p = document.createElement('p'); p.className = 'ck-line';
+        p.textContent = "This browser couldn't start the game. It runs in the free app, or try another browser.";
+        failCard.appendChild(p);
+        if (get) {
+            var a = document.createElement('a');
+            a.className = 'ck-get'; a.href = get.href; a.target = '_blank'; a.rel = 'noopener'; a.textContent = 'Get it on Google Play';
+            failCard.appendChild(a);
+        }
+        var b = document.createElement('button');
+        b.type = 'button'; b.className = 'ck-btn'; b.textContent = 'Try again';
+        b.addEventListener('click', function () { location.reload(); });
+        failCard.appendChild(b);
+        var small = document.createElement('p'); small.className = 'ck-small'; small.textContent = 'Reason: ' + reason;
+        failCard.appendChild(small);
+        loading.appendChild(failCard);
+    }
+    function noteError(text) { if (!started && !firstError) { firstError = String(text || 'script error').slice(0, 140); errorAt = Date.now(); } }
+    window.addEventListener('error', function (e) { noteError(e.message); });
+    window.addEventListener('unhandledrejection', function (e) { noteError(e.reason && e.reason.message || e.reason); });
+    function hasWebGL() {
+        try {
+            var gl = document.createElement('canvas').getContext('webgl2') || document.createElement('canvas').getContext('webgl');
+            if (!gl) return false;
+            var lose = gl.getExtension('WEBGL_lose_context'); if (lose) lose.loseContext();
+            return true;
+        } catch (e) { return false; }
+    }
+    function startWatch() {   // a slow connection is not a failure: files still arriving keep the wait going
+        lastChange = Date.now();
+        watch = setInterval(function () {
+            var n = window.performance && performance.getEntriesByType ? performance.getEntriesByType('resource').length : 0;
+            if (n !== lastCount) { lastCount = n; lastChange = Date.now(); }
+            if (firstError && Date.now() - errorAt > ERROR_WAIT) fail(firstError);
+            else if (Date.now() - lastChange > STALL_WAIT) fail('the game did not answer');
+        }, 1000);
+    }
+
     function toast(text) {
         var t = document.createElement('div');
         t.className = 'ck-toast'; t.setAttribute('role', 'status'); t.textContent = text;
@@ -87,7 +135,10 @@
         box: function () { return size; },
         day: function () { return DAY; },
         ready: function () {
+            started = true;
             clearInterval(timer);
+            clearInterval(watch);
+            if (failCard) { failCard.parentNode.removeChild(failCard); failCard = null; loading.classList.remove('ck-failed'); }
             fill.style.width = '100%';
             loading.classList.add('ck-gone');
             var c = document.getElementById('canvas');
@@ -116,7 +167,9 @@
     window.addEventListener('resize', layout);
     layout();
     window.addEventListener('load', function () {
-        if (typeof window.main === 'function') window.main([]);
-        else set('ck-loading-text', 'Sorry, this browser could not start the game.');
+        if (typeof window.main !== 'function') { fail('the game file did not load'); return; }
+        if (!hasWebGL()) { fail('3D graphics (WebGL) are switched off in this browser'); return; }
+        startWatch();
+        try { window.main([]); } catch (e) { noteError(e && e.message || e); }
     });
 })();

@@ -62,3 +62,9 @@ Template: game40-hopverge `web/` (itself from game23's x-186 web test). Per game
 - Test-only switches (nothing on the page sets them; a test script sets them before the page loads):
   `window.__ckTestDay = 'yyyy-mm-dd'` (another day's deal) and `window.__ckTestBot = true` (the game's capture bot
   plays the crossing, so a script can reach the end card).
+
+## When a game cannot start
+
+`kit.js` swaps the loading bar for "This browser couldn't start the game" with the Google Play button, Try again and a small
+"Reason:" line. It shows when WebGL is off, `app.js` did not load, a script error came before `ready()` (after 6 s), or
+nothing new arrived for 40 s. A late `ready()` takes it away again. Test: `game-ideas/port-kit/web-taster/fail-check.mjs`.
