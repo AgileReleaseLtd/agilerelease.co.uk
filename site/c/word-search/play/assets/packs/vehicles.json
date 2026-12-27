@@ -1,0 +1,9 @@
+{
+  "id": "vehicles",
+  "title": "Vehicles",
+  "words": ["CAR", "BUS", "VAN", "TRUCK", "TAXI", "TRAIN", "TRAM", "SUBWAY",
+            "BIKE", "BICYCLE", "SCOOTER", "MOPED", "MOTORBIKE", "SEDAN", "WAGON", "BOAT",
+            "SHIP", "FERRY", "YACHT", "RAFT", "BARGE", "TUGBOAT", "SAILBOAT", "SPEEDBOAT",
+            "PLANE", "JET", "GLIDER", "BLIMP", "AIRSHIP", "BALLOON", "SLED", "SLEIGH",
+            "TROLLEY", "CARRIAGE", "CHARIOT", "CART", "BUGGY", "RICKSHAW", "UNICYCLE", "TRICYCLE"]
+}

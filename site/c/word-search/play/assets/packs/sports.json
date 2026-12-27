@@ -1,0 +1,9 @@
+{
+  "id": "sports",
+  "title": "Sports",
+  "words": ["GOLF", "POLO", "SWIM", "JUDO", "RUGBY", "DARTS", "RELAY", "KARATE",
+            "TENNIS", "SOCCER", "HOCKEY", "BOXING", "SKIING", "ROWING", "DIVING", "SURFING",
+            "SAILING", "ARCHERY", "FENCING", "BOWLING", "CRICKET", "CYCLING", "RUNNING", "BASEBALL",
+            "YOGA", "GOAL", "TEAM", "COACH", "MEDAL", "SCORE", "MATCH", "TRACK",
+            "SKATE", "SPRINT", "HURDLE", "JAVELIN", "DISCUS", "MARATHON", "SOFTBALL", "FOOTBALL"]
+}

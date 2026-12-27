@@ -1,0 +1,9 @@
+{
+  "id": "space",
+  "title": "Space",
+  "words": ["STAR", "MOON", "MARS", "VENUS", "PLUTO", "COMET", "ORBIT", "SOLAR",
+            "LUNAR", "SATURN", "GALAXY", "NEBULA", "COSMOS", "ROCKET", "METEOR", "QUASAR",
+            "PULSAR", "CRATER", "PLANET", "ECLIPSE", "GRAVITY", "STARDUST", "ASTEROID", "SUPERNOVA",
+            "EARTH", "JUPITER", "NEPTUNE", "MERCURY", "ALIEN", "LAUNCH", "SHUTTLE", "CAPSULE",
+            "PROBE", "ROVER", "LANDER", "STATION", "UNIVERSE", "ZENITH", "EQUINOX", "SOLSTICE"]
+}

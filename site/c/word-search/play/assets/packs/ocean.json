@@ -1,0 +1,9 @@
+{
+  "id": "ocean",
+  "title": "Ocean",
+  "words": ["WAVE", "TIDE", "SEA", "SAND", "REEF", "KELP", "SEAWEED", "CRAB",
+            "LOBSTER", "SHRIMP", "SQUID", "OCTOPUS", "JELLYFISH", "STARFISH", "SEAHORSE", "URCHIN",
+            "CLAM", "OYSTER", "MUSSEL", "SCALLOP", "EEL", "STINGRAY", "MANATEE", "ORCA",
+            "NARWHAL", "TUNA", "SALMON", "COD", "MARLIN", "HERRING", "SARDINE", "ANCHOVY",
+            "PLANKTON", "PEARL", "ANCHOR", "BUOY", "SUBMARINE", "SURF", "CURRENT", "ATOLL"]
+}

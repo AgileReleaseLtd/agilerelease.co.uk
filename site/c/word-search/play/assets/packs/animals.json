@@ -1,0 +1,9 @@
+{
+  "id": "animals",
+  "title": "Animals",
+  "words": ["CAT", "DOG", "LION", "TIGER", "ZEBRA", "HORSE", "MOUSE", "SNAKE",
+            "EAGLE", "SHARK", "WHALE", "PANDA", "KOALA", "OTTER", "CAMEL", "MOOSE",
+            "RABBIT", "MONKEY", "FALCON", "TURTLE", "DOLPHIN", "PENGUIN", "LEOPARD", "GIRAFFE",
+            "BEAR", "WOLF", "DEER", "GOAT", "FROG", "SEAL", "PONY", "HIPPO",
+            "LLAMA", "BISON", "HYENA", "LEMUR", "SLOTH", "RHINO", "BADGER", "JAGUAR"]
+}

@@ -1,0 +1,11 @@
+game-font.ttf is DejaVu Sans Bold, from the DejaVu Fonts project
+(https://dejavu-fonts.github.io/). The DejaVu fonts are free: they may be
+redistributed and used (including commercially and embedded in applications)
+under the DejaVu Fonts License, a permissive license derived from the Bitstream
+Vera Fonts license.
+
+Full license text: https://dejavu-fonts.github.io/License.html
+
+To swap the game's typeface, replace game-font.ttf with any .ttf (keep the
+filename) — it is generated into a scalable BitmapFont at runtime by
+core/.../render/GameAssets.kt.

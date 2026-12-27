@@ -1,0 +1,9 @@
+{
+  "id": "jobs",
+  "title": "Jobs",
+  "words": ["COOK", "CHEF", "PILOT", "ACTOR", "JUDGE", "NURSE", "BAKER", "FARMER",
+            "DOCTOR", "LAWYER", "ARTIST", "WRITER", "DANCER", "SAILOR", "TAILOR", "TEACHER",
+            "PLUMBER", "SOLDIER", "DENTIST", "PAINTER", "SURGEON", "MECHANIC", "ENGINEER", "MUSICIAN",
+            "VET", "CLERK", "GUARD", "MAYOR", "AUTHOR", "EDITOR", "BARBER", "BANKER",
+            "WAITER", "JANITOR", "CASHIER", "DRIVER", "FLORIST", "GROCER", "BUTCHER", "CARPENTER"]
+}

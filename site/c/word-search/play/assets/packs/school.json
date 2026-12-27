@@ -1,0 +1,9 @@
+{
+  "id": "school",
+  "title": "School",
+  "words": ["BOOK", "PEN", "PENCIL", "ERASER", "RULER", "PAPER", "DESK", "BOARD",
+            "CHALK", "MARKER", "CRAYON", "GLUE", "SCISSORS", "NOTEBOOK", "BINDER", "FOLDER",
+            "SATCHEL", "LESSON", "GRADE", "EXAM", "QUIZ", "TEST", "STUDENT", "LIBRARY",
+            "RECESS", "LOCKER", "HALLWAY", "SCIENCE", "HISTORY", "READING", "WRITING", "SPELLING",
+            "GRAMMAR", "ALGEBRA", "GEOMETRY", "BIOLOGY", "PHYSICS", "CHEMISTRY", "DRAMA", "REPORT"]
+}

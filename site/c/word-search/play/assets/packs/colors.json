@@ -1,0 +1,9 @@
+{
+  "id": "colors",
+  "title": "Colors",
+  "words": ["RED", "BLUE", "GOLD", "PINK", "CYAN", "TEAL", "LIME", "NAVY",
+            "PLUM", "CORAL", "AMBER", "IVORY", "BEIGE", "OLIVE", "GREEN", "BROWN",
+            "MAROON", "VIOLET", "INDIGO", "ORANGE", "PURPLE", "YELLOW", "SILVER", "CRIMSON",
+            "WHITE", "BLACK", "TAN", "SCARLET", "MAGENTA", "BRONZE", "COPPER", "KHAKI",
+            "MAUVE", "AQUA", "AZURE", "JADE", "EMERALD", "CREAM", "RUST", "CHARCOAL"]
+}

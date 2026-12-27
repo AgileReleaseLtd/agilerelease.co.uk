@@ -1,0 +1,9 @@
+{
+  "id": "travel",
+  "title": "Travel",
+  "words": ["MAP", "TRIP", "TOUR", "HOTEL", "MOTEL", "HOSTEL", "RESORT", "AIRPORT",
+            "FLIGHT", "TICKET", "LUGGAGE", "BAGGAGE", "SUITCASE", "BACKPACK", "GUIDE", "TOURIST",
+            "JOURNEY", "VOYAGE", "CRUISE", "SAFARI", "TENT", "ROUTE", "ROAD", "HIGHWAY",
+            "TUNNEL", "BORDER", "CUSTOMS", "CURRENCY", "SOUVENIR", "POSTCARD", "CAMERA", "PHOTO",
+            "LANDMARK", "MUSEUM", "MONUMENT", "TERMINAL", "RUNWAY", "ARRIVAL", "LAYOVER", "VACATION"]
+}

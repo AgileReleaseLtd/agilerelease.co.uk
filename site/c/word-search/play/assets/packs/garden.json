@@ -1,0 +1,9 @@
+{
+  "id": "garden",
+  "title": "Garden",
+  "words": ["ROSE", "TULIP", "DAISY", "LILY", "ORCHID", "IRIS", "POPPY", "DAFFODIL",
+            "LAVENDER", "LILAC", "JASMINE", "MARIGOLD", "PETUNIA", "IVY", "FERN", "MOSS",
+            "HERB", "BASIL", "MINT", "THYME", "PARSLEY", "SAGE", "ROSEMARY", "SEED",
+            "SOIL", "STEM", "PETAL", "BLOOM", "SPROUT", "SHRUB", "HEDGE", "LAWN",
+            "VINE", "TRELLIS", "FENCE", "SHOVEL", "RAKE", "TROWEL", "HOSE", "SPRINKLER"]
+}
