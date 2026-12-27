@@ -642,7 +642,7 @@
       "kicker": "Today's Daily Climb",
       "loading": "Building the shaft...",
       "end_title": "You climbed out!",
-      "link": "climb today's Daily Climb in your browser",
+      "link": "play today's Daily Climb in your browser",
       "og": {
         "x": 50,
         "cy": 410,
@@ -659,7 +659,7 @@
       "branch": "wip/x237-web",
       "theme": "#f4efe6",
       "title": "Fizzlift: today's Daily Flight",
-      "description": "Today's Fizzlift Daily Flight, in your browser. Hold to climb, let go to sink, and fly Moss the mole out of the cave. A new cave every day.",
+      "description": "Today's Fizzlift Daily Flight, in your browser. Hold to climb, let go to sink, and fly Moss the mole out of the cave. Another cave every day.",
       "og_title": "Fizzlift: fly today's cave in your browser",
       "og_description": "Moss the mole flies with a fizzy backpack. Hold to climb, let go to sink, take the gems and keep off the rock. A new Daily Flight every day. Free, no sign-up, nothing to install.",
       "twitter_description": "Hold to climb, let go to sink, and fly Moss the mole out of the cave. A new Daily Flight every day. Free, no sign-up.",
@@ -667,7 +667,7 @@
       "kicker": "Today's Daily Flight",
       "loading": "Shaking the fizzy pack...",
       "end_title": "Out of the cave!",
-      "link": "fly today's Daily Flight in your browser",
+      "link": "play today's Daily Flight in your browser",
       "og": {
         "x": 50,
         "cy": 415,
