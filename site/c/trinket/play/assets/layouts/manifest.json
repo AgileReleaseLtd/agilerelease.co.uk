@@ -1,0 +1,61 @@
+{
+  "layouts": [
+    {
+      "id": "lantern",
+      "title": "Lantern",
+      "difficulty": 2
+    },
+    {
+      "id": "heart",
+      "title": "Heart",
+      "difficulty": 3
+    },
+    {
+      "id": "crown",
+      "title": "Crown",
+      "difficulty": 2
+    },
+    {
+      "id": "butterfly",
+      "title": "Butterfly",
+      "difficulty": 3
+    },
+    {
+      "id": "castle",
+      "title": "Castle",
+      "difficulty": 3
+    },
+    {
+      "id": "flower",
+      "title": "Flower",
+      "difficulty": 3
+    },
+    {
+      "id": "arch",
+      "title": "Arch",
+      "difficulty": 4
+    },
+    {
+      "id": "ring",
+      "title": "Ring",
+      "difficulty": 3
+    }
+  ],
+  "deep": [
+    {
+      "id": "hive",
+      "title": "Hive",
+      "difficulty": 4
+    },
+    {
+      "id": "tower",
+      "title": "Tower",
+      "difficulty": 4
+    },
+    {
+      "id": "gem",
+      "title": "Gem",
+      "difficulty": 4
+    }
+  ]
+}

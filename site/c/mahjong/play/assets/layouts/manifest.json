@@ -1,0 +1,54 @@
+{
+  "layouts": [
+    {
+      "id": "garden",
+      "title": "Garden",
+      "difficulty": 1
+    },
+    {
+      "id": "turtle",
+      "title": "Turtle",
+      "difficulty": 3
+    },
+    {
+      "id": "pyramid",
+      "title": "Pyramid",
+      "difficulty": 4
+    },
+    {
+      "id": "diamond",
+      "title": "Diamond",
+      "difficulty": 2
+    },
+    {
+      "id": "fortress",
+      "title": "Fortress",
+      "difficulty": 3
+    },
+    {
+      "id": "gate",
+      "title": "Gate",
+      "difficulty": 3
+    },
+    {
+      "id": "butterfly",
+      "title": "Butterfly",
+      "difficulty": 2
+    },
+    {
+      "id": "cat",
+      "title": "Cat",
+      "difficulty": 3
+    },
+    {
+      "id": "heart",
+      "title": "Heart",
+      "difficulty": 4
+    },
+    {
+      "id": "dragon",
+      "title": "Dragon",
+      "difficulty": 5
+    }
+  ]
+}

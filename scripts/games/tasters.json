@@ -231,6 +231,126 @@
         "text": "#0d1430",
         "rim": "#f4f8ff"
       }
+    },
+    "killersudoku": {
+      "slug": "killer-sudoku",
+      "name": "Killer Sudoku",
+      "repo": "game10-killer-sudoku",
+      "branch": "wip/x237-web",
+      "theme": "#f4efe6",
+      "title": "Killer Sudoku: today's Daily puzzle",
+      "description": "Today's Killer Sudoku Daily, in your browser. Fill the grid so every cage adds up to its sum. A new puzzle every day.",
+      "og_title": "Killer Sudoku: play today's Daily puzzle in your browser",
+      "og_description": "Place the digits so every row, column and box holds 1 to 9 and every dashed cage adds up to its sum. A new Daily puzzle every day. Free, no sign-up, nothing to install.",
+      "twitter_description": "Place the digits so every dashed cage adds up to its sum. A new Daily puzzle every day. Free, no sign-up.",
+      "og_alt": "Killer Sudoku: a sudoku grid with dashed sum cages. Play in your browser.",
+      "kicker": "Today's Daily puzzle",
+      "loading": "Drawing the cages...",
+      "end_title": "Solved!",
+      "link": "play today's Daily puzzle in your browser",
+      "og": {
+        "x": 136,
+        "cy": 455,
+        "size": 36,
+        "fill": "#ffc94a",
+        "text": "#0f1538",
+        "cover": [
+          130,
+          405,
+          520,
+          475
+        ]
+      }
+    },
+    "triplematch": {
+      "slug": "trinket",
+      "name": "Trinket",
+      "repo": "game13-trinket",
+      "branch": "wip/x237-web",
+      "theme": "#f4efe6",
+      "title": "Trinket: today's Daily board",
+      "description": "Today's Trinket Daily, in your browser. Tap tiles into the tray and match three of a kind before it fills. A new board every day.",
+      "og_title": "Trinket: play today's Daily board in your browser",
+      "og_description": "Tap free tiles into the tray and match three of a kind to clear them, before the tray fills up. A new Daily board every day. Free, no sign-up, nothing to install.",
+      "twitter_description": "Tap tiles into the tray and match three of a kind before it fills up. A new Daily board every day. Free, no sign-up.",
+      "og_alt": "Trinket: three tiles with a star, a planet and a gem. Play in your browser.",
+      "kicker": "Today's Daily board",
+      "loading": "Laying out the tiles...",
+      "end_title": "Board cleared!",
+      "link": "play today's Daily board in your browser",
+      "og": {
+        "x": 134,
+        "cy": 405,
+        "size": 36,
+        "fill": "#e4d8ff",
+        "text": "#12333d",
+        "cover": [
+          130,
+          372,
+          610,
+          432
+        ]
+      }
+    },
+    "pipeconnect": {
+      "slug": "pipe-connect",
+      "name": "Pipe Connect",
+      "repo": "game15-pipe-connect",
+      "branch": "wip/x237-web",
+      "theme": "#f4efe6",
+      "title": "Pipe Connect: today's Daily puzzle",
+      "description": "Today's Pipe Connect Daily, in your browser. Join each pair of matching dots with a pipe and fill the grid. A new puzzle every day.",
+      "og_title": "Pipe Connect: play today's Daily puzzle in your browser",
+      "og_description": "Draw a pipe between each pair of matching dots, never crossing, and fill every square of the grid. A new Daily puzzle every day. Free, no sign-up, nothing to install.",
+      "twitter_description": "Join each pair of matching dots with a pipe and fill the grid. A new Daily puzzle every day. Free, no sign-up.",
+      "og_alt": "Pipe Connect: coloured pipes joining pairs of dots on a grid. Play in your browser.",
+      "kicker": "Today's Daily puzzle",
+      "loading": "Laying the pipes...",
+      "end_title": "Connected!",
+      "link": "play today's Daily puzzle in your browser",
+      "og": {
+        "x": 136,
+        "cy": 455,
+        "size": 36,
+        "fill": "#33d1c0",
+        "text": "#0d1330",
+        "cover": [
+          130,
+          405,
+          450,
+          475
+        ]
+      }
+    },
+    "mahjong": {
+      "slug": "mahjong",
+      "name": "Mahjong Solitaire",
+      "repo": "game12-mahjong",
+      "branch": "wip/x237-web",
+      "theme": "#f4efe6",
+      "title": "Mahjong Solitaire: today's Daily board",
+      "description": "Today's Mahjong Solitaire Daily, in your browser. Match free tiles in pairs and clear the board. A new board every day.",
+      "og_title": "Mahjong Solitaire: play today's Daily board in your browser",
+      "og_description": "Match pairs of free tiles and clear the whole board. A new Daily board every day, harder at the weekend. Free, no sign-up, nothing to install.",
+      "twitter_description": "Match pairs of free tiles and clear the whole board. A new Daily board every day. Free, no sign-up.",
+      "og_alt": "Mahjong Solitaire: four mahjong tiles on a night sky. Play in your browser.",
+      "kicker": "Today's Daily board",
+      "loading": "Stacking the tiles...",
+      "end_title": "Board cleared!",
+      "link": "play today's Daily board in your browser",
+      "og": {
+        "x": 88,
+        "cy": 478,
+        "size": 36,
+        "fill": "#34d3a0",
+        "text": "#0b1030",
+        "cover": [
+          84,
+          448,
+          690,
+          508
+        ]
+      }
     }
   }
 }
