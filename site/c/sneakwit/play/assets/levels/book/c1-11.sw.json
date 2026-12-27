@@ -1,0 +1,49 @@
+{
+  "id": "c1-11",
+  "schema": 1,
+  "engine": 1,
+  "chapter": 1,
+  "band": 2,
+  "prompt": "p.c1_11",
+  "explain": ["p.c1_11_s1", "p.c1_11_s2"],
+  "needs": [],
+  "par": 25,
+  "daily": false,
+  "tags": ["tap", "count"],
+  "scene": {
+    "bg": "paper",
+    "w": 1080,
+    "h": 1920,
+    "objects": [
+      {"id": "dog", "art": "dog", "x": 420, "y": 1150, "z": 1, "state": "asleep"},
+      {"id": "drum", "art": "drum", "x": 820, "y": 1450, "z": 1},
+      {"id": "bone", "art": "bone", "x": 250, "y": 1560, "z": 2, "drag": {"back": true}},
+      {"id": "rug", "art": "rug", "x": 440, "y": 1270, "touch": false}
+    ],
+    "vars": {"beats": 0}
+  },
+  "rules": [
+    {"on": "tap", "obj": "dog", "do": [{"anim": "dog", "as": "droop"}, {"fx": "zzz", "at": "dog"}, {"fail": "dog_grumbles"}]},
+    {"on": "tap", "obj": "drum", "do": [{"anim": "drum", "as": "bounce"}, {"fx": "notes", "at": "drum"}, {"sound": "tap"}, {"inc": "beats"}, {"after": 1.2, "do": [{"dec": "beats"}]}]},
+    {"on": "doubletap", "obj": "drum", "do": [{"anim": "drum", "as": "bounce"}, {"fx": "notes", "at": "drum"}, {"sound": "tap"}, {"inc": "beats", "by": 2}, {"after": 1.2, "do": [{"dec": "beats", "by": 2}]}]},
+    {"on": "var", "if": [{"var": "beats", "gte": 4}], "do": [{"anim": "drum", "as": "shake"}, {"swap": "dog", "art": "dog_awake"}, {"state": "dog", "to": "awake"}, {"anim": "dog", "as": "wake"}, {"fx": "bark", "at": "dog"}, {"sound": "bark"}, {"win": 1}]},
+    {"on": "drop", "a": "bone", "b": "dog", "do": [{"snap": "bone->dog"}, {"fx": "zzz", "at": "dog"}, {"fail": "dog_snores"}]}
+  ],
+  "fail": ["dog_grumbles", "dog_snores"],
+  "hints": [
+    {"steps": 4, "glow": ["drum"], "how": "p.c1_11_h1", "what": "p.c1_11_w1"}
+  ],
+  "witness": [
+    {"t": 0.8, "ev": "tap", "obj": "drum"},
+    {"t": 0.95, "ev": "tap", "obj": "drum"},
+    {"t": 1.1, "ev": "tap", "obj": "drum"},
+    {"t": 1.25, "ev": "tap", "obj": "drum"}
+  ],
+  "decoys": [
+    {"ev": "tap", "obj": "dog", "expect": "fail:dog_grumbles"},
+    {"ev": "drag", "obj": "bone", "to": "dog", "expect": "fail:dog_snores"},
+    {"ev": "tap", "obj": "drum", "expect": "neutral"},
+    {"ev": "doubletap", "obj": "drum", "expect": "neutral"}
+  ],
+  "orig": "principle: rhythm (a drum roll is louder than a beat); not derived from any known level"
+}

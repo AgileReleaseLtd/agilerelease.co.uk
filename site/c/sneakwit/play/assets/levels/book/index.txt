@@ -1,0 +1,21 @@
+# The bundled book in play order (M1: 20 sample levels). Ids never change once shipped.
+c1-01
+c1-02
+c1-03
+c1-04
+c1-05
+c1-06
+c1-07
+c1-08
+c1-09
+c1-10
+c1-11
+c1-12
+c1-13
+c1-14
+c1-15
+c1-16
+c1-17
+c1-18
+c1-19
+c1-20

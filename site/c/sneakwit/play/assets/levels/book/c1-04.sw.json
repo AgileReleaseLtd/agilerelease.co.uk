@@ -1,0 +1,49 @@
+{
+  "id": "c1-04",
+  "schema": 1,
+  "engine": 1,
+  "chapter": 1,
+  "band": 1,
+  "prompt": "p.c1_04",
+  "explain": ["p.c1_04_s1", "p.c1_04_s2", "p.c1_04_s3"],
+  "needs": [],
+  "par": 25,
+  "daily": false,
+  "tags": ["swipe", "drag"],
+  "scene": {
+    "bg": "paper",
+    "w": 1080,
+    "h": 1920,
+    "objects": [
+      {"id": "box", "art": "box_down", "x": 540, "y": 1100, "z": 1, "state": "down"},
+      {"id": "gift", "art": "gift", "x": 540, "y": 980, "z": 2, "visible": false},
+      {"id": "key", "art": "key", "x": 250, "y": 1500, "z": 2, "drag": {"back": true}},
+      {"id": "ball", "art": "ball", "x": 840, "y": 1520, "z": 2, "drag": {"back": true}},
+      {"id": "rug", "art": "rug", "x": 540, "y": 1250, "touch": false}
+    ]
+  },
+  "rules": [
+    {"on": "tap", "obj": "box", "if": [{"state": "box", "is": "down"}], "do": [{"anim": "box", "as": "shake"}, {"sound": "bonk"}, {"fail": "box_bottom"}]},
+    {"on": "drop", "a": "key", "b": "box", "if": [{"state": "box", "is": "down"}], "do": [{"anim": "box", "as": "shake"}, {"sound": "bonk"}, {"fail": "no_keyhole"}]},
+    {"on": "swipe", "obj": "box", "dir": "up", "if": [{"state": "box", "is": "down"}], "do": [{"swap": "box", "art": "box_up"}, {"state": "box", "to": "up"}, {"anim": "box", "as": "spin"}, {"sound": "whoosh"}]},
+    {"on": "swipe", "obj": "box", "dir": "down", "do": [{"anim": "box", "as": "bounce"}]},
+    {"on": "tap", "obj": "box", "if": [{"state": "box", "is": "up"}], "do": [{"anim": "box", "as": "wiggle"}, {"sound": "tap"}]},
+    {"on": "drop", "a": "key", "b": "box", "if": [{"state": "box", "is": "up"}], "do": [{"hide": "key"}, {"swap": "box", "art": "box_open"}, {"show": "gift"}, {"anim": "gift", "as": "pop"}, {"sound": "ding"}, {"win": 1}]},
+    {"on": "drop", "a": "ball", "b": "box", "do": [{"anim": "ball", "as": "bounce"}, {"sound": "bonk"}]}
+  ],
+  "fail": ["box_bottom", "no_keyhole"],
+  "hints": [
+    {"steps": 1, "glow": ["box"], "how": "p.c1_04_h1", "what": "p.c1_04_w1"},
+    {"steps": 1, "glow": ["key", "box"], "how": "p.c1_04_h2", "what": "p.c1_04_w2"}
+  ],
+  "witness": [
+    {"t": 0.8, "ev": "swipe", "obj": "box", "dir": "up"},
+    {"t": 1.8, "ev": "drag", "obj": "key", "to": "box", "sec": 0.5}
+  ],
+  "decoys": [
+    {"ev": "tap", "obj": "box", "expect": "fail:box_bottom"},
+    {"ev": "drag", "obj": "key", "to": "box", "expect": "fail:no_keyhole"},
+    {"ev": "swipe", "obj": "box", "dir": "down", "expect": "neutral"}
+  ],
+  "orig": "principle: reversal (the lock is underneath); not derived from any known level"
+}

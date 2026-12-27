@@ -676,6 +676,106 @@
         "rim": "#fff7dc",
         "shadow": "#04332a"
       }
+    },
+    "sneakwit": {
+      "slug": "sneakwit",
+      "name": "Sneakwit",
+      "repo": "game31-sneakwit",
+      "branch": "wip/x237-web",
+      "theme": "#f4efe6",
+      "title": "Sneakwit: try the first tricks",
+      "description": "Try the first Sneakwit tricks in your browser. The obvious answer is usually wrong: find the trick in each little scene.",
+      "og_title": "Sneakwit: try the first tricks in your browser",
+      "og_description": "Each little scene hides a trick, and the obvious move never works. Can you wake the cat? Free, no sign-up, nothing to install.",
+      "twitter_description": "Each little scene hides a trick, and the obvious move never works. Can you wake the cat? Free, no sign-up.",
+      "og_alt": "Sneakwit: a sleeping cat, a lamp and an alarm clock. Play in your browser.",
+      "kicker": "The first few tricks",
+      "loading": "Hiding the tricks...",
+      "end_title": "You found the tricks!",
+      "link": "try the first tricks in your browser",
+      "og": {
+        "x": 50,
+        "cy": 110,
+        "fill": "#27315f",
+        "text": "#ffd34e",
+        "rim": "#ffffff",
+        "shadow": "#7a2c08"
+      }
+    },
+    "tracewell": {
+      "slug": "tracewell",
+      "name": "Tracewell",
+      "repo": "game32-tracewell",
+      "branch": "wip/x237-web",
+      "theme": "#f4efe6",
+      "title": "Tracewell: today's Daily Puzzle",
+      "description": "Today's Tracewell Daily Puzzle, in your browser. Trace every line of the picture exactly once. A new picture every day.",
+      "og_title": "Tracewell: trace today's Daily Puzzle in your browser",
+      "og_description": "Trace every line of the picture exactly once and watch it fill with colour. A new Daily Puzzle every day. Free, no sign-up, nothing to install.",
+      "twitter_description": "Trace every line of the picture exactly once and watch it fill with colour. A new Daily Puzzle every day. Free, no sign-up.",
+      "og_alt": "Tracewell: line pictures that fill with colour as you trace them. Play in your browser.",
+      "kicker": "Today's Daily Puzzle",
+      "loading": "Sharpening the pencil...",
+      "end_title": "Picture traced!",
+      "link": "trace today's Daily Puzzle in your browser",
+      "og": {
+        "x": 20,
+        "cy": 580,
+        "fill": "#27315f",
+        "text": "#ffd34e",
+        "rim": "#ffffff",
+        "shadow": "#8a8576"
+      }
+    },
+    "rollgloss": {
+      "slug": "rollgloss",
+      "name": "Rollgloss",
+      "repo": "game33-rollgloss",
+      "branch": "wip/x237-web",
+      "theme": "#f4efe6",
+      "title": "Rollgloss: today's Daily Puzzle",
+      "description": "Today's Rollgloss Daily Puzzle, in your browser. Swipe to roll the drop and glaze every tile before you run out of moves. A new one every day.",
+      "og_title": "Rollgloss: glaze today's Daily Puzzle in your browser",
+      "og_description": "Swipe to roll the glaze drop until it hits a wall, and colour every tile in time. A new Daily Puzzle every day. Free, no sign-up, nothing to install.",
+      "twitter_description": "Swipe to roll the glaze drop until it hits a wall, and colour every tile. A new Daily Puzzle every day. Free, no sign-up.",
+      "og_alt": "Rollgloss: a kiln with a glazed mosaic and a tile board. Play in your browser.",
+      "kicker": "Today's Daily Puzzle",
+      "loading": "Warming the kiln...",
+      "end_title": "All tiles glazed!",
+      "link": "glaze today's Daily Puzzle in your browser",
+      "og": {
+        "x": 40,
+        "cy": 578,
+        "fill": "#27315f",
+        "text": "#ffd34e",
+        "rim": "#ffffff",
+        "shadow": "#123a5c"
+      }
+    },
+    "nudgewood": {
+      "slug": "nudgewood",
+      "name": "Nudgewood",
+      "repo": "game35-nudgewood",
+      "branch": "wip/x237-web",
+      "theme": "#f4efe6",
+      "title": "Nudgewood: try the first trays",
+      "description": "Try the first Nudgewood trays in your browser. Slide the crates out of the way and get the gold one out through the gap.",
+      "og_title": "Nudgewood: try the first trays in your browser",
+      "og_description": "Slide the wooden crates out of the way until the gold one can leave through the gap. Free, no sign-up, nothing to install.",
+      "twitter_description": "Slide the wooden crates out of the way until the gold one can leave through the gap. Free, no sign-up.",
+      "og_alt": "Nudgewood: a wooden tray with crates, logs and one gold crate. Play in your browser.",
+      "kicker": "The first few trays",
+      "loading": "Stacking the crates...",
+      "end_title": "Gold crate out!",
+      "link": "try the first trays in your browser",
+      "og": {
+        "x": 60,
+        "cy": 56,
+        "fill": "#27315f",
+        "text": "#ffd34e",
+        "rim": "#ffffff",
+        "shadow": "#6b4a00"
+      }
     }
   }
 }

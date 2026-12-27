@@ -1,0 +1,44 @@
+{
+  "id": "c1-03",
+  "schema": 1,
+  "engine": 1,
+  "chapter": 1,
+  "band": 1,
+  "prompt": "p.c1_03",
+  "explain": ["p.c1_03_s1", "p.c1_03_s2"],
+  "needs": [],
+  "par": 20,
+  "daily": false,
+  "tags": ["longpress"],
+  "scene": {
+    "bg": "paper",
+    "w": 1080,
+    "h": 1920,
+    "objects": [
+      {"id": "nest", "art": "nest", "x": 540, "y": 1200, "z": 0, "touch": false},
+      {"id": "egg", "art": "egg", "x": 540, "y": 1120, "z": 1},
+      {"id": "hen", "art": "hen", "x": 260, "y": 700, "z": 2, "drag": {"back": true}},
+      {"id": "sun", "art": "sun", "x": 850, "y": 480, "touch": false},
+      {"id": "chick", "art": "chick", "x": 540, "y": 1120, "z": 1, "visible": false}
+    ]
+  },
+  "rules": [
+    {"on": "tap", "obj": "egg", "do": [{"anim": "egg", "as": "wiggle"}, {"sound": "bonk"}, {"fail": "egg_wobbles"}]},
+    {"on": "drop", "a": "hen", "b": "egg", "do": [{"tween": "hen", "to": "egg", "sec": 0.2}, {"fx": "zzz", "at": "hen"}, {"fail": "hen_naps"}]},
+    {"on": "longpress", "obj": "egg", "min": 0.7, "do": [{"anim": "egg", "as": "glow"}]},
+    {"on": "longpress", "obj": "egg", "min": 3, "do": [{"hide": "egg"}, {"show": "chick"}, {"anim": "chick", "as": "pop"}, {"sound": "chirp"}, {"win": 1}]}
+  ],
+  "fail": ["egg_wobbles", "hen_naps"],
+  "hints": [
+    {"steps": 1, "glow": ["egg"], "how": "p.c1_03_h1", "what": "p.c1_03_w1"}
+  ],
+  "witness": [
+    {"t": 0.8, "ev": "longpress", "obj": "egg", "sec": 3.3}
+  ],
+  "decoys": [
+    {"ev": "tap", "obj": "egg", "expect": "fail:egg_wobbles"},
+    {"ev": "drag", "obj": "hen", "to": "egg", "expect": "fail:hen_naps"},
+    {"ev": "longpress", "obj": "egg", "sec": 1.2, "expect": "neutral"}
+  ],
+  "orig": "principle: patience and warmth (hold, do not poke); not derived from any known level"
+}

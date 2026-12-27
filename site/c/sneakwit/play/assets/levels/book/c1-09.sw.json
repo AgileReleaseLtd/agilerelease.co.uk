@@ -1,0 +1,50 @@
+{
+  "id": "c1-09",
+  "schema": 1,
+  "engine": 1,
+  "chapter": 1,
+  "band": 2,
+  "prompt": "p.c1_09",
+  "explain": ["p.c1_09_s1", "p.c1_09_s2", "p.c1_09_s3", "p.c1_09_s4"],
+  "needs": [],
+  "par": 25,
+  "daily": false,
+  "tags": ["drag", "chrome"],
+  "scene": {
+    "bg": "paper_sky",
+    "w": 1080,
+    "h": 1920,
+    "objects": [
+      {"id": "bird", "art": "bird", "x": 540, "y": 1100, "z": 2, "drag": {"area": "frame", "back": true}},
+      {"id": "bush", "art": "bush", "x": 230, "y": 1550, "z": 1},
+      {"id": "tree", "art": "tree", "x": 820, "y": 980, "z": 0},
+      {"id": "ground", "art": "ground", "x": 540, "y": 1820, "touch": false}
+    ],
+    "vars": {"open": 0},
+    "chromeLooks": {"#level": {"var": "open", "look": "broken"}}
+  },
+  "rules": [
+    {"on": "drop", "a": "bird", "b": "bush", "do": [{"tween": "bird", "to": "bush", "sec": 0.2}, {"anim": "bird", "as": "wiggle"}, {"fail": "tail_sticks_out"}]},
+    {"on": "drop", "a": "bird", "b": "tree", "do": [{"tween": "bird", "to": "tree", "sec": 0.2}, {"anim": "bird", "as": "bounce"}, {"fail": "still_seen"}]},
+    {"on": "chrome", "id": "#level", "if": [{"var": "open", "eq": 0}], "do": [{"set": "open", "to": 1}, {"fx": "shards", "at": "#level"}, {"sound": "crack"}]},
+    {"on": "drop", "a": "bird", "b": "#level", "if": [{"var": "open", "eq": 0}], "do": [{"anim": "bird", "as": "bounce"}, {"sound": "bonk"}, {"fail": "bumped_the_number"}]},
+    {"on": "drop", "a": "bird", "b": "#level", "if": [{"var": "open", "eq": 1}], "do": [{"tween": "bird", "to": "#level", "sec": 0.25, "scale": 0.4}, {"sound": "whoosh"}, {"after": 0.25, "do": [{"hide": "bird"}, {"fx": "puff", "at": "#level"}, {"win": 1}]}]},
+    {"on": "tap", "obj": "bird", "do": [{"anim": "bird", "as": "bounce"}, {"sound": "chirp"}]}
+  ],
+  "fail": ["tail_sticks_out", "still_seen", "bumped_the_number"],
+  "hints": [
+    {"steps": 1, "glow": ["#level"], "how": "p.c1_09_h1", "what": "p.c1_09_w1"},
+    {"steps": 1, "glow": ["bird", "#level"], "how": "p.c1_09_h2", "what": "p.c1_09_w2"}
+  ],
+  "witness": [
+    {"t": 0.8, "ev": "chrome", "id": "#level"},
+    {"t": 1.8, "ev": "drag", "obj": "bird", "to": "#level", "sec": 0.6}
+  ],
+  "decoys": [
+    {"ev": "drag", "obj": "bird", "to": "bush", "expect": "fail:tail_sticks_out"},
+    {"ev": "drag", "obj": "bird", "to": "tree", "expect": "fail:still_seen"},
+    {"ev": "drag", "obj": "bird", "to": "#level", "expect": "fail:bumped_the_number"},
+    {"ev": "tap", "obj": "bird", "expect": "neutral"}
+  ],
+  "orig": "principle: UI as object (the level number is a hiding place); not derived from any known level"
+}

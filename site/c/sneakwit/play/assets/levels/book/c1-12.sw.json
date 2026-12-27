@@ -1,0 +1,60 @@
+{
+  "id": "c1-12",
+  "schema": 1,
+  "engine": 1,
+  "chapter": 1,
+  "band": 3,
+  "prompt": "p.c1_12",
+  "explain": ["p.c1_12_s1", "p.c1_12_s2"],
+  "needs": [],
+  "par": 30,
+  "daily": false,
+  "tags": ["drag", "drop", "count"],
+  "scene": {
+    "bg": "paper",
+    "w": 1080,
+    "h": 1920,
+    "objects": [
+      {"id": "sun", "art": "sun", "x": 820, "y": 470, "z": 2, "drag": {"back": true}},
+      {"id": "cake", "art": "cake", "x": 540, "y": 1380, "z": 0, "size": [440, 200]},
+      {"id": "c1", "art": "candle_out", "x": 400, "y": 1200, "z": 1, "state": "out", "tags": ["candle"]},
+      {"id": "c2", "art": "candle_out", "x": 540, "y": 1200, "z": 1, "state": "out", "tags": ["candle"]},
+      {"id": "c3", "art": "candle_out", "x": 680, "y": 1200, "z": 1, "state": "out", "tags": ["candle"]},
+      {"id": "lamp", "art": "lamp_off", "x": 180, "y": 900, "z": 1}
+    ]
+  },
+  "rules": [
+    {"on": "var", "if": [{"count": "candle", "state": "lit", "gte": 3}], "do": [{"fx": "stars", "at": "cake"}, {"anim": "cake", "as": "bounce"}, {"sound": "chirp"}]},
+    {"on": "tap", "obj": "c1", "do": [{"anim": "c1", "as": "wiggle"}, {"fail": "wax_drips"}]},
+    {"on": "tap", "obj": "c2", "do": [{"anim": "c2", "as": "wiggle"}, {"fail": "wax_drips"}]},
+    {"on": "tap", "obj": "c3", "do": [{"anim": "c3", "as": "wiggle"}, {"fail": "wax_drips"}]},
+    {"on": "drop", "a": "sun", "b": "c1", "if": [{"state": "c1", "is": "out"}], "do": [{"swap": "c1", "art": "candle_lit"}, {"state": "c1", "to": "lit"}, {"fx": "sparkle", "at": "c1"}, {"sound": "ding"}, {"tween": "sun", "to": [820, 470], "sec": 0.5}]},
+    {"on": "drop", "a": "sun", "b": "c2", "if": [{"state": "c2", "is": "out"}], "do": [{"swap": "c2", "art": "candle_lit"}, {"state": "c2", "to": "lit"}, {"fx": "sparkle", "at": "c2"}, {"sound": "ding"}, {"tween": "sun", "to": [820, 470], "sec": 0.5}]},
+    {"on": "drop", "a": "sun", "b": "c3", "if": [{"state": "c3", "is": "out"}], "do": [{"swap": "c3", "art": "candle_lit"}, {"state": "c3", "to": "lit"}, {"fx": "sparkle", "at": "c3"}, {"sound": "ding"}, {"tween": "sun", "to": [820, 470], "sec": 0.5}]},
+    {"on": "drop", "a": "sun", "b": "c1", "if": [{"state": "c1", "is": "lit"}], "do": [{"anim": "c1", "as": "shrink"}, {"fx": "smoke", "at": "c1"}, {"fail": "candle_melts"}]},
+    {"on": "drop", "a": "sun", "b": "c2", "if": [{"state": "c2", "is": "lit"}], "do": [{"anim": "c2", "as": "shrink"}, {"fx": "smoke", "at": "c2"}, {"fail": "candle_melts"}]},
+    {"on": "drop", "a": "sun", "b": "c3", "if": [{"state": "c3", "is": "lit"}], "do": [{"anim": "c3", "as": "shrink"}, {"fx": "smoke", "at": "c3"}, {"fail": "candle_melts"}]},
+    {"on": "drop", "a": "sun", "b": "cake", "do": [{"fx": "smoke", "at": "cake"}, {"fail": "cake_toasted"}]},
+    {"on": "drop", "a": "sun", "b": "lamp", "do": [{"anim": "lamp", "as": "wiggle"}, {"fail": "no_bulb"}]},
+    {"on": "tap", "obj": "lamp", "do": [{"anim": "lamp", "as": "wiggle"}, {"fail": "no_bulb"}]},
+    {"on": "tap", "obj": "sun", "do": [{"anim": "sun", "as": "spin"}]}
+  ],
+  "win": [{"count": "candle", "state": "lit", "gte": 3}],
+  "fail": ["wax_drips", "no_bulb", "cake_toasted", "candle_melts"],
+  "hints": [
+    {"steps": 3, "glow": ["sun", "c1", "c2", "c3"], "how": "p.c1_12_h1", "what": "p.c1_12_w1"}
+  ],
+  "witness": [
+    {"t": 0.8, "ev": "drag", "obj": "sun", "to": "c1", "sec": 0.5},
+    {"t": 2.4, "ev": "drag", "obj": "sun", "to": "c2", "sec": 0.5},
+    {"t": 4.0, "ev": "drag", "obj": "sun", "to": "c3", "sec": 0.5}
+  ],
+  "decoys": [
+    {"ev": "tap", "obj": "c1", "expect": "fail:wax_drips"},
+    {"ev": "tap", "obj": "lamp", "expect": "fail:no_bulb"},
+    {"ev": "drag", "obj": "sun", "to": "cake", "expect": "fail:cake_toasted"},
+    {"ev": "drag", "obj": "sun", "to": "c1", "expect": "neutral"},
+    {"seq": [{"t": 0.2, "ev": "drag", "obj": "sun", "to": "c1", "sec": 0.5}, {"t": 1.8, "ev": "drag", "obj": "sun", "to": "c1", "sec": 0.5}], "expect": "fail:candle_melts"}
+  ],
+  "orig": "principle: one thing is another (the sun is a flame); not derived from any known level"
+}

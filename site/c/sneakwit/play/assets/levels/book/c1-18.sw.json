@@ -1,0 +1,49 @@
+{
+  "id": "c1-18",
+  "schema": 1,
+  "engine": 1,
+  "chapter": 1,
+  "band": 3,
+  "prompt": "p.c1_18",
+  "explain": ["p.c1_18_s1", "p.c1_18_s2", "p.c1_18_s3"],
+  "needs": [],
+  "par": 25,
+  "daily": false,
+  "tags": ["drag", "drop"],
+  "scene": {
+    "bg": "paper",
+    "w": 1080,
+    "h": 1920,
+    "objects": [
+      {"id": "shelf", "art": "shelf", "x": 760, "y": 560, "touch": false},
+      {"id": "ball", "art": "ball", "x": 760, "y": 470, "z": 1},
+      {"id": "dog", "art": "dog", "x": 300, "y": 1400, "z": 1, "drag": {"back": true}, "state": "idle"},
+      {"id": "bone", "art": "bone", "x": 820, "y": 1580, "z": 2, "drag": {"back": true}}
+    ]
+  },
+  "rules": [
+    {"on": "tap", "obj": "ball", "do": [{"anim": "ball", "as": "bounce"}, {"fail": "out_of_reach"}]},
+    {"on": "drop", "a": "bone", "b": "ball", "do": [{"anim": "ball", "as": "wiggle"}, {"fail": "bone_bounces"}]},
+    {"on": "drop", "a": "dog", "b": "ball", "if": [{"state": "dog", "is": "idle"}], "do": [{"tween": "ball", "to": [300, 1290], "sec": 0.5}, {"tween": "dog", "to": [300, 1400], "sec": 0.5}, {"state": "dog", "to": "has_ball"}, {"anim": "dog", "as": "bounce"}, {"sound": "chirp"}]},
+    {"on": "drop", "a": "bone", "b": "dog", "if": [{"state": "dog", "is": "idle"}], "do": [{"snap": "bone->dog"}, {"anim": "dog", "as": "munch"}, {"fx": "zzz", "at": "dog"}, {"fail": "dog_naps"}]},
+    {"on": "drop", "a": "bone", "b": "dog", "if": [{"state": "dog", "is": "has_ball"}], "do": [{"snap": "bone->dog"}, {"hide": "bone"}, {"tween": "ball", "to": [540, 1650], "sec": 0.4}, {"anim": "dog", "as": "bounce"}, {"fx": "love", "at": "dog"}, {"sound": "ding"}, {"after": 0.4, "do": [{"win": 1}]}]},
+    {"on": "tap", "obj": "dog", "if": [{"state": "dog", "is": "has_ball"}], "do": [{"anim": "dog", "as": "shake"}, {"sound": "bonk"}]},
+    {"on": "tap", "obj": "dog", "if": [{"state": "dog", "is": "idle"}], "do": [{"anim": "dog", "as": "bounce"}]}
+  ],
+  "fail": ["out_of_reach", "bone_bounces", "dog_naps"],
+  "hints": [
+    {"steps": 1, "glow": ["dog", "ball"], "how": "p.c1_18_h1", "what": "p.c1_18_w1"},
+    {"steps": 1, "glow": ["bone", "dog"], "how": "p.c1_18_h2", "what": "p.c1_18_w2"}
+  ],
+  "witness": [
+    {"t": 0.8, "ev": "drag", "obj": "dog", "to": "ball", "sec": 0.6},
+    {"t": 2.4, "ev": "drag", "obj": "bone", "to": "dog", "sec": 0.6}
+  ],
+  "decoys": [
+    {"ev": "tap", "obj": "ball", "expect": "fail:out_of_reach"},
+    {"ev": "drag", "obj": "bone", "to": "ball", "expect": "fail:bone_bounces"},
+    {"ev": "drag", "obj": "bone", "to": "dog", "expect": "fail:dog_naps"},
+    {"ev": "tap", "obj": "dog", "expect": "neutral"}
+  ],
+  "orig": "principle: a helper (someone else can jump, and trades); not derived from any known level"
+}

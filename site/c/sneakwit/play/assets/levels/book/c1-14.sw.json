@@ -1,0 +1,54 @@
+{
+  "id": "c1-14",
+  "schema": 1,
+  "engine": 1,
+  "chapter": 1,
+  "band": 3,
+  "prompt": "p.c1_14",
+  "explain": ["p.c1_14_s1", "p.c1_14_s2", "p.c1_14_s3"],
+  "needs": [],
+  "par": 25,
+  "daily": false,
+  "tags": ["drag", "drop", "count"],
+  "scene": {
+    "bg": "paper",
+    "w": 1080,
+    "h": 1920,
+    "objects": [
+      {"id": "table", "art": "shelf", "x": 540, "y": 1260, "touch": false, "size": [600, 40]},
+      {"id": "clock", "art": "clock", "state": "ring", "x": 540, "y": 1150, "z": 1},
+      {"id": "pillow", "art": "pillow", "x": 250, "y": 1550, "z": 2, "drag": {"back": true}},
+      {"id": "cushion", "art": "cushion", "x": 540, "y": 1650, "z": 2, "drag": {"back": true}},
+      {"id": "ball", "art": "ball", "x": 840, "y": 1560, "z": 2, "drag": {"back": true}}
+    ],
+    "vars": {"muffle": 0, "pOn": 0, "cOn": 0}
+  },
+  "rules": [
+    {"on": "start", "do": [{"anim": "clock", "as": "ring"}]},
+    {"on": "tap", "obj": "clock", "do": [{"anim": "clock", "as": "shake"}, {"sound": "ring"}, {"fail": "rings_louder"}]},
+    {"on": "longpress", "obj": "clock", "do": [{"anim": "clock", "as": "shake"}, {"sound": "ring"}, {"fail": "rings_louder"}]},
+    {"on": "drop", "a": "ball", "b": "clock", "do": [{"anim": "clock", "as": "spin"}, {"sound": "bonk"}, {"fail": "clock_bounces"}]},
+    {"on": "drop", "a": "pillow", "b": "clock", "if": [{"var": "muffle", "eq": 0}], "do": [{"tween": "pillow", "to": "clock", "sec": 0.15}, {"lock": "pillow"}, {"set": "pOn", "to": 1}, {"inc": "muffle"}, {"state": "clock", "to": "ring_soft"}, {"anim": "clock", "as": "shrink"}]},
+    {"on": "drop", "a": "cushion", "b": "clock", "if": [{"var": "muffle", "eq": 0}], "do": [{"tween": "cushion", "to": [540, 1650], "sec": 0.35}, {"anim": "cushion", "as": "wiggle"}, {"anim": "clock", "as": "shake"}, {"sound": "ring"}]},
+    {"on": "drop", "a": "cushion", "b": "clock", "if": [{"var": "muffle", "eq": 1}], "do": [{"tween": "cushion", "to": "pillow", "stack": true, "sec": 0.15}, {"lock": "cushion"}, {"set": "cOn", "to": 1}, {"inc": "muffle"}]},
+    {"on": "drop", "a": "cushion", "b": "pillow", "if": [{"var": "muffle", "eq": 1}], "do": [{"tween": "cushion", "to": "pillow", "stack": true, "sec": 0.15}, {"lock": "cushion"}, {"set": "cOn", "to": 1}, {"inc": "muffle"}]},
+    {"on": "tap", "obj": "pillow", "if": [{"var": "pOn", "eq": 1}], "do": [{"anim": "clock", "as": "shake"}, {"sound": "ring"}, {"fail": "rings_louder"}]},
+    {"on": "drop", "a": "ball", "b": "pillow", "if": [{"var": "pOn", "eq": 1}], "do": [{"anim": "clock", "as": "spin"}, {"sound": "bonk"}, {"fail": "clock_bounces"}]},
+    {"on": "var", "if": [{"var": "muffle", "gte": 2}], "do": [{"state": "clock", "to": "quiet"}, {"after": 0.3, "do": [{"fx": "zzz", "at": "clock"}, {"sound": "chirp"}, {"win": 1}]}]}
+  ],
+  "fail": ["rings_louder", "clock_bounces"],
+  "hints": [
+    {"steps": 1, "glow": ["pillow", "clock"], "how": "p.c1_14_h1", "what": "p.c1_14_w1"},
+    {"steps": 1, "glow": ["cushion", "clock"], "how": "p.c1_14_h2", "what": "p.c1_14_w2"}
+  ],
+  "witness": [
+    {"t": 0.8, "ev": "drag", "obj": "pillow", "to": "clock", "sec": 0.5},
+    {"t": 2.0, "ev": "drag", "obj": "cushion", "to": "clock", "sec": 0.5}
+  ],
+  "decoys": [
+    {"ev": "tap", "obj": "clock", "expect": "fail:rings_louder"},
+    {"ev": "drag", "obj": "ball", "to": "clock", "expect": "fail:clock_bounces"},
+    {"ev": "drag", "obj": "pillow", "to": "clock", "expect": "neutral"}
+  ],
+  "orig": "principle: containment (cover the noise until it stops); not derived from any known level"
+}

@@ -1,0 +1,43 @@
+{
+  "id": "c1-07",
+  "schema": 1,
+  "engine": 1,
+  "chapter": 1,
+  "band": 2,
+  "prompt": "p.c1_07",
+  "explain": ["p.c1_07_s1", "p.c1_07_s2"],
+  "needs": [],
+  "par": 20,
+  "daily": false,
+  "tags": ["wait"],
+  "scene": {
+    "bg": "paper_night",
+    "w": 1080,
+    "h": 1920,
+    "objects": [
+      {"id": "branch", "art": "branch", "x": 540, "y": 1000, "touch": false},
+      {"id": "owl", "art": "owl_awake", "x": 540, "y": 880, "z": 1},
+      {"id": "moon", "art": "moon", "x": 820, "y": 450, "z": 0},
+      {"id": "drum", "art": "drum", "x": 250, "y": 1500, "z": 1}
+    ]
+  },
+  "rules": [
+    {"on": "tap", "obj": "owl", "do": [{"anim": "owl", "as": "shake"}, {"fx": "notes", "at": "owl"}, {"fail": "owl_hoots"}]},
+    {"on": "tap", "obj": "drum", "do": [{"anim": "drum", "as": "bounce"}, {"fx": "notes", "at": "drum"}, {"anim": "owl", "as": "wake"}, {"fail": "owl_startled"}]},
+    {"on": "tap", "obj": "moon", "do": [{"anim": "moon", "as": "glow"}]},
+    {"on": "wait", "sec": 5, "do": [{"swap": "owl", "art": "owl_sleep"}, {"fx": "zzz", "at": "owl"}, {"win": 1}]}
+  ],
+  "fail": ["owl_hoots", "owl_startled"],
+  "hints": [
+    {"steps": 1, "glow": ["owl"], "how": "p.c1_07_h1", "what": "p.c1_07_w1"}
+  ],
+  "witness": [
+    {"t": 0, "ev": "idle", "sec": 5.5}
+  ],
+  "decoys": [
+    {"ev": "tap", "obj": "owl", "expect": "fail:owl_hoots"},
+    {"ev": "tap", "obj": "drum", "expect": "fail:owl_startled"},
+    {"seq": [{"t": 0.5, "ev": "tap", "obj": "moon"}, {"t": 2.5, "ev": "tap", "obj": "moon"}, {"t": 4.5, "ev": "tap", "obj": "moon"}], "expect": "neutral"}
+  ],
+  "orig": "principle: patience (doing nothing is the move); not derived from any known level"
+}

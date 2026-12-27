@@ -1,0 +1,51 @@
+{
+  "id": "c1-06",
+  "schema": 1,
+  "engine": 1,
+  "chapter": 1,
+  "band": 2,
+  "prompt": "p.c1_06",
+  "explain": ["p.c1_06_s1", "p.c1_06_s2", "p.c1_06_s3"],
+  "needs": ["flip"],
+  "par": 30,
+  "daily": false,
+  "tags": ["flip", "tap", "count"],
+  "scene": {
+    "bg": "paper_sky",
+    "w": 1080,
+    "h": 1920,
+    "objects": [
+      {"id": "flower", "art": "flower_wilt", "x": 540, "y": 420, "z": 1},
+      {"id": "cloud", "art": "cloud", "x": 540, "y": 1250, "z": 1},
+      {"id": "can", "art": "can", "x": 830, "y": 1560, "z": 2, "drag": {"back": true}},
+      {"id": "ground", "art": "ground", "x": 540, "y": 1840, "touch": false}
+    ],
+    "vars": {"drops": 0, "ready": 0}
+  },
+  "rules": [
+    {"on": "flip", "do": [{"set": "drops", "to": 0}, {"set": "ready", "to": 0}, {"swap": "cloud", "art": "cloud"}, {"anim": "cloud", "as": "wiggle"}]},
+    {"on": "flip", "sec": 1.5, "do": [{"swap": "cloud", "art": "cloud_rain"}, {"anim": "cloud", "as": "bounce"}, {"set": "ready", "to": 1}]},
+    {"on": "tap", "obj": "cloud", "if": [{"pose": "flipped"}, {"var": "ready", "eq": 0}], "do": [{"anim": "cloud", "as": "wiggle"}]},
+    {"on": "tap", "obj": "cloud", "if": [{"pose": "upright"}], "do": [{"fx": "rain", "at": "cloud"}, {"sound": "splash"}, {"fail": "rain_misses"}]},
+    {"on": "tap", "obj": "cloud", "if": [{"pose": "flipped"}, {"var": "ready", "eq": 1}], "do": [{"set": "ready", "to": 2}, {"fx": "rain", "at": "cloud"}, {"sound": "splash"}, {"after": 1.6, "do": [{"fx": "splash", "at": "flower"}, {"inc": "drops"}]}]},
+    {"on": "drop", "a": "can", "b": "flower", "do": [{"anim": "can", "as": "shake"}, {"fail": "can_empty"}]},
+    {"on": "tap", "obj": "flower", "do": [{"anim": "flower", "as": "droop"}, {"fail": "flower_droops"}]},
+    {"on": "var", "if": [{"var": "drops", "gte": 1}, {"pose": "flipped"}], "do": [{"anim": "flower", "as": "grow"}, {"swap": "flower", "art": "flower"}, {"anim": "flower", "as": "pop"}, {"sound": "ding"}, {"win": 1}]},
+    {"on": "var", "if": [{"var": "drops", "gte": 1}, {"pose": "upright"}], "do": [{"fail": "rain_misses"}]}
+  ],
+  "fail": ["rain_misses", "can_empty", "flower_droops"],
+  "hints": [
+    {"steps": 2, "glow": ["cloud"], "how": "p.c1_06_h1", "what": "p.c1_06_w1"}
+  ],
+  "witness": [
+    {"t": 0.6, "ev": "flip", "sec": 3.5},
+    {"t": 2.2, "ev": "tap", "obj": "cloud"}
+  ],
+  "decoys": [
+    {"ev": "tap", "obj": "cloud", "expect": "fail:rain_misses"},
+    {"ev": "drag", "obj": "can", "to": "flower", "expect": "fail:can_empty"},
+    {"ev": "tap", "obj": "flower", "expect": "fail:flower_droops"},
+    {"ev": "flip", "sec": 2, "expect": "neutral"}
+  ],
+  "orig": "principle: perspective (the world is upside down, so turn yours); not derived from any known level"
+}
