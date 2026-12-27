@@ -776,6 +776,106 @@
         "rim": "#ffffff",
         "shadow": "#6b4a00"
       }
+    },
+    "towerlush": {
+      "slug": "towerlush",
+      "name": "Towerlush",
+      "repo": "game37-towerlush",
+      "branch": "wip/x237-web",
+      "theme": "#f4efe6",
+      "title": "Towerlush: today's Daily Tower",
+      "description": "Today's Towerlush Daily Tower, in your browser. Tap to drop each sliding floor on the one below and build up to the flag. A new tower every day.",
+      "og_title": "Towerlush: build today's Daily Tower in your browser",
+      "og_description": "A floor slides across the tower. Tap to drop it. What hangs over the edge is cut off, so aim well and build up to the flag. A new Daily Tower every day. Free, no sign-up, nothing to install.",
+      "twitter_description": "Tap to drop each sliding floor on the one below and build up to the flag. A new Daily Tower every day. Free, no sign-up.",
+      "og_alt": "Towerlush: tall towers of colourful floors and logs. Play in your browser.",
+      "kicker": "Today's Daily Tower",
+      "loading": "Laying the first floor...",
+      "end_title": "Tower built!",
+      "link": "build today's Daily Tower in your browser",
+      "og": {
+        "x": 70,
+        "cy": 470,
+        "fill": "#ffd34e",
+        "text": "#1b2140",
+        "rim": "#fff7dc",
+        "shadow": "#6e2c06"
+      }
+    },
+    "munchcoil": {
+      "slug": "munchcoil",
+      "name": "Munchcoil",
+      "repo": "game42-munchcoil",
+      "branch": "wip/x237-web",
+      "theme": "#f4efe6",
+      "title": "Munchcoil: today's Daily Room",
+      "description": "Today's Munchcoil Daily Room, in your browser. Swipe to turn the snake, eat all the fruit and keep clear of the walls and your own body. A new room every day.",
+      "og_title": "Munchcoil: play today's snake room in your browser",
+      "og_description": "The snake game with a new room every day. Swipe to turn, eat the fruit, grow longer and keep clear of the walls and your own body. Free, no sign-up, nothing to install.",
+      "twitter_description": "The snake game with a new room every day. Swipe to turn, eat the fruit and do not hit a wall or yourself. Free, no sign-up.",
+      "og_alt": "Munchcoil: a green and yellow snake on a checked board near an apple. Play in your browser.",
+      "kicker": "Today's Daily Room",
+      "loading": "Putting out the fruit...",
+      "end_title": "Room cleared!",
+      "link": "play today's Daily Room in your browser",
+      "og": {
+        "x": 50,
+        "cy": 400,
+        "fill": "#ffd34e",
+        "text": "#1b2140",
+        "rim": "#fff7dc",
+        "shadow": "#5b3d04"
+      }
+    },
+    "gripspire": {
+      "slug": "gripspire",
+      "name": "Gripspire",
+      "repo": "game43-gripspire",
+      "branch": "wip/x237-web",
+      "theme": "#f4efe6",
+      "title": "Gripspire: today's Daily Climb",
+      "description": "Today's Gripspire Daily Climb, in your browser. Tap to leap from wall to wall, swipe up or down to step, and climb out of the shaft. A new climb every day.",
+      "og_title": "Gripspire: climb today's shaft in your browser",
+      "og_description": "Dab the gecko is at the bottom of a brick shaft. Tap to leap to the other wall, swipe up or down to step one row, and climb out. A new Daily Climb every day. Free, no sign-up, nothing to install.",
+      "twitter_description": "Tap to leap from wall to wall, swipe to step, and climb out of the shaft. A new Daily Climb every day. Free, no sign-up.",
+      "og_alt": "Gripspire: a green gecko holding on to the wall of a brick shaft. Play in your browser.",
+      "kicker": "Today's Daily Climb",
+      "loading": "Building the shaft...",
+      "end_title": "You climbed out!",
+      "link": "play today's Daily Climb in your browser",
+      "og": {
+        "x": 50,
+        "cy": 410,
+        "fill": "#ffd34e",
+        "text": "#1b2140",
+        "rim": "#fff7dc",
+        "shadow": "#0c4a22"
+      }
+    },
+    "fizzlift": {
+      "slug": "fizzlift",
+      "name": "Fizzlift",
+      "repo": "game45-fizzlift",
+      "branch": "wip/x237-web",
+      "theme": "#f4efe6",
+      "title": "Fizzlift: today's Daily Flight",
+      "description": "Today's Fizzlift Daily Flight, in your browser. Hold to climb, let go to sink, and fly Moss the mole out of the cave. Another cave every day.",
+      "og_title": "Fizzlift: fly today's cave in your browser",
+      "og_description": "Moss the mole flies with a fizzy backpack. Hold to climb, let go to sink, take the gems and keep off the rock. A new Daily Flight every day. Free, no sign-up, nothing to install.",
+      "twitter_description": "Hold to climb, let go to sink, and fly Moss the mole out of the cave. A new Daily Flight every day. Free, no sign-up.",
+      "og_alt": "Fizzlift: a mole with a yellow helmet and a fizzy backpack flying through a cave. Play in your browser.",
+      "kicker": "Today's Daily Flight",
+      "loading": "Shaking the fizzy pack...",
+      "end_title": "Out of the cave!",
+      "link": "play today's Daily Flight in your browser",
+      "og": {
+        "x": 50,
+        "cy": 415,
+        "fill": "#ffd34e",
+        "text": "#1b2140",
+        "rim": "#fff7dc",
+        "shadow": "#6e3404"
+      }
     }
   }
 }
