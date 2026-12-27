@@ -49,7 +49,9 @@
     // The date line on the loading card ("Thursday 25 December"), in English like the page.
     var dateEl = document.getElementById('ck-date');
     if (dateEl) {
-        try { dateEl.textContent = new Date().toLocaleDateString('en-GB', { weekday: 'long', day: 'numeric', month: 'long' }); }
+        var fmt = { weekday: 'long', day: 'numeric', month: 'long' };
+        if (window.ChallengeGame && window.ChallengeGame.utcDay) fmt.timeZone = 'UTC';
+        try { dateEl.textContent = new Date().toLocaleDateString('en-GB', fmt); }
         catch (e) { dateEl.textContent = DAY; }
     }
 
