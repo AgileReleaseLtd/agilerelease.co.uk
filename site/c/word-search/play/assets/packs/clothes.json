@@ -1,0 +1,9 @@
+{
+  "id": "clothes",
+  "title": "Clothes",
+  "words": ["SHIRT", "JEANS", "SKIRT", "DRESS", "COAT", "JACKET", "SWEATER", "HOODIE",
+            "SCARF", "GLOVE", "HAT", "CAP", "BOOT", "SHOE", "SOCK", "SANDAL",
+            "SNEAKER", "SLIPPER", "BELT", "TIE", "SUIT", "VEST", "BLOUSE", "SHORTS",
+            "ROBE", "APRON", "UNIFORM", "COLLAR", "SLEEVE", "POCKET", "ZIPPER", "DENIM",
+            "COTTON", "WOOL", "SILK", "LINEN", "VELVET", "LEATHER", "MITTEN", "BEANIE"]
+}

@@ -1,0 +1,9 @@
+{
+  "id": "birds",
+  "title": "Birds",
+  "words": ["ROBIN", "SPARROW", "CROW", "RAVEN", "OWL", "HAWK", "DOVE", "SWAN",
+            "DUCK", "GOOSE", "HERON", "STORK", "CRANE", "FINCH", "WREN", "LARK",
+            "JAY", "MAGPIE", "PARROT", "PIGEON", "SEAGULL", "PELICAN", "FLAMINGO", "OSTRICH",
+            "EMU", "PUFFIN", "TOUCAN", "MACAW", "CANARY", "CUCKOO", "CARDINAL", "BLUEBIRD",
+            "BLACKBIRD", "VULTURE", "CONDOR", "OSPREY", "KESTREL", "BUZZARD", "ALBATROSS", "TURKEY"]
+}

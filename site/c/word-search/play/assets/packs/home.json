@@ -1,0 +1,9 @@
+{
+  "id": "home",
+  "title": "Home",
+  "words": ["SOFA", "COUCH", "CHAIR", "TABLE", "BED", "LAMP", "RUG", "CARPET",
+            "CURTAIN", "PILLOW", "BLANKET", "MATTRESS", "DRESSER", "WARDROBE", "CLOSET", "SHELF",
+            "MIRROR", "WINDOW", "DOOR", "FLOOR", "CEILING", "WALL", "ROOF", "ATTIC",
+            "GARAGE", "PORCH", "BALCONY", "STAIRS", "BEDROOM", "BATHROOM", "BATHTUB", "TOWEL",
+            "SOAP", "CLOCK", "VASE", "FRAME", "CUSHION", "ARMCHAIR", "BOOKCASE", "FIREPLACE"]
+}

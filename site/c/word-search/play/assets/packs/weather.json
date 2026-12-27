@@ -1,0 +1,9 @@
+{
+  "id": "weather",
+  "title": "Weather",
+  "words": ["RAIN", "SNOW", "WIND", "HAIL", "FOG", "MIST", "SLEET", "FROST",
+            "THUNDER", "LIGHTNING", "TORNADO", "HURRICANE", "CYCLONE", "TYPHOON", "BLIZZARD", "DRIZZLE",
+            "SHOWER", "BREEZE", "GUST", "GALE", "SUNNY", "CLOUDY", "WINDY", "RAINY",
+            "SNOWY", "FOGGY", "HUMID", "ICY", "FREEZE", "HEAT", "WARM", "COOL",
+            "COLD", "CHILLY", "DROUGHT", "FLOOD", "MONSOON", "SUNSHINE", "FORECAST", "CLIMATE"]
+}

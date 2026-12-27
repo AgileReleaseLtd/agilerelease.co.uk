@@ -476,6 +476,106 @@
         "rim": "#ffffff",
         "shadow": "#8a5a00"
       }
+    },
+    "game2048": {
+      "slug": "2048-cosmos",
+      "name": "2048 Cosmos",
+      "repo": "game01-2048-cosmos",
+      "branch": "wip/x237-web",
+      "theme": "#f4efe6",
+      "title": "2048 Cosmos: today's Daily board",
+      "description": "Today's 2048 Cosmos Daily board, in your browser. Swipe to slide the tiles and merge equal numbers until you make 1024. A new board every day.",
+      "og_title": "2048 Cosmos: play today's Daily board in your browser",
+      "og_description": "Swipe to slide the tiles, merge equal numbers and climb from stars to galaxies. Make 1024 on today's Daily board. Free, no sign-up, nothing to install.",
+      "twitter_description": "Swipe to slide the tiles and merge equal numbers. Make 1024 on today's Daily board. Free, no sign-up.",
+      "og_alt": "2048 Cosmos: a 2048 tile in a starry sky. Play in your browser.",
+      "kicker": "Today's Daily board",
+      "loading": "Make 1024 to solve it...",
+      "end_title": "1024 made!",
+      "link": "play today's Daily board in your browser",
+      "og": {
+        "x": 358,
+        "cy": 440,
+        "fill": "#ffd34e",
+        "text": "#1b2140",
+        "rim": "#fff7dc",
+        "shadow": "#0a0f24"
+      }
+    },
+    "wordsearch": {
+      "slug": "word-search",
+      "name": "Word Search",
+      "repo": "game02-word-search",
+      "branch": "wip/x237-web",
+      "theme": "#f4efe6",
+      "title": "Word Search: today's Daily puzzle",
+      "description": "Today's Word Search Daily puzzle, in your browser. Drag across the letters to find every hidden word. A new puzzle every day.",
+      "og_title": "Word Search: play today's Daily puzzle in your browser",
+      "og_description": "Drag across the grid to find every hidden word on today's themed Daily puzzle. A new puzzle every day. Free, no sign-up, nothing to install.",
+      "twitter_description": "Drag across the grid to find every hidden word on today's Daily puzzle. Free, no sign-up.",
+      "og_alt": "Word Search: a letter grid with found words. Play in your browser.",
+      "kicker": "Today's Daily puzzle",
+      "loading": "Hiding the words...",
+      "end_title": "All words found!",
+      "link": "play today's Daily puzzle in your browser",
+      "og": {
+        "x": 134,
+        "cy": 548,
+        "fill": "#ffd34e",
+        "text": "#1b2140",
+        "rim": "#fff7dc",
+        "shadow": "#0a0f24"
+      }
+    },
+    "drop2048": {
+      "slug": "2048-drop",
+      "name": "2048 Drop",
+      "repo": "game03-2048-drop",
+      "branch": "wip/x237-web",
+      "theme": "#f4efe6",
+      "title": "2048 Drop: today's Daily Drop",
+      "description": "Today's 2048 Drop Daily, in your browser. Drop numbered tiles into the columns, set off merges and cascades, and make 1024. A new board every day.",
+      "og_title": "2048 Drop: play today's Daily Drop in your browser",
+      "og_description": "Drop numbered tiles into the columns, chain merges and cascades, and make 1024 on today's Daily Drop. Free, no sign-up, nothing to install.",
+      "twitter_description": "Drop numbered tiles, chain merges and cascades, and make 1024 on today's Daily Drop. Free, no sign-up.",
+      "og_alt": "2048 Drop: a column board of numbered tiles. Play in your browser.",
+      "kicker": "Today's Daily Drop",
+      "loading": "Make 1024 to solve it...",
+      "end_title": "1024 made!",
+      "link": "play today's Daily Drop in your browser",
+      "og": {
+        "x": 134,
+        "cy": 548,
+        "fill": "#ffd34e",
+        "text": "#1b2140",
+        "rim": "#fff7dc",
+        "shadow": "#0a0f24"
+      }
+    },
+    "blockpuzzle": {
+      "slug": "block-puzzle",
+      "name": "Block Puzzle",
+      "repo": "game05-block-puzzle",
+      "branch": "wip/x237-web",
+      "theme": "#f4efe6",
+      "title": "Block Puzzle: today's Daily board",
+      "description": "Today's Block Puzzle Daily board, in your browser. Drag the blocks onto the grid and clear rows, columns and boxes. A new board every day.",
+      "og_title": "Block Puzzle: play today's Daily board in your browser",
+      "og_description": "Drag blocks onto the grid, clear rows, columns and boxes, and see how high you can score on today's Daily board. Free, no sign-up, nothing to install.",
+      "twitter_description": "Drag blocks onto the grid and clear rows, columns and boxes on today's Daily board. Free, no sign-up.",
+      "og_alt": "Block Puzzle: coloured blocks on a grid. Play in your browser.",
+      "kicker": "Today's Daily board",
+      "loading": "Cutting the blocks...",
+      "end_title": "No moves left!",
+      "link": "play today's Daily board in your browser",
+      "og": {
+        "x": 512,
+        "cy": 62,
+        "fill": "#ffd34e",
+        "text": "#1b2140",
+        "rim": "#fff7dc",
+        "shadow": "#0a0f24"
+      }
     }
   }
 }

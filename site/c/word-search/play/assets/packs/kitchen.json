@@ -1,0 +1,9 @@
+{
+  "id": "kitchen",
+  "title": "Kitchen",
+  "words": ["OVEN", "STOVE", "SINK", "FRIDGE", "FREEZER", "TOASTER", "BLENDER", "MIXER",
+            "KETTLE", "PAN", "WOK", "SKILLET", "SPATULA", "LADLE", "WHISK", "FORK",
+            "KNIFE", "PLATE", "BOWL", "CUP", "MUG", "JAR", "JUG", "TRAY",
+            "PITCHER", "TEAPOT", "GRATER", "PEELER", "COLANDER", "STRAINER", "NAPKIN", "COUNTER",
+            "CABINET", "CUPBOARD", "DRAWER", "PANTRY", "RECIPE", "TIMER", "TONGS", "SIEVE"]
+}
