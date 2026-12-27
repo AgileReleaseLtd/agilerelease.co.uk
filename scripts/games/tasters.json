@@ -5,7 +5,7 @@
       "slug": "hopverge",
       "name": "Hopverge",
       "repo": "game40-hopverge",
-      "branch": "wip/x209b-web",
+      "branch": "wip/x237-web",
       "theme": "#eaf3e4",
       "title": "Hopverge: today's crossing",
       "description": "Today's Hopverge crossing, in your browser. Tap to hop over the roads, rivers and railways. A new one every day.",
@@ -104,6 +104,32 @@
           420,
           482
         ]
+      }
+    },
+    "busjam": {
+      "slug": "bus-depot",
+      "name": "Bus Depot",
+      "repo": "game19-bus-depot",
+      "branch": "wip/x237-web",
+      "theme": "#f4efe6",
+      "title": "Bus Depot: today's Daily lot",
+      "description": "Today's Bus Depot Daily, in your browser. Tap the buses out of the lot in the right order and get every rider home. A new lot every day.",
+      "og_title": "Bus Depot: play today's Daily lot in your browser",
+      "og_description": "Tap each bus out of the jammed lot, fill it with riders of its colour and keep the bays clear. A new Daily lot every day. Free, no sign-up, nothing to install.",
+      "twitter_description": "Tap each bus out of the jammed lot and fill it with riders of its colour. A new Daily lot every day. Free, no sign-up.",
+      "og_alt": "Bus Depot: a parking lot full of buses and a queue of riders. Play in your browser.",
+      "kicker": "Today's Daily lot",
+      "loading": "Opening the depot...",
+      "end_title": "Lot cleared!",
+      "link": "play today's Daily lot in your browser",
+      "og": {
+        "x": 232,
+        "cy": 428,
+        "size": 36,
+        "fill": "#1d2340",
+        "text": "#ffd34e",
+        "rim": "#ffffff",
+        "shadow": "#8a3a00"
       }
     }
   }
