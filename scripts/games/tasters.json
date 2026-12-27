@@ -131,6 +131,106 @@
         "rim": "#ffffff",
         "shadow": "#8a3a00"
       }
+    },
+    "cleanbreak": {
+      "slug": "clean-break",
+      "name": "Clean Break",
+      "repo": "game29-clean-break",
+      "branch": "wip/x237-web",
+      "theme": "#efe9dd",
+      "title": "Clean Break: today's Daily Break",
+      "description": "Today's Clean Break Daily, in your browser. Pull back and throw the ball to knock the green items off the table. A new table every day.",
+      "og_title": "Clean Break: play today's Daily Break in your browser",
+      "og_description": "Pull back, aim and throw to smash and knock the green items off the table, and keep the red ones safe. A new Daily every day. Free, no sign-up, nothing to install.",
+      "twitter_description": "Pull back, aim and throw to knock the green items off the table and keep the red ones safe. A new Daily every day. Free, no sign-up.",
+      "og_alt": "Clean Break: glass bottles and crates on a table. Play in your browser.",
+      "kicker": "Today's Daily Break",
+      "loading": "Setting the table...",
+      "end_title": "Table cleared!",
+      "link": "play today's Daily Break in your browser",
+      "og": {
+        "x": 58,
+        "cy": 432,
+        "size": 36,
+        "fill": "#1d1638",
+        "text": "#ffd650",
+        "rim": "#faf0dc"
+      }
+    },
+    "taparrows": {
+      "slug": "tap-away",
+      "name": "Tap Away",
+      "repo": "game16-tap-away-arrows",
+      "branch": "wip/x237-web",
+      "theme": "#e9eef6",
+      "title": "Tap Away: today's Daily board",
+      "description": "Today's Tap Away Daily, in your browser. Tap each arrow to send it off the board, but only when its way is clear. A new board every day.",
+      "og_title": "Tap Away: play today's Daily board in your browser",
+      "og_description": "Tap an arrow and the whole line slides away, if its path is clear. Find the right order and empty the board. A new Daily every day. Free, no sign-up, nothing to install.",
+      "twitter_description": "Tap an arrow and the whole line slides away, if its path is clear. Find the right order. A new Daily every day. Free, no sign-up.",
+      "og_alt": "Tap Away: a board of coloured arrows. Play in your browser.",
+      "kicker": "Today's Daily board",
+      "loading": "Laying out the arrows...",
+      "end_title": "Board cleared!",
+      "link": "play today's Daily board in your browser",
+      "og": {
+        "x": 134,
+        "cy": 548,
+        "size": 36,
+        "fill": "#ffc83d",
+        "text": "#0d1430",
+        "rim": "#f4f8ff"
+      }
+    },
+    "coinsort": {
+      "slug": "coin-sort",
+      "name": "Coin Sort",
+      "repo": "game20-coin-sort",
+      "branch": "wip/x237-web",
+      "theme": "#f4eedf",
+      "title": "Coin Sort: today's Daily",
+      "description": "Today's Coin Sort Daily, in your browser. Tap a stack, then another, to move the coins until each stack holds one colour. A new board every day.",
+      "og_title": "Coin Sort: play today's Daily in your browser",
+      "og_description": "Gather each colour of coin into its own stack. Full stacks click shut and clear away. A new Daily every day. Free, no sign-up, nothing to install.",
+      "twitter_description": "Gather each colour of coin into its own stack. Full stacks click shut and clear away. A new Daily every day. Free, no sign-up.",
+      "og_alt": "Coin Sort: stacks of gold, silver and bronze coins. Play in your browser.",
+      "kicker": "Today's Daily",
+      "loading": "Stacking the coins...",
+      "end_title": "All sorted!",
+      "link": "play today's Daily in your browser",
+      "og": {
+        "x": 134,
+        "cy": 550,
+        "size": 36,
+        "fill": "#ffc83d",
+        "text": "#0d1430",
+        "rim": "#f4f8ff"
+      }
+    },
+    "watersort": {
+      "slug": "water-sort",
+      "name": "Water Sort",
+      "repo": "game21-water-sort",
+      "branch": "wip/x237-web",
+      "theme": "#e8f1f7",
+      "title": "Water Sort: today's Daily",
+      "description": "Today's Water Sort Daily, in your browser. Pour coloured water between tubes until each one holds a single colour. A new board every day.",
+      "og_title": "Water Sort: play today's Daily in your browser",
+      "og_description": "Pour coloured water between tubes until each one holds a single colour. A new Daily every day. Free, no sign-up, nothing to install.",
+      "twitter_description": "Pour coloured water between tubes until each one holds a single colour. A new Daily every day. Free, no sign-up.",
+      "og_alt": "Water Sort: tubes of coloured water. Play in your browser.",
+      "kicker": "Today's Daily",
+      "loading": "Filling the tubes...",
+      "end_title": "All sorted!",
+      "link": "play today's Daily in your browser",
+      "og": {
+        "x": 134,
+        "cy": 548,
+        "size": 36,
+        "fill": "#38ccff",
+        "text": "#0d1430",
+        "rim": "#f4f8ff"
+      }
     }
   }
 }
