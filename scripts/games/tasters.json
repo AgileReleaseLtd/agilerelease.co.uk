@@ -1,0 +1,80 @@
+{
+  "_doc": "Browser tasters (x-209b, x-237): one entry per game page id (site/games/<id>/). scripts/build-tasters.py writes site/c/<slug>/play/index.html from scripts/games/taster-page.html; scripts/build-games.py adds the 'Play in your browser' button and the QR line to /games/<id>/. Package and Play campaign are uk.co.agilerelease.<id> / <id> unless 'pkg' / 'campaign' say otherwise. Texts: English, no level or content counts. 'old': earlier addresses (site-relative folders) that now redirect to the taster; /c/<slug>/ redirects too unless it is a page of its own (Hopverge's landing).",
+  "tasters": {
+    "hopverge": {
+      "slug": "hopverge",
+      "name": "Hopverge",
+      "repo": "game40-hopverge",
+      "branch": "wip/x209b-web",
+      "theme": "#eaf3e4",
+      "title": "Hopverge: today's crossing",
+      "description": "Today's Hopverge crossing, in your browser. Tap to hop over the roads, rivers and railways. A new one every day.",
+      "og_title": "Hopverge: play today's crossing in your browser",
+      "og_description": "Tap to hop Nib the squirrel over roads, rivers and railways. A new crossing every day. Free, no sign-up, nothing to install.",
+      "twitter_description": "Tap to hop Nib the squirrel over roads, rivers and railways. A new crossing every day. Free, no sign-up.",
+      "og_alt": "Hopverge: a red squirrel and a road crossing board. Play in your browser.",
+      "kicker": "Today's crossing",
+      "loading": "Loading the road...",
+      "end_title": "Crossed!",
+      "link": "play today's crossing in your browser"
+    },
+    "soccer": {
+      "slug": "curve-soccer",
+      "name": "Curve Soccer",
+      "repo": "game23-soccer",
+      "branch": "wip/x237-web",
+      "theme": "#f3eee5",
+      "title": "Curve Soccer: today's Shootout",
+      "description": "Today's Curve Soccer Daily Shootout, in your browser. Swipe to curl the ball past the keeper. A new Shootout every day.",
+      "og_title": "Curve Soccer: play today's Shootout in your browser",
+      "og_description": "Swipe to curl the ball around the wall and past the keeper. A new Daily Shootout every day. Free, no sign-up, nothing to install.",
+      "twitter_description": "Swipe to curl the ball around the wall and past the keeper. A new Daily Shootout every day. Free, no sign-up.",
+      "og_alt": "Curve Soccer: a football and a goal. Play in your browser.",
+      "kicker": "Today's Daily Shootout",
+      "loading": "Loading the pitch...",
+      "end_title": "Shootout over!",
+      "link": "play today's Shootout in your browser",
+      "old": [
+        "play/curve-soccer"
+      ],
+      "og": {
+        "x": 86,
+        "cy": 517,
+        "fill": "#3ad07a",
+        "text": "#0d1430",
+        "rim": "#f4f8ff",
+        "cover": [
+          80,
+          486,
+          600,
+          552
+        ]
+      }
+    },
+    "hourgrain": {
+      "slug": "hourgrain",
+      "name": "Hourgrain",
+      "repo": "game30-hourgrain",
+      "branch": "wip/x237-web",
+      "theme": "#f6efdc",
+      "title": "Hourgrain: today's Daily Jar",
+      "description": "Today's Hourgrain Daily Jar, in your browser. Drop blocks of sand and pour each colour away. A new jar every day.",
+      "og_title": "Hourgrain: play today's Daily Jar in your browser",
+      "og_description": "Drop blocks of coloured sand into the jar and pour each colour away. A new Daily Jar every day. Free, no sign-up, nothing to install.",
+      "twitter_description": "Drop blocks of coloured sand into the jar and pour each colour away. A new Daily Jar every day. Free, no sign-up.",
+      "og_alt": "Hourgrain: jars of coloured sand with gems. Play in your browser.",
+      "kicker": "Today's Daily Jar",
+      "loading": "Filling the jar...",
+      "end_title": "Jar cleared!",
+      "link": "play today's Daily Jar in your browser",
+      "og": {
+        "x": 70,
+        "cy": 520,
+        "fill": "#22163a",
+        "text": "#ffd650",
+        "rim": "#faf0dc",
+        "shadow": "#9a5a10"
+      }
+    }
+  }
+}

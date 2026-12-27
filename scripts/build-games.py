@@ -5,7 +5,8 @@
     python3 scripts/build-games.py --preview   # also shows hidden games; never commit that
 
 Reads scripts/games/: games.json (groups and one-line texts), pages.txt (the text of each page), videos.json (YouTube),
-press.json (live store texts, written by scripts/fetch-press.py).
+press.json (live store texts, written by scripts/fetch-press.py), tasters.json (x-237: the games with a browser taster at
+/c/<slug>/play/ get a "Play in your browser" button and a line under the QR code; scripts/build-tasters.py writes those pages).
 videos.json is written by scripts/collect-videos.py, which also fetches the stills (img/v-<video id>.webp).
 The header and footer come from site/index.html, so they always match the home page. A game marked "hidden" in pages.txt
 is left out everywhere. Pictures: site/games/<id>/img/ has 1.webp, 2.webp ... (540x960), video.webp and og.jpg.
@@ -33,6 +34,8 @@ conf = json.loads((DATA / 'games.json').read_text())
 shorts = json.loads((DATA / 'videos.json').read_text())
 videos = {i: v[0] for i, v in shorts.items() if v[0].get('pinned')}
 CHANNEL = 'https://www.youtube.com/@AgileReleaseGames'
+# x-237: the browser tasters (scripts/build-tasters.py writes their pages): game page id -> /c/<slug>/play/ and the QR line's words.
+tasters = json.loads((DATA / 'tasters.json').read_text())['tasters']
 pages = {}
 for line in (DATA / 'pages.txt').read_text().splitlines():
     if not line or line.startswith('#'): continue
@@ -120,7 +123,7 @@ def page(path, title, desc, og, body, ld, theme='', script=False):
     <link rel="stylesheet" href="/css/tailwind.css">
     <link rel="stylesheet" href="/css/site.css">
     <link rel="stylesheet" href="/css/fontawesome.min.css">
-    <link rel="stylesheet" href="/games/games.css">
+    <link rel="stylesheet" href="/games/games.css?v=20261227">
     <link rel="stylesheet" href="/games/themes.css">
 {ld}
     <script src="/js/site.js" defer></script>
@@ -206,6 +209,10 @@ for i, p in pages.items():
     n, pic, v = e(p['name']), f'/games/{i}/img', videos.get(i)
     plain = p['H'].replace('|', ' ')
     def button(medium): return f'<a class="g-button" href="{e(play(i, medium))}" target="_blank" rel="noopener"><i class="fa-brands fa-google-play" aria-hidden="true"></i> Get it free on Google Play{NEW_TAB}</a>'
+    taster = tasters.get(i)
+    web = f'/c/{taster["slug"]}/play/' if taster else ''
+    web_button = f' <a class="g-button g-secondary" href="{web}"><i class="fa-solid fa-play" aria-hidden="true"></i> Play in your browser</a>' if taster else ''
+    web_line = f', or <a href="{web}">{e(taster["link"], quote=False)}</a>' if taster else ''
     if segno:
         segno.make(play(i, 'qr'), error='l').save(str(SITE / 'games' / i / 'img/qr.svg'), scale=4, border=2, dark='#0f172a', light='#ffffff')
     if v:
@@ -228,9 +235,9 @@ for i, p in pages.items():
                 <p class="g-title"><img src="/games/img/{i}.webp" width="72" height="72" alt=""><span><strong>{n}</strong><br>{e(p['kicker'])}</span></p>
                 <h1>{'<br>'.join(e(x) for x in p['H'].split('|'))}</h1>
                 <p class="g-lead">{e(p['I'])}</p>
-                <p class="g-actions" id="install">{button('gamepage')}</p>
+                <p class="g-actions" id="install">{button('gamepage')}{web_button}</p>
                 <ul class="g-facts"><li>Free to play</li><li>Works offline</li><li>No account needed</li></ul>
-                <div class="g-qr"><img src="{pic}/qr.svg" width="116" height="116" alt="QR code for {n} on Google Play"><p><strong>On a computer?</strong><br>Scan this with your Android phone to install the game.</p></div>
+                <div class="g-qr"><img src="{pic}/qr.svg" width="116" height="116" alt="QR code for {n} on Google Play"><p><strong>On a computer?</strong><br>Scan this with your Android phone to install the game{web_line}.</p></div>
             </div>
             <div class="g-hero-media">
             {media}

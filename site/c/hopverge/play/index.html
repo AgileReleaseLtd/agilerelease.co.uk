@@ -34,10 +34,11 @@
 <script src="app.js" defer></script>
 </head>
 <body data-webgame="hopverge">
-<!-- x-209b challenge page (live 26 Dec, owner OK; shared by link: noindex + not in sitemap.xml, linked from nowhere on the site). Plays today's Daily of the real
-     game: app.js, scripts/ and assets/ are its TeaVM build (game40-hopverge branch wip/x209b-web, ./gradlew :web:buildWeb,
-     then web/copy-to-site.sh <this folder>). Shared shell: ../../_kit/ (README.md there). data-webgame gives the page its
-     CSP additions (scripts/build-pages.sh). No cookies, no storage, no analytics, no ads. -->
+<!-- Browser taster (x-209b / x-237), WRITTEN BY scripts/build-tasters.py from scripts/games/tasters.json: edit those, not
+     this file. Shared by link: noindex + not in sitemap.xml. Plays the real game: app.js, scripts/ and assets/ are its TeaVM
+     build (game40-hopverge branch wip/x209b-web, never merged or shipped: ./gradlew :web:buildWeb, then web/copy-to-site.sh <this
+     folder>). Shared shell: ../../_kit/ (README.md there). data-webgame gives the page its CSP additions
+     (scripts/build-pages.sh). No cookies, no storage, no analytics, no ads. -->
 <main class="ck-page">
     <div class="ck-box" id="ck-box">
         <canvas id="canvas" aria-label="Hopverge game"></canvas>

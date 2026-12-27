@@ -61,7 +61,7 @@ for p in "${PAGES[@]}"; do
     # A page with a click-to-play video (data-youtube, site/games/video.js) may also frame YouTube's no-cookie player.
     page_csp="$CSP"
     if grep -q 'data-youtube=' "${OUT}/${p}"; then page_csp="${CSP}; frame-src https://www.youtube-nocookie.com"; fi
-    # A web build of one of our games (<body data-webgame=...>, site/play/<game>/, x-186) needs, for that page only:
+    # A web build of one of our games (<body data-webgame=...>, site/c/<slug>/play/, x-186/x-237) needs, for that page only:
     # 'wasm-unsafe-eval' (the FreeType font engine and libGDX helpers are WebAssembly; this allows compiling Wasm,
     # not JavaScript eval), connect-src 'self' blob: (the game fetches its own assets; the sound player reads them back as blobs) and
     # audio from its own files.
@@ -178,6 +178,11 @@ for name, text in (('index.html', home), ('about-us.html', about)):
 for p in problems: print('  ' + p, file=sys.stderr)
 sys.exit(1 if problems else 0)
 PY
+
+# x-237: the browser taster pages and their redirects are exactly what scripts/games/taster-page.html + tasters.json give
+# (written by scripts/build-tasters.py; a hand edit to one of them is lost at the next run, so it fails here instead).
+python3 "${ROOT}/scripts/build-tasters.py" --check > /dev/null 2>&1 \
+    || bad "a browser taster page is not what scripts/build-tasters.py writes: run python3 scripts/build-tasters.py"
 
 # Font Awesome is cut down to the icons the pages use (scripts/subset-icons.py). A page that starts using
 # another icon fails here until that script has been run again and its output committed.
