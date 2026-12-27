@@ -161,6 +161,36 @@
           475
         ]
       }
+    },
+    "triplematch": {
+      "slug": "trinket",
+      "name": "Trinket",
+      "repo": "game13-trinket",
+      "branch": "wip/x237-web",
+      "theme": "#f4efe6",
+      "title": "Trinket: today's Daily board",
+      "description": "Today's Trinket Daily, in your browser. Tap tiles into the tray and match three of a kind before it fills. A new board every day.",
+      "og_title": "Trinket: play today's Daily board in your browser",
+      "og_description": "Tap free tiles into the tray and match three of a kind to clear them, before the tray fills up. A new Daily board every day. Free, no sign-up, nothing to install.",
+      "twitter_description": "Tap tiles into the tray and match three of a kind before it fills up. A new Daily board every day. Free, no sign-up.",
+      "og_alt": "Trinket: three tiles with a star, a planet and a gem. Play in your browser.",
+      "kicker": "Today's Daily board",
+      "loading": "Laying out the tiles...",
+      "end_title": "Board cleared!",
+      "link": "play today's Daily board in your browser",
+      "og": {
+        "x": 134,
+        "cy": 405,
+        "size": 36,
+        "fill": "#e4d8ff",
+        "text": "#12333d",
+        "cover": [
+          130,
+          372,
+          610,
+          432
+        ]
+      }
     }
   }
 }
