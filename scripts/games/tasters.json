@@ -776,6 +776,112 @@
         "rim": "#ffffff",
         "shadow": "#6b4a00"
       }
+    },
+    "carvelet": {
+      "slug": "carvelet",
+      "name": "Carvelet",
+      "repo": "game46-carvelet",
+      "branch": "wip/x237-web",
+      "theme": "#f4efe6",
+      "title": "Carvelet: today's Daily Run",
+      "description": "Today's Carvelet Daily Run, in your browser. Swipe left or right to carve down the snow and ski through every gate. A new run every day.",
+      "og_title": "Carvelet: ski today's Daily Run in your browser",
+      "og_description": "Pim the red panda is at the top of the slope. Swipe left or right to carve, let go to run straight, and ski through every gate. A new Daily Run every day. Free, no sign-up, nothing to install.",
+      "twitter_description": "Swipe left or right to carve down the snow and ski through every gate. A new Daily Run every day. Free, no sign-up.",
+      "og_alt": "Carvelet: a red panda on skis on a snowy slope with flags and trees. Play in your browser.",
+      "kicker": "Today's Daily Run",
+      "loading": "Grooming the snow...",
+      "end_title": "You made it down!",
+      "link": "ski today's Daily Run in your browser",
+      "og": {
+        "x": 40,
+        "cy": 430,
+        "fill": "#ffd34e",
+        "text": "#1b2140",
+        "rim": "#fff7dc",
+        "shadow": "#7a2408"
+      }
+    },
+    "pulsepond": {
+      "slug": "pulsepond",
+      "name": "Pulsepond",
+      "repo": "game47-pulsepond",
+      "branch": "wip/x237-web",
+      "theme": "#f4efe6",
+      "title": "Pulsepond: today's Daily Track",
+      "description": "Today's Pulsepond Daily Track, in your browser. Plip hops on every beat by itself: swipe left or right to pick the next stone. A new tune every day.",
+      "og_title": "Pulsepond: hop today's Daily Track in your browser",
+      "og_description": "Plip the water beetle hops on every beat of the music by itself. Swipe left or right to pick the next stone and cross the pond. A new Daily Track every day. Free, no sign-up, nothing to install.",
+      "twitter_description": "Plip hops on every beat by itself. Swipe left or right to pick the next stone. A new Daily Track every day. Free, no sign-up.",
+      "og_alt": "Pulsepond: a red water beetle hopping over stepping stones on a pond. Play in your browser.",
+      "kicker": "Today's Daily Track",
+      "loading": "Tuning the pond...",
+      "end_title": "You crossed the pond!",
+      "link": "hop today's Daily Track in your browser",
+      "og": {
+        "x": 40,
+        "cy": 430,
+        "fill": "#ffd34e",
+        "text": "#1b2140",
+        "rim": "#fff7dc",
+        "shadow": "#6d0f3c"
+      }
+    },
+    "yarnloop": {
+      "slug": "color-loader",
+      "name": "Color Loader",
+      "repo": "game17-color-loader",
+      "branch": "wip/x237-web",
+      "theme": "#fff6f9",
+      "title": "Color Loader: today's Daily",
+      "description": "Today's Color Loader Daily, in your browser. Tap the ball at the front and it loads tiles of its own colour. Plan the order and clear the grid.",
+      "og_title": "Color Loader: play today's Daily in your browser",
+      "og_description": "Numbered balls wait on the conveyor. Tap one and it loads tiles of its own colour from the grid. Plan the order, keep the rack free and clear the whole grid. A new Daily every day. Free, no sign-up, nothing to install.",
+      "twitter_description": "Tap a ball and it loads tiles of its own colour. Plan the order and clear the grid. A new Daily every day. Free, no sign-up.",
+      "og_alt": "Color Loader: numbered candy balls loading coloured tiles from a grid. Play in your browser.",
+      "kicker": "Today's Daily",
+      "loading": "Warming up the candy machine...",
+      "end_title": "Grid cleared!",
+      "link": "play today's Daily in your browser",
+      "og": {
+        "x": 100,
+        "cy": 510,
+        "fill": "#ff4f93",
+        "text": "#ffffff",
+        "rim": "#5a1535",
+        "shadow": "#f3a9c6"
+      }
+    },
+    "hexaway": {
+      "slug": "hexodus",
+      "name": "Hexodus",
+      "repo": "game06-hexodus",
+      "branch": "wip/x237-web",
+      "theme": "#f4efe6",
+      "title": "Hexodus: play the first levels",
+      "description": "Play the first few levels of Hexodus in your browser. Drag the hex pieces onto the board and fill a line in any of three directions to clear it.",
+      "og_title": "Hexodus: play the first levels in your browser",
+      "og_description": "A block puzzle on a hexagon board. Drag the pieces in, fill a whole line in any of three directions and it clears. Clear two at once for a combo. Free, no sign-up, nothing to install.",
+      "twitter_description": "A block puzzle on a hexagon board: fill a line in any of three directions and it clears. Free, no sign-up.",
+      "og_alt": "Hexodus: a board of coloured hexagons. Play in your browser.",
+      "kicker": "The first few levels",
+      "loading": "Setting out the hexes...",
+      "end_title": "You cleared them all!",
+      "link": "play the first levels in your browser",
+      "og": {
+        "x": 88,
+        "cy": 510,
+        "fill": "#2ee6d0",
+        "text": "#0b1026",
+        "rim": "#dffcf7",
+        "shadow": "#050816",
+        "cover": [
+          80,
+          480,
+          620,
+          560
+        ]
+      }
     }
   }
 }
