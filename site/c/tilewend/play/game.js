@@ -11,7 +11,7 @@
             return {
                 title: 'Tray in order!',
                 result: m + ' \u00b7 ' + clock(sec),
-                line: "It is the same Daily Tray the app has today, and a new one comes tomorrow.",
+                line: "It is today's Daily Tray with its full pattern. New players in the app start with simpler ones, and a new tray comes every day.",
                 share: "I put today's Tilewend Daily Tray in order in " + m + ' (' + clock(sec) + '). Can you beat it?'
             };
         }
