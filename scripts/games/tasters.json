@@ -75,6 +75,36 @@
         "rim": "#faf0dc",
         "shadow": "#9a5a10"
       }
+    },
+    "colorbynumber": {
+      "slug": "color-by-number",
+      "name": "Color by Number",
+      "repo": "game22-color-by-number",
+      "branch": "wip/x237-web",
+      "theme": "#f4efe6",
+      "title": "Color by Number: today's Picture of the Day",
+      "description": "Today's Color by Number Picture of the Day, in your browser. Pick a colour and fill in its cells. A new picture every day.",
+      "og_title": "Color by Number: colour today's picture in your browser",
+      "og_description": "Pick a colour, fill in its numbered cells and watch the pixel picture appear. A new Picture of the Day every day. Free, no sign-up, nothing to install.",
+      "twitter_description": "Pick a colour, fill in its numbered cells and watch the pixel picture appear. A new picture every day. Free, no sign-up.",
+      "og_alt": "Color by Number: a pixel art dragon. Play in your browser.",
+      "kicker": "Today's Picture of the Day",
+      "loading": "Mixing the paints...",
+      "end_title": "Picture done!",
+      "link": "colour today's picture in your browser",
+      "og": {
+        "x": 136,
+        "cy": 458,
+        "fill": "#9b7bff",
+        "text": "#10122e",
+        "rim": "#f4f0ff",
+        "cover": [
+          130,
+          412,
+          420,
+          482
+        ]
+      }
     }
   }
 }
