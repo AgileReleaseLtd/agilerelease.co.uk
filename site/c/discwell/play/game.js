@@ -11,9 +11,9 @@
             var n = t === 0 ? 'First try' : (t + 1) + ' tries';
             return {
                 title: 'Four in a row!',
-                result: n + ' \u00b7 ' + clock(sec),
+                result: t === 0 ? n + ' \u00b7 ' + clock(sec) : n,   // the game's clock starts again with every Retry
                 line: "It is the same Daily Puzzle the app has today, and a new one comes tomorrow.",
-                share: "I found the four in today's Discwell Daily Puzzle " + (t === 0 ? 'on my first try' : 'in ' + n) + ' (' + clock(sec) + '). Can you see it?'
+                share: "I found the four in today's Discwell Daily Puzzle " + (t === 0 ? 'on my first try (' + clock(sec) + ')' : 'in ' + n) + '. Can you see it?'
             };
         }
     };
