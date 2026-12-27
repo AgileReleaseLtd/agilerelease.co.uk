@@ -351,6 +351,131 @@
           508
         ]
       }
+    },
+    "pixtopple": {
+      "slug": "pixtopple",
+      "name": "Pixtopple",
+      "repo": "game24-pixtopple",
+      "branch": "wip/x237-web",
+      "theme": "#f4efe6",
+      "title": "Pixtopple: today's Daily Challenge",
+      "description": "Today's Pixtopple Daily Challenge, in your browser. Turn the wrong dominoes, push once and watch them fall into pixel art. A new one every day.",
+      "og_title": "Pixtopple: play today's Daily Challenge in your browser",
+      "og_description": "Find the dominoes that point the wrong way, turn them, then push once and watch the chain paint a pixel picture. A new Daily Challenge every day. Free, no sign-up, nothing to install.",
+      "twitter_description": "Turn the wrong dominoes, push once and watch the chain paint a pixel picture. A new Daily Challenge every day. Free, no sign-up.",
+      "og_alt": "Pixtopple: a pixel art fox made of fallen dominoes. Play in your browser.",
+      "kicker": "Today's Daily Challenge",
+      "loading": "Standing the dominoes up...",
+      "end_title": "Masterpiece!",
+      "link": "play today's Daily Challenge in your browser",
+      "og": {
+        "x": 56,
+        "cy": 340,
+        "fill": "#27315f",
+        "text": "#ffd34e",
+        "rim": "#ffffff",
+        "shadow": "#a8420a"
+      }
+    },
+    "capsuletwist": {
+      "slug": "capsule-twist",
+      "name": "Capsule Twist",
+      "repo": "game25-capsule-twist",
+      "branch": "wip/x237-web",
+      "theme": "#f4efe6",
+      "title": "Capsule Twist: today's Daily Capsule",
+      "description": "Today's Capsule Twist Daily Capsule, in your browser. Turn the rings to open a path from the gate to the capsule and see who is inside. A new capsule every day.",
+      "og_title": "Capsule Twist: open today's Daily Capsule in your browser",
+      "og_description": "Turn the rings to open a path from the gate to the capsule, crack it open and meet the critter inside. A new Daily Capsule every day. Free, no sign-up, nothing to install.",
+      "twitter_description": "Turn the rings to open a path to the capsule and meet the critter inside. A new Daily Capsule every day. Free, no sign-up.",
+      "og_alt": "Capsule Twist: a round capsule with a hamster inside and other cute critters. Play in your browser.",
+      "kicker": "Today's Daily Capsule",
+      "loading": "Shaking the capsule...",
+      "end_title": "Capsule open!",
+      "link": "open today's Daily Capsule in your browser",
+      "og": {
+        "x": 70,
+        "cy": 565,
+        "fill": "#27315f",
+        "text": "#ffd34e",
+        "rim": "#ffffff",
+        "shadow": "#c9bfae"
+      }
+    },
+    "rosewindow": {
+      "slug": "rosewindow",
+      "name": "Rosewindow",
+      "repo": "game26-rosewindow",
+      "branch": "wip/x237-web",
+      "theme": "#f4efe6",
+      "title": "Rosewindow: today's Daily Window",
+      "description": "Today's Rosewindow Daily Window, in your browser. Turn the mirrors and prisms until the light colours every pane. A new window every day.",
+      "og_title": "Rosewindow: light today's Daily Window in your browser",
+      "og_description": "Turn the mirrors and prisms to send the light through every pane of the stained glass window. A new Daily Window every day. Free, no sign-up, nothing to install.",
+      "twitter_description": "Turn the mirrors and prisms to send the light through every pane of the window. A new Daily Window every day. Free, no sign-up.",
+      "og_alt": "Rosewindow: stained glass windows and a board of mirrors and light beams. Play in your browser.",
+      "kicker": "Today's Daily Window",
+      "loading": "Polishing the glass...",
+      "end_title": "Window lit!",
+      "link": "light today's Daily Window in your browser",
+      "og": {
+        "x": 50,
+        "cy": 330,
+        "fill": "#27315f",
+        "text": "#ffd34e",
+        "rim": "#ffffff",
+        "shadow": "#1d3f8f"
+      }
+    },
+    "crumbshare": {
+      "slug": "crumbshare",
+      "name": "Crumbshare",
+      "repo": "game27-crumbshare",
+      "branch": "wip/x237-web",
+      "theme": "#f4efe6",
+      "title": "Crumbshare: today's Daily Bake",
+      "description": "Today's Crumbshare Daily Bake, in your browser. Cut the cake so every guest gets a fair share. A new cake every day.",
+      "og_title": "Crumbshare: cut today's Daily Bake in your browser",
+      "og_description": "Draw the cuts so every guest gets the same size of cake and the same toppings. A new Daily Bake every day. Free, no sign-up, nothing to install.",
+      "twitter_description": "Draw the cuts so every guest gets a fair share of the cake. A new Daily Bake every day. Free, no sign-up.",
+      "og_alt": "Crumbshare: a cake cut into fair pieces, with cherries on top. Play in your browser.",
+      "kicker": "Today's Daily Bake",
+      "loading": "Baking the cake...",
+      "end_title": "Fair shares!",
+      "link": "cut today's Daily Bake in your browser",
+      "og": {
+        "x": 50,
+        "cy": 340,
+        "fill": "#27315f",
+        "text": "#ffd34e",
+        "rim": "#ffffff",
+        "shadow": "#8a1a1a"
+      }
+    },
+    "winduptoyshop": {
+      "slug": "windup-toyshop",
+      "name": "Windup Toyshop",
+      "repo": "game28-windup-toyshop",
+      "branch": "wip/x237-web",
+      "theme": "#f4efe6",
+      "title": "Windup Toyshop: today's Daily Wind-Up",
+      "description": "Today's Windup Toyshop Daily Wind-Up, in your browser. Link the gears from the crank to the sleeping toy, then wind it up. A new one every day.",
+      "og_title": "Windup Toyshop: play today's Daily Wind-Up in your browser",
+      "og_description": "Place the gears so they link the crank to the sleeping clockwork toy, then wind it and watch the toy wake. A new Daily Wind-Up every day. Free, no sign-up, nothing to install.",
+      "twitter_description": "Link the gears from the crank to the sleeping clockwork toy, then wind it up. A new Daily Wind-Up every day. Free, no sign-up.",
+      "og_alt": "Windup Toyshop: brass gears on a workbench and a clockwork toy. Play in your browser.",
+      "kicker": "Today's Daily Wind-Up",
+      "loading": "Oiling the gears...",
+      "end_title": "Toy awake!",
+      "link": "play today's Daily Wind-Up in your browser",
+      "og": {
+        "x": 60,
+        "cy": 390,
+        "fill": "#27315f",
+        "text": "#ffd34e",
+        "rim": "#ffffff",
+        "shadow": "#8a5a00"
+      }
     }
   }
 }
