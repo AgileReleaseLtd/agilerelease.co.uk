@@ -1088,6 +1088,113 @@
           550
         ]
       }
+    },
+    "jigsaw": {
+      "slug": "jigsaw-puzzles",
+      "name": "Jigsaw Puzzles",
+      "repo": "game11-jigsaw",
+      "branch": "wip/x237-web",
+      "theme": "#f4efe6",
+      "title": "Jigsaw Puzzles: today's Daily jigsaw",
+      "description": "Today's Daily jigsaw from Jigsaw Puzzles, in your browser. Drag the pieces from the tray to the board and they snap into place. A new space picture every day.",
+      "og_title": "Jigsaw Puzzles: do today's Daily jigsaw in your browser",
+      "og_description": "Drag the pieces from the tray to the board, snap them into place and finish the space picture. A new Daily jigsaw every day, the same for everyone. Free, no sign-up, nothing to install.",
+      "twitter_description": "Drag the pieces, snap them into place and finish the space picture. A new one every day. Free, no sign-up.",
+      "og_alt": "Jigsaw Puzzles: a half-finished jigsaw of a ringed planet. Play in your browser.",
+      "kicker": "Today's Daily jigsaw",
+      "loading": "Cutting the pieces...",
+      "end_title": "Picture finished!",
+      "link": "do today's Daily jigsaw in your browser",
+      "og": {
+        "x": 134,
+        "cy": 545,
+        "fill": "#3fcfb4",
+        "text": "#0a1030",
+        "rim": "#dcfff7",
+        "shadow": "#04050f"
+      }
+    },
+    "starblast": {
+      "slug": "star-blast",
+      "name": "Star Blast",
+      "repo": "game14-star-blast",
+      "branch": "wip/x237-web",
+      "theme": "#f4efe6",
+      "title": "Star Blast: today's Daily board",
+      "description": "Today's Star Blast Daily board, in your browser. Tap a group of the same colour, tap again to blast it, and make every blast count. A new board every day.",
+      "og_title": "Star Blast: play today's Daily board in your browser",
+      "og_description": "Tap a group of the same colour and blast it. The blocks fall and pack together, and big groups score much more. A new Daily board every day, the same for everyone. Free, no sign-up, nothing to install.",
+      "twitter_description": "Blast groups of the same colour. Big groups score much more. A new board every day. Free, no sign-up.",
+      "og_alt": "Star Blast: glossy blocks in five colours. Play in your browser.",
+      "kicker": "Today's Daily board",
+      "loading": "Stacking the blocks...",
+      "end_title": "No groups left!",
+      "link": "play today's Daily board in your browser",
+      "og": {
+        "x": 88,
+        "cy": 528,
+        "fill": "#ffce4a",
+        "text": "#0a1030",
+        "rim": "#fff3cf",
+        "shadow": "#04050f",
+        "cover": [
+          80,
+          478,
+          700,
+          556
+        ]
+      }
+    },
+    "roost": {
+      "slug": "roost",
+      "name": "Roost",
+      "repo": "game18-roost",
+      "branch": "wip/x237-web",
+      "theme": "#ead9f4",
+      "title": "Roost: today's Daily owl puzzle",
+      "description": "Today's Roost Daily puzzle, in your browser. Place one owl in every row, every column and every colour, and never let two owls touch. A new puzzle every day.",
+      "og_title": "Roost: solve today's Daily owl puzzle in your browser",
+      "og_description": "One owl in every row, every column and every colour, and no two owls may touch. Pure logic, no guessing. A new Daily puzzle every day, the same for everyone. Free, no sign-up, nothing to install.",
+      "twitter_description": "One owl in every row, column and colour, and no two may touch. A new puzzle every day. Free, no sign-up.",
+      "og_alt": "Roost: a board of coloured areas with owls on it. Play in your browser.",
+      "kicker": "Today's Daily puzzle",
+      "loading": "Waking the owls...",
+      "end_title": "Every owl is home!",
+      "link": "solve today's Daily puzzle in your browser",
+      "og": {
+        "x": 56,
+        "cy": 432,
+        "fill": "#5b2a86",
+        "text": "#ffffff",
+        "rim": "#f2e3ff",
+        "shadow": "#a4561d"
+      }
+    },
+    "sluicepin": {
+      "slug": "sluicepin",
+      "name": "Sluicepin",
+      "repo": "game34-sluicepin",
+      "branch": "wip/x237-web",
+      "theme": "#f4efe6",
+      "title": "Sluicepin: play the first levels",
+      "description": "Play the first levels of Sluicepin in your browser. Pull a pin and the beads on it fall. Fill the cup with colour and keep the soot out.",
+      "og_title": "Sluicepin: play the first levels in your browser",
+      "og_description": "Pull a pin and the beads on it fall. Get enough colour into the cup, keep the soot out, and mind which pin goes first. Free, no sign-up, nothing to install.",
+      "twitter_description": "Pull the right pin first, fill the cup with beads and keep the soot out. Free, no sign-up.",
+      "og_alt": "Sluicepin: coloured beads held up by brass pins over two cups. Play in your browser.",
+      "kicker": "The first few levels",
+      "loading": "Pouring in the beads...",
+      "end_title": "Well poured!",
+      "link": "play the first levels in your browser",
+      "og": {
+        "x": 36,
+        "cy": 48,
+        "size": 32,
+        "fill": "#ffd84a",
+        "text": "#14243d",
+        "rim": "#fff5cc",
+        "shadow": "#0d4a63"
+      }
     }
   }
 }
