@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Refresh the press kit data from the LIVE Google Play listings.
 
-    python3 scripts/fetch-press.py      # then: python3 scripts/build-games.py, look at the pictures, commit
+    python3 scripts/fetch-press.py [game ...]   # only these games; none = all. Then: python3 scripts/build-games.py, look at the pictures, commit
 
 Writes scripts/games/press.json (title, release date, short and long description) and site/press/img/<id>/
 (icon.png, feature.jpg, screen1.jpg ...), for every game shown in scripts/games/pages.txt that has a live store page.
@@ -12,10 +12,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 SHOTS = 6
-# Live screenshots (numbered from 1) that print a level count, so the press kit leaves them out.
-SKIP = {g: {6} for g in ('discwell', 'hourgrain', 'nudgewood', 'pixtopple', 'rollgloss', 'towerlush', 'tracewell')}
-# ... and those with a high level number (above 30), which hints at the size of the game.
-SKIP.update({'gripspire': {2, 5}, 'swingbough': {1, 2, 4, 5}, 'fizzlift': {5}, 'carvelet': {2, 4, 5}, 'pulsepond': {1, 2, 5}})
+# Live screenshots (numbered from 1) with a high level number (above 30), which hints at the size of the game.
+SKIP = {'gripspire': {2, 5}, 'swingbough': {1, 2, 4, 5}, 'fizzlift': {5}, 'carvelet': {2, 4, 5}, 'pulsepond': {1, 2, 5}}
 
 # game -> [(regular expression, replacement)], applied to the short and long description. '*' is every game.
 # A replacement of None drops the whole line.
@@ -65,10 +63,17 @@ def clean(game, text):
     return '\n'.join(out)
 
 
+only = set(sys.argv[1:])  # game ids to refresh; none = all
 live = [f[0] for f in (l[2:].split(' | ') for l in (ROOT / 'scripts/games/pages.txt').read_text().splitlines()
                        if l.startswith('= ')) if 'hidden' not in f[4:]]
+PRESS = ROOT / 'scripts/games/press.json'
+old_data = json.loads(PRESS.read_text()) if only else {}
+assert only <= set(live), only - set(live)
 data = {}
 for game in live:
+    if only and game not in only:
+        if game in old_data: data[game] = old_data[game]
+        continue
     page = get(f'https://play.google.com/store/apps/details?id=uk.co.agilerelease.{game}&hl=en_US&gl=GB').decode()
     d = json.loads(re.search(r"AF_initDataCallback\(\{key: 'ds:5'.*?data:(.*?), sideChannel: \{\}\}\);</script>", page, re.S)[1])[1][2]
     img = ROOT / 'site/press/img' / game
@@ -83,4 +88,4 @@ for game in live:
                   'full': clean(game, plain(d[72][0][1])), 'shots': len(shots)}
     print(game, len(shots), flush=True)
     time.sleep(0.5)
-(ROOT / 'scripts/games/press.json').write_text(json.dumps(data, indent=1, ensure_ascii=False) + '\n')
+PRESS.write_text(json.dumps(data, indent=1, ensure_ascii=False) + '\n')
