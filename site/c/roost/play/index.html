@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<meta name="robots" content="noindex">
+<meta name="color-scheme" content="only light">
+<meta name="theme-color" content="#ead9f4">
+<meta name="description" content="Today's Roost Daily puzzle, in your browser. Place one owl in every row, every column and every colour, and never let two owls touch. A new puzzle every day.">
+<link rel="canonical" href="https://agilerelease.co.uk/c/roost/play/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Agile Release">
+<meta property="og:title" content="Roost: solve today's Daily owl puzzle in your browser">
+<meta property="og:description" content="One owl in every row, every column and every colour, and no two owls may touch. Pure logic, no guessing. A new Daily puzzle every day, the same for everyone. Free, no sign-up, nothing to install.">
+<meta property="og:url" content="https://agilerelease.co.uk/c/roost/play/">
+<meta property="og:image" content="https://agilerelease.co.uk/c/roost/play/og.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Roost: a board of coloured areas with owls on it. Play in your browser.">
+<meta property="og:locale" content="en_GB">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Roost: solve today's Daily owl puzzle in your browser">
+<meta name="twitter:description" content="One owl in every row, column and colour, and no two may touch. A new puzzle every day. Free, no sign-up.">
+<meta name="twitter:image" content="https://agilerelease.co.uk/c/roost/play/og.jpg">
+<meta name="twitter:image:alt" content="Roost: a board of coloured areas with owls on it. Play in your browser.">
+<title>Roost: today's Daily owl puzzle</title>
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="stylesheet" href="../../_kit/kit.css">
+<link rel="stylesheet" href="game.css">
+<script src="../../_kit/ref.js" defer></script>
+<script src="game.js" defer></script>
+<script src="../../_kit/kit.js" defer></script>
+<script src="app.js" defer></script>
+</head>
+<body data-webgame="roost">
+<!-- Browser taster (x-209b / x-237), WRITTEN BY scripts/build-tasters.py from scripts/games/tasters.json: edit those, not
+     this file. Shared by link: noindex + not in sitemap.xml. Plays the real game: app.js, scripts/ and assets/ are its TeaVM
+     build (game18-roost branch wip/x237-web, never merged or shipped: ./gradlew :web:buildWeb, then web/copy-to-site.sh <this
+     folder>). Shared shell: ../../_kit/ (README.md there). data-webgame gives the page its CSP additions
+     (scripts/build-pages.sh). No cookies, no storage, no analytics, no ads. -->
+<main class="ck-page">
+    <div class="ck-box" id="ck-box">
+        <canvas id="canvas" aria-label="Roost game"></canvas>
+        <div class="ck-layer ck-loading" id="ck-loading">
+            <img class="ck-icon" src="/games/img/roost.webp" width="96" height="96" alt="">
+            <p class="ck-kicker">Today's Daily puzzle</p>
+            <p class="ck-name">Roost</p>
+            <p class="ck-loading-text" id="ck-date"></p>
+            <p class="ck-loading-text" id="ck-loading-text">Waking the owls...</p>
+            <div class="ck-bar"><div class="ck-bar-fill" id="ck-bar-fill"></div></div>
+        </div>
+        <div class="ck-layer ck-end" id="ck-end" hidden>
+            <div class="ck-card" role="dialog" aria-modal="true" aria-labelledby="ck-end-title">
+                <img class="ck-icon" src="/games/img/roost.webp" width="72" height="72" alt="">
+                <h1 id="ck-end-title">Every owl is home!</h1>
+                <p class="ck-result" id="ck-end-result"></p>
+                <p class="ck-line" id="ck-end-line"></p>
+                <a class="ck-get" href="https://play.google.com/store/apps/details?id=uk.co.agilerelease.roost&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dchallenge_end%26utm_campaign%3Droost" target="_blank" rel="noopener">Get Roost free on Google Play</a>
+                <div class="ck-buttons">
+                    <button type="button" class="ck-btn" id="ck-again">Play again</button>
+                    <button type="button" class="ck-btn" id="ck-share">Share</button>
+                </div>
+                <p class="ck-small">No cookies, no ads and no tracking on this page. <a href="/privacy-policy.html">Privacy</a></p>
+            </div>
+        </div>
+    </div>
+    <div class="ck-strip" id="ck-strip">
+        <span class="ck-strip-text"><strong>Roost</strong>Free on Android</span>
+        <a class="ck-get ck-get-small" href="https://play.google.com/store/apps/details?id=uk.co.agilerelease.roost&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dchallenge_bar%26utm_campaign%3Droost" target="_blank" rel="noopener">Get it on Google Play</a>
+    </div>
+</main>
+<noscript><p class="ck-nojs">Please open this page in Chrome, Safari or Firefox.</p></noscript>
+</body>
+</html>
