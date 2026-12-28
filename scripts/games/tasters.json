@@ -982,6 +982,112 @@
           560
         ]
       }
+    },
+    "idlegalaxy": {
+      "slug": "starbit",
+      "name": "Starbit",
+      "repo": "game04-starbit",
+      "branch": "wip/x237-web",
+      "theme": "#f4efe6",
+      "title": "Starbit: play the first minutes",
+      "description": "Play the first minutes of Starbit in your browser. Tap the core for Stardust, spend it on generators and work your way up to your first Moon.",
+      "og_title": "Starbit: play the first minutes in your browser",
+      "og_description": "Start with an empty galaxy. Tap the core for Stardust, buy Meteors and Comets that make it for you, and work your way up to your first Moon. Free, no sign-up, nothing to install.",
+      "twitter_description": "Tap for Stardust, buy generators and work your way up to your first Moon. Free, no sign-up.",
+      "og_alt": "Starbit: a golden ringed planet and a star. Play in your browser.",
+      "kicker": "The first minutes",
+      "loading": "Lighting the first spark...",
+      "end_title": "Your first Moon!",
+      "link": "play the first minutes in your browser",
+      "og": {
+        "x": 552,
+        "cy": 425,
+        "fill": "#ffce4a",
+        "text": "#12162f",
+        "rim": "#fff3cf",
+        "shadow": "#070a1c"
+      }
+    },
+    "cosmosmerge": {
+      "slug": "cosmos-merge",
+      "name": "Cosmos Merge",
+      "repo": "game07-cosmos-merge",
+      "branch": "wip/x237-web",
+      "theme": "#f4efe6",
+      "title": "Cosmos Merge: play the first levels",
+      "description": "Play the first levels of Cosmos Merge in your browser. Drop two of the same into the jar and they merge into something bigger. Do not let it overflow.",
+      "og_title": "Cosmos Merge: play the first levels in your browser",
+      "og_description": "Drop two of the same into the jar and they merge into something bigger, from stardust up to moons and planets. Set off chains and stay under the danger line. Free, no sign-up, nothing to install.",
+      "twitter_description": "Drop two of the same and they merge into something bigger. Stay under the danger line. Free, no sign-up.",
+      "og_alt": "Cosmos Merge: planets and stars piled up in a jar. Play in your browser.",
+      "kicker": "The first few levels",
+      "loading": "Gathering stardust...",
+      "end_title": "You cleared them all!",
+      "link": "play the first levels in your browser",
+      "og": {
+        "x": 134,
+        "cy": 545,
+        "fill": "#b57bff",
+        "text": "#140a2b",
+        "rim": "#ecdcff",
+        "shadow": "#04050f"
+      }
+    },
+    "cosmospicross": {
+      "slug": "cosmos-nonograms",
+      "name": "Cosmos Nonograms",
+      "repo": "game08-cosmos-nonograms",
+      "branch": "wip/x237-web",
+      "theme": "#f0eadf",
+      "title": "Cosmos Nonograms: today's Daily Puzzle",
+      "description": "Today's Cosmos Nonograms Daily Puzzle, in your browser. The numbers tell you which cells to fill. Follow the logic, you never have to guess. A new one every day.",
+      "og_title": "Cosmos Nonograms: solve today's Daily Puzzle in your browser",
+      "og_description": "The numbers tell you how many cells to fill in each row and column. Follow the logic, you never have to guess. A new Daily Puzzle every day, the same for everyone. Free, no sign-up, nothing to install.",
+      "twitter_description": "Read the numbers and fill the right cells. A new Daily Puzzle every day. Free, no sign-up.",
+      "og_alt": "Cosmos Nonograms: a half-filled number puzzle grid. Play in your browser.",
+      "kicker": "Today's Daily Puzzle",
+      "loading": "Sharpening the pencil...",
+      "end_title": "Daily solved!",
+      "link": "solve today's Daily Puzzle in your browser",
+      "og": {
+        "x": 134,
+        "cy": 505,
+        "fill": "#4fdcff",
+        "text": "#0a1030",
+        "rim": "#dcf8ff",
+        "shadow": "#04050f"
+      }
+    },
+    "wordconnect": {
+      "slug": "word-connect",
+      "name": "Word Connect",
+      "repo": "game09-word-connect",
+      "branch": "wip/x237-web",
+      "theme": "#f4efe6",
+      "title": "Word Connect: play the first levels",
+      "description": "Play the first levels of Word Connect in your browser. Swipe across the letters to make words and fill the little crossword.",
+      "og_title": "Word Connect: play the first levels in your browser",
+      "og_description": "A wheel of letters and a small crossword to fill. Swipe across the letters to make a word and watch it drop into place. Free, no sign-up, nothing to install.",
+      "twitter_description": "Swipe across the letters to make words and fill the little crossword. Free, no sign-up.",
+      "og_alt": "Word Connect: a wheel of letters with a swipe across it. Play in your browser.",
+      "kicker": "The first few levels",
+      "loading": "Setting out the letters...",
+      "end_title": "You solved them all!",
+      "link": "play the first levels in your browser",
+      "og": {
+        "x": 88,
+        "cy": 512,
+        "fill": "#28d8c4",
+        "text": "#0a1030",
+        "rim": "#d8fbf6",
+        "shadow": "#04050f",
+        "cover": [
+          80,
+          462,
+          690,
+          550
+        ]
+      }
     }
   }
 }
