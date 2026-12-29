@@ -43,6 +43,8 @@
   "game40": true,
   "game41": true,
   "game42": false,
+  "game43": true,
+  "game45": true,
   "banners": {
     "game40": false
   },
