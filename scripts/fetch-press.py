@@ -13,7 +13,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 SHOTS = 6
 # Live screenshots (numbered from 1) with a high level number (above 30), which hints at the size of the game.
-SKIP = {'gripspire': {2, 5}, 'swingbough': {1, 2, 4, 5}, 'fizzlift': {5}, 'carvelet': {2, 4, 5}, 'pulsepond': {1, 2, 5}}
+SKIP = {'gripspire': {2, 5}, 'fizzlift': {5}, 'carvelet': {2, 4, 5}, 'pulsepond': {1, 2, 5}}
 
 # game -> [(regular expression, replacement)], applied to the short and long description. '*' is every game.
 # A replacement of None drops the whole line.

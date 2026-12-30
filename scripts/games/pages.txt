@@ -733,7 +733,7 @@ Q Can I play one-handed? Yes. A thumb is all you need.
 Q Does Dab slip off if I wait? Not on a grip wall. Dab holds on as long as you like.
 M fizzlift carvelet hopverge
 
-= swingbough | #8a4b00 | Rope swing game | Swingbough: Rope Swing Game | hidden
+= swingbough | #8a4b00 | Rope swing game | Swingbough: Rope Swing Game
 H Hold to grab.|Let go to fly.
 I Bix the gibbon crosses the treetops from ring to ring to reach the nest. Hold to grab the glowing ring and swing, then let go to fly on the line of the swing.
 F The swing never dies down: You can always wait for the next one.
@@ -817,3 +817,20 @@ T Later, someone lies: The thief may lie, and everybody else tells the truth.
 Q Is it scary? No. Nothing scary happens, and the only victim is a biscuit.
 Q Is there a time limit? No. There is no clock on screen.
 M roost sneakwit discwell
+
+= rugby | #17663a | Rugby kicking game | Curve Rugby: Rugby Kick Game
+H Bend it over|the bar.
+I Swipe up from the ball to kick it over the bar and between the posts. The direction is your aim, the length is the power, and a curved swipe bends the ball.
+F One swipe is the whole kick: Aim, power and bend, with a dotted line to help you.
+F Something is always in the way: Waving tube men, slalom poles, gliding seagulls and a defender who runs at you.
+F Wind you can read: Look at the arrow and the flags before you let go.
+F A new Daily every day: The same kicks for everyone, with a calendar and a streak.
+S Drag up from the ball: Towards the posts, further for a longer kick.
+S Draw a curve: The ball bends the same way.
+S Let go: Over the bar and between the posts, and it counts.
+T Check the wind first: The arrow shows which way it pushes the ball.
+T Go round, not through: A curved swipe takes the ball past a tube man.
+T Read the message after a miss: The game tells you why the kick did not count.
+Q Do I need to know rugby? No. The first levels are short lessons on the pitch, and you learn by kicking.
+Q What do I do with the stars? Spend them on new balls and kits. You earn more when your first kick goes over with style.
+M soccer cleanbreak hopverge

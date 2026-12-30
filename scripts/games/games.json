@@ -61,6 +61,7 @@
    "games": [
     ["hopverge", "Hopverge", "Tap to hop across roads, rivers and railways."],
     ["soccer", "Curve Soccer", "Bend the ball round the wall and beat the keeper."],
+    ["rugby", "Curve Rugby", "Swipe to bend the ball over the bar."],
     ["cleanbreak", "Clean Break", "Knock down the cans, keep the red items safe."],
     ["starblast", "Star Blast", "Blast groups of the same colour for combos."],
     ["idlegalaxy", "Starbit", "Build a space empire that earns while you are away."],
@@ -99,6 +100,7 @@
   "watersort": "water",
   "colorbynumber": "paint",
   "soccer": "soccer",
+  "rugby": "rugby",
   "pixtopple": "topple",
   "capsuletwist": "twist",
   "rosewindow": "rose",
