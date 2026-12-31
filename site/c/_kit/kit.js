@@ -8,11 +8,56 @@
  *   takeReplay()   true once after "Play again" was pressed
  * The page's game.js sets window.ChallengeGame = { endCard(result) -> {title, result, line, share} }.
  *
- * NOTHING is stored or sent: no cookies, no localStorage, no analytics, no ads, no requests to other sites. The only
- * counting is Google Play's own install referrer on the Play links (utm_* in the link; Play Console shows installs).
+ * NOTHING is stored on the visitor's device: no cookies, no localStorage; no ads. Plays are counted with GoatCounter
+ * (x-232, count() below); installs with Google Play's own install referrer on the Play links (utm_* in the link).
  */
 (function () {
     'use strict';
+
+    // x-232: cookie-free counting. One small picture request per event, no script from another site. The names are
+    // <game>-open     the page opened (with the place it was opened from: ?ref=<place>, else the linking site's host)
+    // <game>-start    the first touch or key in the game        <game>-again    the same after "Play again"
+    // <game>-finish   the end card opened                       <game>-install  a Google Play button was pressed
+    // ns=1 (GoatCounter's "no session"): every event counts, also a second play by the same visitor within 8 hours.
+    // Off when pages.conf has no GOATCOUNTER_CODE, off the live site and for automated browsers (our own checks).
+    // window.__ckTestCount is for test scripts only (nothing on the page sets it).
+    var CODE = window.siteGoatCounterCode || '';
+    var GAME = (location.pathname.match(/^\/c\/([a-z0-9-]+)\//) || [])[1] || 'unknown';
+    var counting = /^[a-z0-9-]{2,50}$/.test(CODE) &&
+        (window.__ckTestCount === true || (location.hostname === 'agilerelease.co.uk' && !navigator.webdriver));
+    var pending = [];   // keeps the pictures alive until they are sent
+    function count(event, from) {
+        if (!counting) return;
+        try {
+            var img = new Image();
+            pending.push(img);
+            img.onload = img.onerror = function () { pending.splice(pending.indexOf(img), 1); };
+            img.src = 'https://' + CODE + '.goatcounter.com/count?e=true&ns=1&p=' + encodeURIComponent(GAME + '-' + event) +
+                '&t=' + encodeURIComponent(GAME + ' ' + event) + (from ? '&r=' + encodeURIComponent(from) : '') +
+                '&rnd=' + Math.random().toString(36).slice(2);
+        } catch (e) { /* counting must never stop the game */ }
+    }
+    function cameFrom() {
+        var m = /[?&]ref=([a-z0-9-]{1,24})(?:&|$)/.exec(location.search);
+        if (m) return m[1];
+        try { return document.referrer ? new URL(document.referrer).hostname : ''; } catch (e) { return ''; }
+    }
+    count('open', cameFrom());
+    var waitingFor = '';   // 'start' or 'again': the next touch or key in the game is a play
+    function played(e) {
+        if (!waitingFor || (e.type === 'pointerdown' && e.target.id !== 'canvas')) return;
+        count(waitingFor);
+        waitingFor = '';
+    }
+    window.addEventListener('pointerdown', played, true);
+    window.addEventListener('keydown', played, true);
+    function installTap(e) {
+        if (e.type === 'auxclick' && e.button !== 1) return;
+        if (e.target.closest && e.target.closest('a[href*="play.google.com/"]')) count('install');
+    }
+    document.addEventListener('click', installTap, true);
+    document.addEventListener('auxclick', installTap, true);
+
     var MAX_ASPECT = 0.56;   // widest portrait box (width / height) before it is centred with margins
     var box = document.getElementById('ck-box');
     var strip = document.getElementById('ck-strip');
@@ -137,6 +182,7 @@
         box: function () { return size; },
         day: function () { return DAY; },
         ready: function () {
+            if (!started) waitingFor = 'start';
             started = true;
             clearInterval(timer);
             clearInterval(watch);
@@ -152,6 +198,7 @@
             set('ck-end-result', words.result || '');
             set('ck-end-line', words.line || '');
             shareText = words.share || document.title;
+            if (end.hidden) count('finish');
             end.hidden = false;
         },
         takeReplay: function () { var r = replay; replay = false; return r; }
@@ -160,6 +207,7 @@
     document.getElementById('ck-again').addEventListener('click', function () {
         end.hidden = true;
         replay = true;
+        waitingFor = 'again';
         var c = document.getElementById('canvas');
         if (c && c.focus) c.focus();
     });

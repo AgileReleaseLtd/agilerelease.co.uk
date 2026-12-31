@@ -22,9 +22,10 @@ and `/c/hourgrain/play/` (game30), 27 Dec. Records: game-ideas `todo/items/x-209
   (LinkedIn, Facebook, X, WhatsApp) ignore noindex: every page carries Open Graph + Twitter card tags (og:title,
   og:description, og:url, og:image 1200x630 `og.jpg` in the page folder, twitter:card summary_large_image).
 - No cookies, no storage (the game runs on in-memory preferences; since x-237 the web module also replaces gdx-teavm's
-  `LocalDBStorage` so the backend's IndexedDB `db/assets` is never opened: Hopverge's build predates that), no analytics (the page does NOT load
-  `js/ga4-config.js` or `js/consent.js`), no ads, nothing from another site. The only counting is Google Play's own
-  install referrer in the Play links (`utm_medium=challenge_bar|challenge_end|challenge_game`, `utm_campaign=<game>`).
+  `LocalDBStorage` so the backend's IndexedDB `db/assets` is never opened: Hopverge's build predates that), no Google Analytics (the page does NOT load
+  `js/ga4-config.js` or `js/consent.js`), no ads, no script from another site. Plays are counted without cookies by `kit.js` at
+  agilerelease.goatcounter.com (x-232: `<game>-open|start|again|finish|install`, one picture request each; `GOATCOUNTER_CODE` in
+  `pages.conf`, empty = off). Installs are counted by Google Play's own install referrer in the Play links (`utm_medium=challenge_bar|challenge_end|challenge_game`, `utm_campaign=<game>`).
 - `<body data-webgame="<game>">`: `scripts/build-pages.sh` gives the page the CSP additions a TeaVM build needs.
 - Site CSP: no inline `<script>`, `<style>`, `style=""` or `on*=` (setting `el.style` from JS is fine).
 - Play button: a plain TEXT button (`.ck-get`, owner 26 Dec), NOT Google's badge image (that needs Google's brand terms

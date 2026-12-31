@@ -23,6 +23,7 @@ ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 source "${ROOT}/pages.conf"
 : "${SITE_APEX:?pages.conf must set SITE_APEX}"
 GA4_MEASUREMENT_ID="${GA4_MEASUREMENT_ID:-}"
+GOATCOUNTER_CODE="${GOATCOUNTER_CODE:-}"
 
 SRC="${ROOT}/site"
 OUT="${ROOT}/_site"
@@ -54,6 +55,13 @@ else
 fi
 printf 'window.siteGa4MeasurementId = "%s";\n' "$GA4_MEASUREMENT_ID" > "${OUT}/js/ga4-config.js"
 
+# js/count-config.js: the GoatCounter site name for the browser games (x-232). Empty = nothing is counted or sent.
+[[ ! -e "${SRC}/js/count-config.js" ]] || die "site/js/count-config.js must not be committed (this build writes it)"
+if [[ -n "$GOATCOUNTER_CODE" ]]; then
+    printf '%s' "$GOATCOUNTER_CODE" | grep -Eqx '[a-z0-9-]{2,50}' || die "GOATCOUNTER_CODE '${GOATCOUNTER_CODE}' is not a GoatCounter site name"
+fi
+printf 'window.siteGoatCounterCode = "%s";\n' "$GOATCOUNTER_CODE" > "${OUT}/js/count-config.js"
+
 # ── 3 + 4. pages: strip comments, add the policy <meta> tags ────────────────────────────────────
 mapfile -t PAGES < <(cd "$OUT" && find . -name '*.html' -type f | sed 's|^\./||' | sort)
 [[ "${#PAGES[@]}" -ge 1 ]] || die "no pages found"
@@ -68,6 +76,8 @@ for p in "${PAGES[@]}"; do
     if grep -q '<body data-webgame=' "${OUT}/${p}"; then
         page_csp="$(printf '%s' "$page_csp" | sed -E "s/script-src 'self'/script-src 'self' 'wasm-unsafe-eval'/; s/connect-src 'none'/connect-src 'self' blob:/; s/connect-src https:/connect-src 'self' blob: https:/")"
         page_csp="${page_csp}; media-src 'self' data: blob:"
+        # x-232: the play counter is one picture request to our own GoatCounter address, on the browser games only.
+        if [[ -n "$GOATCOUNTER_CODE" ]]; then page_csp="${page_csp/img-src \'self\'/img-src \'self\' https://${GOATCOUNTER_CODE}.goatcounter.com}"; fi
     fi
     CSP="$page_csp" REFERRER="$REFERRER" perl -0777 -i -pe '
         # A comment on a line of its own goes with its line; any other comment just goes.
