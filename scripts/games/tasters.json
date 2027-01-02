@@ -1220,6 +1220,31 @@
         "rim": "#fff5cc",
         "shadow": "#173f27"
       }
+    },
+    "peelwhole": {
+      "slug": "peelwhole",
+      "name": "Peelwhole",
+      "repo": "game60-peelwhole",
+      "branch": "wip/x237-web",
+      "theme": "#f4efe6",
+      "title": "Peelwhole: play the first levels",
+      "description": "Play the first levels of Peelwhole in your browser. Hold the orange tab and pull the film off in one piece. Too fast and it tears.",
+      "og_title": "Peelwhole: play the first levels in your browser",
+      "og_description": "Hold the orange tab and pull the film off in one piece. Watch the ring at your finger: green is safe, red is about to tear. Free, no sign-up, nothing to install.",
+      "twitter_description": "Hold the tab and pull the film off in one piece. Too fast and it tears. Free, no sign-up.",
+      "og_alt": "Peelwhole: a film being peeled off a phone screen. Play in your browser.",
+      "kicker": "The first few levels",
+      "loading": "Smoothing down the film...",
+      "end_title": "All in one piece!",
+      "link": "play the first levels in your browser",
+      "og": {
+        "x": 80,
+        "cy": 574,
+        "fill": "#ff8a3d",
+        "text": "#14243d",
+        "rim": "#ffe3cf",
+        "shadow": "#12307a"
+      }
     }
   }
 }
