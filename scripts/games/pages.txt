@@ -834,3 +834,20 @@ T Read the message after a miss: The game tells you why the kick did not count.
 Q Do I need to know rugby? No. The first levels are short lessons on the pitch, and you learn by kicking.
 Q What do I do with the stars? Spend them on new balls and kits. You earn more when your first kick goes over with style.
 M soccer cleanbreak hopverge
+
+= peelwhole | #9a4a12 | Peeling ASMR game | Peelwhole: Peeling ASMR Game
+H Peel it slow.|Peel it whole.
+I Hold the orange tab and pull the protective film off in one piece. Pull gently and it all comes away. Pull too fast and it tears.
+F A ring shows the pull: Green is safe, amber means careful, red means it is about to tear.
+F So much to peel: Phones, laptops, stickers, jar lids, shop windows and a big fridge door.
+F The sound follows your finger: A soft crackle that speeds up and slows down with the pull.
+F A new Daily every day: The same film for everyone, with a calendar and a streak.
+S Hold the orange tab: It is the loose corner of the film.
+S Pull slowly across: Keep the ring at your finger green.
+S Get the whole film off: On the first try, without a Hint, that is three stars.
+T Let go whenever you like: The film waits. Hold the lifted edge and go on.
+T Rest on old glue: It lets go if you wait.
+T Pull wide film at an angle: It comes off best that way.
+Q What happens if the film tears? You can patch it and go on, or try the level again for free with a fresh film.
+Q Is there a time limit? No. You can let go and rest at any moment.
+M colorbynumber hourgrain cleanbreak
