@@ -21,6 +21,7 @@
     ["killersudoku", "Killer Sudoku", "Sum cages, from Easy to Expert."],
     ["wordconnect", "Word Connect", "Swipe the letters to fill the crossword."],
     ["wordsearch", "Word Search", "Find the hidden words, with a puzzle every day."],
+    ["lurkleaf", "Lurkleaf", "Find the animals that hide in plain sight."],
     ["pipeconnect", "Pipe Connect", "Join the matching dots and fill the grid."],
     ["taparrows", "Tap Away", "Slide every arrow off the board."],
     ["discwell", "Discwell", "Find the drop that makes four in a row."],
@@ -83,6 +84,7 @@
  "short": {
   "game2048": "cosmos",
   "wordsearch": "search",
+  "lurkleaf": "lurk",
   "drop2048": "drop",
   "idlegalaxy": "idle",
   "blockpuzzle": "blocks",

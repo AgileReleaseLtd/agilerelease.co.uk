@@ -38,6 +38,24 @@ Q Do I have to choose a theme? No. Every puzzle mixes words from a wide pool, so
 Q Is there a time limit? No. Take as long as you like.
 M wordconnect cosmospicross killersudoku
 
+= lurkleaf | #3c6b25 | Hidden animals game | Lurkleaf: Find Hidden Animals
+H Where is|the frog?
+I The picture looks empty. Then you notice an eye, a leg, a shape that does not belong. Find the animals that wear the colours of the ground they sit on.
+A Yes. It is free to play. Optional ads give a reward, such as a free Blink or double coins. Coin packs are there if you want them.
+F A close look at nature: Leaves, tree bark, pebbles, sand and snow.
+F It gets trickier: Look-alikes without an eye, animals that creep, and dusk, when only the eyes shine.
+F New hiding places: Did the clock run out? You see where they were, and next time they hide somewhere else.
+F A new Daily every day: The same picture for everyone, with a calendar and a streak.
+S Check which animal hides: The game tells you what to look for before you start.
+S Search the picture: Tap the animal when you see it.
+S Beat the clock: Quick finds earn three stars.
+T Look for the eyes: They are the hardest thing to hide.
+T Do not tap at random: A wrong tap costs you time.
+T Watch for movement: Some animals creep while you look.
+Q What is a Blink? It makes a hidden animal blink its eyes. The level then gives two stars at most.
+Q Can I send a picture to a friend? Yes. Nothing is marked on it, so your friend can search too.
+M wordsearch jigsaw sneakwit
+
 = drop2048 | #8a5a00 | Falling number merge | 2048 Drop
 H Drop one tile.|Start a chain.
 I A fresh take on 2048. Drop numbered tiles into a column, merge the matching ones, and watch a single good drop tumble across the board.
