@@ -61,6 +61,7 @@
    "title": "Action and idle",
    "games": [
     ["hopverge", "Hopverge", "Tap to hop across roads, rivers and railways."],
+    ["oopstep", "Oopstep", "Tap to jump. That tile looked safe. Oops!"],
     ["soccer", "Curve Soccer", "Bend the ball round the wall and beat the keeper."],
     ["rugby", "Curve Rugby", "Swipe to bend the ball over the bar."],
     ["rollrabble", "Rollrabble", "Pick a marble and cheer it into the top three."],
@@ -114,6 +115,7 @@
   "nudgewood": "nudge",
   "tilewend": "slide",
   "hopverge": "hop",
+  "oopstep": "oops",
   "sneakwit": "sneak",
   "discwell": "disc",
   "hourgrain": "sand",

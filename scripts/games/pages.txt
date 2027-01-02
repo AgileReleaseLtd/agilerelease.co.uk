@@ -550,6 +550,24 @@ A Yes. It is free to play. Optional ads give you a reward, and coin packs are th
 Q Can I play one-handed? Yes. A thumb is all you need.
 M soccer cleanbreak pixtopple
 
+= oopstep | #5f4b9e | Trap platformer game | Oopstep: Trap Platformer
+H It looked safe.|Oops!
+I A little pear called Pell walks over a bridge, and you tap to jump. Some tiles look like all the others, until they drop away under its feet.
+A Yes. It is free to play, and you never have to buy anything to play on. Optional ads give a reward, such as a Peek. Coin packs are there if you want them.
+F Mean, but fair: There is a way across every bridge, and every trap you find stays marked.
+F It tells you why: A hidden trap, a jump too early or a jump too late.
+F No lives, no waiting: After a fall, one tap starts the next try, and it is always free.
+F A Daily Bridge: The same bridge for everyone, with a calendar and a streak.
+S Tap to start: Pell walks by itself.
+S Tap anywhere to jump: Over the gaps, and over every tile you know will drop.
+S Reach the flag: The fewer tries you need, the more stars you get.
+T Stop at a wall: Pell is safe there and waits until you tap.
+T Look for the crosses: They show where your tries ended.
+T Do not rush the jump: One tap too early is as wet as one too late.
+Q What is a Peek? It shows you the next hidden trap. The level then gives two stars at most.
+Q Does Pell get hurt? No. There are no spikes, just a pear, a pond and a lot of oops.
+M hopverge towerlush pulsepond
+
 = sneakwit | #a84300 | Trick puzzle game | Sneakwit
 H The obvious answer|is wrong.
 I Each level gives you one short goal, like "Wake the cat". The obvious move never works, so look again and find the trick.
