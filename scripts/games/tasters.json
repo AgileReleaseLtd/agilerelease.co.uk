@@ -1195,6 +1195,31 @@
         "rim": "#fff5cc",
         "shadow": "#0d4a63"
       }
+    },
+    "rugby": {
+      "slug": "curve-rugby",
+      "name": "Curve Rugby",
+      "repo": "game56-rugby",
+      "branch": "wip/x237-web",
+      "theme": "#f4efe6",
+      "title": "Curve Rugby: play the first levels",
+      "description": "Play the first levels of Curve Rugby in your browser. Drag up from the ball to kick it over the bar, and draw a curve to bend it round whoever is in the way.",
+      "og_title": "Curve Rugby: play the first levels in your browser",
+      "og_description": "Put your finger on the ball, draw its path and let go. Bend it round the tube men, mind the wind, and send it over the bar and between the posts. Free, no sign-up, nothing to install.",
+      "twitter_description": "Draw the kick, bend the ball round the tube men and send it between the posts. Free, no sign-up.",
+      "og_alt": "Curve Rugby: a rugby ball bending past waving tube men towards the posts. Play in your browser.",
+      "kicker": "The first few levels",
+      "loading": "Putting up the posts...",
+      "end_title": "Over the bar!",
+      "link": "play the first levels in your browser",
+      "og": {
+        "x": 100,
+        "cy": 520,
+        "fill": "#ffd650",
+        "text": "#0d1a3a",
+        "rim": "#fff5cc",
+        "shadow": "#173f27"
+      }
     }
   }
 }
