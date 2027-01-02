@@ -391,6 +391,7 @@ S Let go and score: Then on to the next free kick.
 T Watch the keeper: They lean towards the post they are about to dive for.
 T Curve more than you think: The wall is wider than it looks.
 T Aim for the corner: The middle is where the keeper is.
+A Yes. It is free to play. Optional ads give you a reward, and coin packs are there if you want them.
 Q Are there limited tries? No. Take the same shot as often as you like.
 Q Is there a full match? No. It is all about the free kicks, one scene at a time.
 M cleanbreak starblast taparrows
