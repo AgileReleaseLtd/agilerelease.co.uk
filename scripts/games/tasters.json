@@ -1245,6 +1245,31 @@
         "rim": "#ffe3cf",
         "shadow": "#12307a"
       }
+    },
+    "swingbough": {
+      "slug": "swingbough",
+      "name": "Swingbough",
+      "repo": "game44-swingbough",
+      "branch": "wip/x237-web",
+      "theme": "#f4efe6",
+      "title": "Swingbough: play the first levels",
+      "description": "Play the first levels of Swingbough in your browser. Hold to grab the ring and swing, let go to fly, and catch the next ring.",
+      "og_title": "Swingbough: play the first levels in your browser",
+      "og_description": "Bix the gibbon swings from ring to ring to the nest. Hold to grab, let go to fly on the line of the swing, then catch the next one. Free, no sign-up, nothing to install.",
+      "twitter_description": "Hold to grab the ring and swing, let go to fly, catch the next one. Free, no sign-up.",
+      "og_alt": "Swingbough: a gibbon swinging from ring to ring through the trees. Play in your browser.",
+      "kicker": "The first few levels",
+      "loading": "Hanging up the rings...",
+      "end_title": "Home in the nest!",
+      "link": "play the first levels in your browser",
+      "og": {
+        "x": 40,
+        "cy": 480,
+        "fill": "#1f6b40",
+        "text": "#ffffff",
+        "rim": "#e6f6df",
+        "shadow": "#8a5a10"
+      }
     }
   }
 }
