@@ -671,6 +671,24 @@ Q Is there a timer? No. Take as long as you like over each jar.
 Q Do I need wifi? No. It plays offline.
 M tintspill towerlush watersort
 
+= scrubloom | #0b6b78 | Rug cleaning ASMR game | Scrubloom: Rug Cleaning ASMR
+H Soak. Scrub.|Squeegee.
+I Hose down a dirty rug, scrub it into foam, then pull the foam off stripe by stripe and watch the colours come through.
+A Yes. It is free to play. Optional ads give a reward, such as a free Power brush or double coins. Coin packs are there if you want them.
+F Sound that follows your finger: The water hisses, the brush scrubs, the squeegee glides, and they go quiet when you stop.
+F You cannot fail a rug: Be quick for three stars, or take your time and enjoy the foam.
+F Rugs of all kinds: Borders, diamonds, stars and flowers, round rugs and long hall runners.
+F A new Daily every day: The same rug for everyone, with a calendar and a streak.
+S Hose: Swipe until the whole rug is wet.
+S Scrub: Rub until it all foams.
+S Squeegee: Pull the foam off, stripe by stripe.
+T Stay on the stains: Dark ones need more scrubbing.
+T Use long strokes on a runner: From one end to the other.
+T Do not hunt for specks: The last little ones go by themselves.
+Q What is the Power brush? It is the Hint in this game. Every tool gets twice as big, and the rug then gives two stars at most.
+Q Is there a time limit? No. A quick wash earns more stars, but a slow one still gets the rug clean.
+M peelwhole colorbynumber hourgrain
+
 = tracewell | #286d8b | One line drawing puzzle | Tracewell
 H One line.|Every edge.
 I Put your finger on a dot and trace every line of the drawing exactly once. Each area fills with colour as you close it.

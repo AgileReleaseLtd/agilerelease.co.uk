@@ -11,6 +11,7 @@
     ["colorbynumber", "Color by Number", "Paint pixel art, one number at a time."],
     ["flakewright", "Flakewright", "Snip the folded paper and open a snowflake."],
     ["hourgrain", "Hourgrain", "Drop blocks of sand and pour each colour away."],
+    ["scrubloom", "Scrubloom", "Soak, scrub and squeegee a dirty rug clean."],
     ["peelwhole", "Peelwhole", "Pull the film off slowly, in one piece."]
    ]
   },
@@ -125,6 +126,7 @@
   "seemsy": "seemsy",
   "discwell": "disc",
   "hourgrain": "sand",
+  "scrubloom": "scrub",
   "tracewell": "trace",
   "rollgloss": "roll",
   "pegwise": "peg",
