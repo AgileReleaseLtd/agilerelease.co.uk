@@ -1,6 +1,7 @@
 /* Written by scripts/build-games.py: one colour per game. */
 .t-game2048 { --accent: #5b3fb8; }
 .t-wordsearch { --accent: #8a5a00; }
+.t-lurkleaf { --accent: #3c6b25; }
 .t-drop2048 { --accent: #8a5a00; }
 .t-idlegalaxy { --accent: #8a5a00; }
 .t-blockpuzzle { --accent: #8a5a00; }
@@ -21,6 +22,7 @@
 .t-coinsort { --accent: #8a5a00; }
 .t-watersort { --accent: #0369a1; }
 .t-colorbynumber { --accent: #b4232f; }
+.t-flakewright { --accent: #1c64b0; }
 .t-soccer { --accent: #15803d; }
 .t-pixtopple { --accent: #a03a2c; }
 .t-capsuletwist { --accent: #b01e5b; }
@@ -31,7 +33,9 @@
 .t-nudgewood { --accent: #8a4b12; }
 .t-tilewend { --accent: #7a5300; }
 .t-hopverge { --accent: #15803d; }
+.t-oopstep { --accent: #5f4b9e; }
 .t-sneakwit { --accent: #a84300; }
+.t-seemsy { --accent: #a84600; }
 .t-discwell { --accent: #7b2d8e; }
 .t-hourgrain { --accent: #7a6423; }
 .t-tracewell { --accent: #286d8b; }
@@ -48,3 +52,4 @@
 .t-pulsepond { --accent: #b8285f; }
 .t-rugby { --accent: #17663a; }
 .t-peelwhole { --accent: #9a4a12; }
+.t-rollrabble { --accent: #2c55c4; }

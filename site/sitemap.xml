@@ -19,6 +19,7 @@
   <url><loc>https://agilerelease.co.uk/games/</loc></url>
   <url><loc>https://agilerelease.co.uk/games/game2048/</loc></url>
   <url><loc>https://agilerelease.co.uk/games/wordsearch/</loc></url>
+  <url><loc>https://agilerelease.co.uk/games/lurkleaf/</loc></url>
   <url><loc>https://agilerelease.co.uk/games/drop2048/</loc></url>
   <url><loc>https://agilerelease.co.uk/games/idlegalaxy/</loc></url>
   <url><loc>https://agilerelease.co.uk/games/blockpuzzle/</loc></url>
@@ -39,6 +40,7 @@
   <url><loc>https://agilerelease.co.uk/games/coinsort/</loc></url>
   <url><loc>https://agilerelease.co.uk/games/watersort/</loc></url>
   <url><loc>https://agilerelease.co.uk/games/colorbynumber/</loc></url>
+  <url><loc>https://agilerelease.co.uk/games/flakewright/</loc></url>
   <url><loc>https://agilerelease.co.uk/games/soccer/</loc></url>
   <url><loc>https://agilerelease.co.uk/games/pixtopple/</loc></url>
   <url><loc>https://agilerelease.co.uk/games/capsuletwist/</loc></url>
@@ -49,7 +51,9 @@
   <url><loc>https://agilerelease.co.uk/games/nudgewood/</loc></url>
   <url><loc>https://agilerelease.co.uk/games/tilewend/</loc></url>
   <url><loc>https://agilerelease.co.uk/games/hopverge/</loc></url>
+  <url><loc>https://agilerelease.co.uk/games/oopstep/</loc></url>
   <url><loc>https://agilerelease.co.uk/games/sneakwit/</loc></url>
+  <url><loc>https://agilerelease.co.uk/games/seemsy/</loc></url>
   <url><loc>https://agilerelease.co.uk/games/discwell/</loc></url>
   <url><loc>https://agilerelease.co.uk/games/hourgrain/</loc></url>
   <url><loc>https://agilerelease.co.uk/games/tracewell/</loc></url>
@@ -66,9 +70,11 @@
   <url><loc>https://agilerelease.co.uk/games/pulsepond/</loc></url>
   <url><loc>https://agilerelease.co.uk/games/rugby/</loc></url>
   <url><loc>https://agilerelease.co.uk/games/peelwhole/</loc></url>
+  <url><loc>https://agilerelease.co.uk/games/rollrabble/</loc></url>
   <url><loc>https://agilerelease.co.uk/press/</loc></url>
   <url><loc>https://agilerelease.co.uk/press/game2048/</loc></url>
   <url><loc>https://agilerelease.co.uk/press/wordsearch/</loc></url>
+  <url><loc>https://agilerelease.co.uk/press/lurkleaf/</loc></url>
   <url><loc>https://agilerelease.co.uk/press/drop2048/</loc></url>
   <url><loc>https://agilerelease.co.uk/press/idlegalaxy/</loc></url>
   <url><loc>https://agilerelease.co.uk/press/blockpuzzle/</loc></url>
@@ -89,6 +95,7 @@
   <url><loc>https://agilerelease.co.uk/press/coinsort/</loc></url>
   <url><loc>https://agilerelease.co.uk/press/watersort/</loc></url>
   <url><loc>https://agilerelease.co.uk/press/colorbynumber/</loc></url>
+  <url><loc>https://agilerelease.co.uk/press/flakewright/</loc></url>
   <url><loc>https://agilerelease.co.uk/press/soccer/</loc></url>
   <url><loc>https://agilerelease.co.uk/press/pixtopple/</loc></url>
   <url><loc>https://agilerelease.co.uk/press/capsuletwist/</loc></url>
@@ -99,7 +106,9 @@
   <url><loc>https://agilerelease.co.uk/press/nudgewood/</loc></url>
   <url><loc>https://agilerelease.co.uk/press/tilewend/</loc></url>
   <url><loc>https://agilerelease.co.uk/press/hopverge/</loc></url>
+  <url><loc>https://agilerelease.co.uk/press/oopstep/</loc></url>
   <url><loc>https://agilerelease.co.uk/press/sneakwit/</loc></url>
+  <url><loc>https://agilerelease.co.uk/press/seemsy/</loc></url>
   <url><loc>https://agilerelease.co.uk/press/discwell/</loc></url>
   <url><loc>https://agilerelease.co.uk/press/hourgrain/</loc></url>
   <url><loc>https://agilerelease.co.uk/press/tracewell/</loc></url>
@@ -116,4 +125,5 @@
   <url><loc>https://agilerelease.co.uk/press/pulsepond/</loc></url>
   <url><loc>https://agilerelease.co.uk/press/rugby/</loc></url>
   <url><loc>https://agilerelease.co.uk/press/peelwhole/</loc></url>
+  <url><loc>https://agilerelease.co.uk/press/rollrabble/</loc></url>
 </urlset>
