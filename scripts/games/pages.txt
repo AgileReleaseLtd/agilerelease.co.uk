@@ -758,6 +758,24 @@ Q Can I play one-handed? Yes. A single tap is all you need.
 Q Do I need wifi? No. It plays offline.
 M hopverge munchcoil hourgrain
 
+= carrotwink | #a8431f | Find the ball game | Carrotwink: Find the Ball Game
+H Keep your eye|on the carrot.
+I Clover the bunny hides a carrot under a flowerpot. The pots swap places, then everything stops. Which pot is it under?
+A Yes. It is free to play, and you never have to buy anything to play on. Optional ads give a reward, such as a free Slow replay. Coin packs are there if you want them.
+F Always fair: The carrot never moves in secret, so the pot you followed is the right one.
+F New tricks on the way: Fake swaps, more pots, two carrots, and a tree that a pot passes behind.
+F Pots and gardens to collect: Spend your coins on new looks, and on coats and trails for Clover.
+F Daily 20 Swaps: The same round for everyone, with a calendar and a streak.
+S See where the carrot goes: Clover puts it under one of the pots.
+S Follow that pot: The pots change places, and some only pretend to.
+S Tap it when they stop: Keep all three carrots and you get three stars.
+T Watch one pot, not the swaps: The others are there to pull your eyes away.
+T Do not trust every start: In a fake swap two pots stop halfway and go back.
+T Not sure? Slow replay shows the swaps again, slowly.
+Q What if I tap the wrong pot? You lose one of your three carrots, see where it was, and the round is shuffled again.
+Q What does Slow replay do? It plays the swaps again at a slower speed. The level then gives two stars at most, but the very first one is free and costs no star.
+M sneakwit hopverge pulsepond
+
 = tintspill | #ac4b00 | Color flood puzzle | Tintspill: Color Flood Puzzle
 H Pick a colour.|Flood the board.
 I Your colour starts in a corner. Tap a colour and your area turns that colour, joining every touching cell of it. Make the board one colour.
