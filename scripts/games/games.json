@@ -9,6 +9,7 @@
     ["mahjong", "Mahjong Solitaire", "Match free tiles and clear the board."],
     ["triplematch", "Trinket", "Tap tiles and match three of a kind."],
     ["colorbynumber", "Color by Number", "Paint pixel art, one number at a time."],
+    ["flakewright", "Flakewright", "Snip the folded paper and open a snowflake."],
     ["hourgrain", "Hourgrain", "Drop blocks of sand and pour each colour away."],
     ["peelwhole", "Peelwhole", "Pull the film off slowly, in one piece."]
    ]
@@ -105,6 +106,7 @@
   "coinsort": "coins",
   "watersort": "water",
   "colorbynumber": "paint",
+  "flakewright": "flake",
   "soccer": "soccer",
   "rugby": "rugby",
   "peelwhole": "peel",

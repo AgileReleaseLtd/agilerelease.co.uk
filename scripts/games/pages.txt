@@ -396,6 +396,23 @@ Q Is there a timer? No. Colour at your own pace.
 Q Is it for children or adults? It is made as a relaxing colouring app for adults.
 M jigsaw watersort mahjong
 
+= flakewright | #1c64b0 | Paper folding puzzle | Flakewright: Fold & Cut Puzzle
+H Fold. Snip.|Unfold.
+I Put a few snips on folded paper, tap Unfold, and the sheet opens into a whole paper snowflake. Can you make the one on the card?
+F Every cut goes through all the layers: One small heart near the fold becomes a ring of hearts.
+F Shapes to cut: Circles, hearts, stars, moons, drops, petals and diamonds.
+F Folds to learn: Once, twice and all the way to the real snowflake fold, on round paper and on square.
+F A new Daily Puzzle every day: The same for everyone, with a calendar and a streak.
+S Look at the card: This is the pattern to make.
+S Drag the snips onto the paper: They click into place. Tap one to turn it.
+S Tap Unfold: Right the first time gives three stars.
+T Use the fold: Half a hole there opens into a whole one.
+T Count the repeats: How often a shape comes back tells you how the paper is folded.
+T Leave one over: Not every snip in the tray belongs in the pattern.
+Q What if it does not match? You see what is extra and what is missing. Fold the paper back, move your snips and try again.
+Q Is there a time limit? No. There is no countdown, and Undo is always free.
+M rosewindow capsuletwist colorbynumber
+
 = soccer | #15803d | Free kick football game | Curve Soccer: Free Kick Game
 H Bend it round|the wall.
 I Draw the shot with your finger. The curve of your swipe is the curve of the ball, round the defenders and past the keeper.
