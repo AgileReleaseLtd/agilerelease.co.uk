@@ -585,6 +585,23 @@ Q Is there a time limit? No. There are no timers, so take as long as you like.
 Q Will I need to shake my phone? Sometimes. A few puzzles want a tilt, a flip, a turn or a shake.
 M discwell pixtopple crumbshare
 
+= seemsy | #a84600 | Optical illusion quiz | Seemsy: Optical Illusion Quiz
+H Same or different?|Look again.
+I Say which one is bigger, or that they are the same. Then the trick fades, the shapes slide together and you see the truth.
+F The picture may lie: It may also tell the truth, so you cannot just say Same every time.
+F Proof after every answer: The trick fades and the two shapes meet, side by side.
+F More than one kind of trick: Lines with arrow tips, circles among circles, bars on a railway and grey squares.
+F A new Daily every day: The same cards for everyone, with a calendar and a streak.
+S Look at the two shapes: Which one is longer, bigger or darker?
+S Tap Left, Same or Right: Your first tap is final.
+S Watch the proof: Four right out of five pass the level.
+T Ignore the arrow tips: Ends that open out like a Y make a line look longer.
+T Look only at the orange circles: Small circles around one make it look bigger.
+T Mind the railway: The bar where the rails come together looks longer than it is.
+Q What does a hint do? It draws a ruler on the picture, and then you answer.
+Q Is there a time limit? No. There is no countdown and there are no lives.
+M sneakwit pegwise crumbshare
+
 = discwell | #7b2d8e | Four in a row puzzle | Discwell: Four in a Row Puzzle
 H Which column|wins?
 I Each puzzle shows a rack in the middle of a game. Find the drops that make four in a row before the computer can stop you.
