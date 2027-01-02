@@ -225,7 +225,7 @@ for i, p in pages.items():
         media = f'''<span class="g-phone"><img src="{pic}/{'video' if (SITE / 'games' / i / 'img/video.webp').exists() else 1}.webp" width="540" height="960" alt="{n} being played" fetchpriority="high"></span>'''
     first = 1 if v or (SITE / 'games' / i / 'img/video.webp').exists() else 2
     shots = '\n'.join(f'            <li><img src="{pic}/{k}.webp" width="540" height="960" alt="{n} screenshot {k - first + 1}" loading="lazy" decoding="async"></li>' for k in range(first, p['shots'] + 1))
-    faq = [[f"Is {p['name']} free?", 'Yes. It is free to play and supported by ads. An optional purchase removes the banner ads.'],
+    faq = [[f"Is {p['name']} free?", p.get('A', 'Yes. It is free to play and supported by ads. An optional purchase removes the banner ads.')],
            ['Can I play without internet?', 'Yes. It plays offline, so it works on a plane, on the train or anywhere else.']] + p['Q'] + [
            ['Do I need an account?', 'No. Install it and play. Signing in to Google Play Games is optional.'],
            ['Is there an iPhone version?', f"Not at the moment. {p['name']} is for Android."]]

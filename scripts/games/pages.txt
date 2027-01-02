@@ -2,6 +2,7 @@
 # = id | accent colour | kicker | store title
 # A title ending in "| hidden" stays off the site until that word is removed (the game is not on Google Play yet).
 # H headline (| = line break)   I intro   F feature: text   S step: text   T tip: text   Q question? answer   M more games
+# A (optional) the answer to "Is it free?", for a game without banner ads; the usual answer speaks of them
 
 = game2048 | #5b3fb8 | Number merging puzzle | 2048 Cosmos
 H Slide. Merge.|Reach the stars.
@@ -492,6 +493,7 @@ S Protect the red: It must not break or fall.
 T Let things fall: One hit on a stack can do the work of three.
 T Ice needs two knocks: Plan for it, or drop something heavy on it.
 T Look at what is behind: The ball keeps going after it hits.
+A Yes. It is free to play. Optional ads give you a reward, and coin packs are there if you want them.
 Q Does a red item lose the level if it tips over? No. It only counts if it breaks or falls off the table.
 Q Are there lives? No. Retry is always free.
 M soccer pixtopple busjam
@@ -543,6 +545,7 @@ S Collect the acorns: All three earn you three stars.
 T Stop on the grass: There is no traffic there, so read the next two lanes before you move.
 T Hop in behind a car: The gap just behind it is the longest you will get.
 T On a log, think sideways: It carries you along, so step back before you reach the edge.
+A Yes. It is free to play. Optional ads give you a reward, and coin packs are there if you want them.
 Q Can I play one-handed? Yes. A thumb is all you need.
 M soccer cleanbreak pixtopple
 
@@ -661,6 +664,7 @@ S Reach the goal: More perfect drops, more stars.
 T Watch the rhythm: Tap a moment early for a fast floor.
 T Chain perfect drops: Three in a row grow the floor wider.
 T Missed? Rewind takes the drop back.
+A Yes. It is free to play. Optional ads give you a reward, and coin packs are there if you want them.
 Q Can I play one-handed? Yes. A single tap is all you need.
 Q Do I need wifi? No. It plays offline.
 M hopverge munchcoil hourgrain
@@ -695,6 +699,7 @@ S Don't bite your tail: Or hit a wooden block.
 T Follow the faint line: It shows the path ahead.
 T Turn late: A grace step saves last-moment turns.
 T Use fewer steps: That earns more stars.
+A Yes. It is free to play. Optional ads give you a reward, and coin packs are there if you want them.
 Q Can I play one-handed? Yes. A thumb is all you need.
 Q Do I need wifi? No. It plays offline.
 M hopverge towerlush cleanbreak
@@ -729,6 +734,7 @@ S Collect the beetles: All three earn you three stars.
 T Watch the green guide: It shows when a leap is safe, and you can keep it on for every level.
 T Step instead of leaping: A swipe moves Dab along the wall, out of a saw's way.
 T Save a Shield for hard rows: It takes one hit for you.
+A Yes. It is free to play. Optional ads give you a reward, and coin packs are there if you want them.
 Q Can I play one-handed? Yes. A thumb is all you need.
 Q Does Dab slip off if I wait? Not on a grip wall. Dab holds on as long as you like.
 M fizzlift carvelet hopverge
@@ -746,6 +752,7 @@ S Collect the figs: All three earn you three stars.
 T Watch the flight guide: It shows where Bix will fly.
 T Wait for a better swing: It never slows down, so there is no rush.
 T Mind the thorns: Thorns and wasps end the run.
+A Yes. It is free to play. Optional ads give you a reward, and coin packs are there if you want them.
 Q Can I play one-handed? Yes. A thumb is all you need.
 Q Is there a time limit? No. The swing never dies down, so wait as long as you like.
 M gripspire fizzlift carvelet
@@ -763,6 +770,7 @@ S Grab the gems: All three earn you three stars.
 T Use small taps: They keep Moss flying level.
 T Follow the bubbles: The bubble guide shows where Moss is heading.
 T Keep clear of the steam: Rock, bats and steam all end the flight.
+A Yes. It is free to play. Optional ads give you a reward, and coin packs are there if you want them.
 Q Can I play one-handed? Yes. A thumb is all you need.
 Q Can I keep the guide on? Yes. It shows on the first levels, or always if you like.
 M gripspire carvelet towerlush
@@ -780,6 +788,7 @@ S Collect the pine cones: All three earn you three stars.
 T Hold both sides to brake: Slow down before a tight gate.
 T Follow the line guide: It shows where Pim is heading.
 T Shield up on icy runs: A Shield saves one fall for you.
+A Yes. It is free to play. Optional ads give you a reward, and coin packs are there if you want them.
 Q Can I play one-handed? Yes. A thumb is all you need.
 Q Can I slow down? Yes. Hold both sides of the screen and Pim brakes.
 M gripspire fizzlift munchcoil
@@ -797,6 +806,7 @@ S Take the pearls: All three earn you three stars.
 T Listen to the notes: A higher note is a step right, a lower note a step left.
 T Swipe between the beats: That picks the next stone before Plip lands.
 T Run the Sync check: If the beat feels off, it fits the timing to your phone.
+A Yes. It is free to play. Optional ads give you a reward, and coin packs are there if you want them.
 Q Do I need the sound on? No. The stones pulse and a ring shows each landing, so you can play with the sound off.
 Q Is the first level hard? No. It waits for you until you have it.
 M hopverge towerlush gripspire
@@ -831,6 +841,7 @@ S Let go: Over the bar and between the posts, and it counts.
 T Check the wind first: The arrow shows which way it pushes the ball.
 T Go round, not through: A curved swipe takes the ball past a tube man.
 T Read the message after a miss: The game tells you why the kick did not count.
+A Yes. It is free to play. Optional ads give you a reward, and coin packs are there if you want them.
 Q Do I need to know rugby? No. The first levels are short lessons on the pitch, and you learn by kicking.
 Q What do I do with the stars? Spend them on new balls and kits. You earn more when your first kick goes over with style.
 M soccer cleanbreak hopverge
@@ -848,6 +859,7 @@ S Get the whole film off: On the first try, without a Hint, that is three stars.
 T Let go whenever you like: The film waits. Hold the lifted edge and go on.
 T Rest on old glue: It lets go if you wait.
 T Pull wide film at an angle: It comes off best that way.
+A Yes. It is free to play. Optional ads give you a reward, and coin packs are there if you want them.
 Q What happens if the film tears? You can patch it and go on, or try the level again for free with a fresh film.
 Q Is there a time limit? No. You can let go and rest at any moment.
 M colorbynumber hourgrain cleanbreak
