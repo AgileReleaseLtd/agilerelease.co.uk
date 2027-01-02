@@ -864,3 +864,20 @@ A Yes. It is free to play. Optional ads give you a reward, and coin packs are th
 Q What happens if the film tears? You can patch it and go on, or try the level again for free with a fresh film.
 Q Is there a time limit? No. You can let go and rest at any moment.
 M colorbynumber hourgrain cleanbreak
+
+= rollrabble | #2c55c4 | Marble race game | Rollrabble: Marble Race Game
+H Pick a marble.|Let them roll.
+I Look at the course, pick the marble that suits it and open the gate. Then watch the race and cheer yours down the slopes into the top three.
+F Every course is a small puzzle: Heavy marbles are fast on plain slopes, light ones fly on fans.
+F Bumps and springs: Gold bumps shake up bouncy marbles, and green springs fling them far ahead.
+F Your own marble: Each one has its own colour and pattern, and an arrow marks yours all the way down.
+F A Daily Race every day: The same race for everyone, with a calendar and a streak.
+S Look at the course: Slopes, fans, bumps and springs each suit a different marble.
+S Tap a marble: Pick the one you think will do best, then tap Start race.
+S Finish in the top three: First place earns three stars, second two and third one.
+T Count before you pick: One fan beats two plain stretches.
+T Save your nudge: Later you get one tap in each race. Use it to hop over a slow patch.
+T In a hurry? Watch the race at double speed.
+Q What if my marble does not make it? Race the same course again at once, as often as you like. It costs nothing.
+Q Do I steer the marble? No. You choose it and cheer. Later on, one nudge in each race helps it hop forward.
+M pixtopple cleanbreak soccer
